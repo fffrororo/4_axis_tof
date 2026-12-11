@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d141d"/>
+      <stop offset="1" stop-color="#182231"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173653"/>
+      <stop offset="0.48" stop-color="#0f4660"/>
+      <stop offset="1" stop-color="#0a273f"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9ad50"/>
+      <stop offset="1" stop-color="#76551f"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd36e"/>
+      <stop offset="0.5" stop-color="#d8992f"/>
+      <stop offset="1" stop-color="#ad6d12"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7fa"/>
+      <stop offset="0.4" stop-color="#9aa6b4"/>
+      <stop offset="0.72" stop-color="#d7dee8"/>
+      <stop offset="1" stop-color="#66717e"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39424b"/>
+      <stop offset="1" stop-color="#11161b"/>
+    </linearGradient>
+    <radialGradient id="red" cx="0.4" cy="0.2">
+      <stop offset="0" stop-color="#ff766e"/>
+      <stop offset="0.55" stop-color="#b8202c"/>
+      <stop offset="1" stop-color="#670e19"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5a6b80" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <rect width="1600" height="1100" fill="url(#grid)"/>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <text x="74" y="92" fill="#eef4fa" font-size="44" font-weight="700" letter-spacing="1">4-AXIS TOF</text>
+    <text x="74" y="138" fill="#73d4ff" font-size="25" font-weight="600" letter-spacing="2">INTEGRATED PDB FRAME</text>
+    <text x="74" y="178" fill="#93a4b6" font-size="17">90 x 90 mm concept / GF3018 / four 0.6 g ESCs</text>
+
+    <g transform="translate(74 232)">
+      <rect width="155" height="42" rx="8" fill="#223346" stroke="#3d586f"/>
+      <text x="16" y="27" fill="#dbe9f7" font-size="16">2S / 8.4 V max</text>
+    </g>
+    <g transform="translate(244 232)">
+      <rect width="140" height="42" rx="8" fill="#223346" stroke="#3d586f"/>
+      <text x="16" y="27" fill="#dbe9f7" font-size="16">20 A bus</text>
+    </g>
+    <g transform="translate(399 232)">
+      <rect width="156" height="42" rx="8" fill="#223346" stroke="#3d586f"/>
+      <text x="16" y="27" fill="#dbe9f7" font-size="16">INA226 + 6A BEC</text>
+    </g>
+  </g>
+
+  <!-- Board shadow and substrate extrusion -->
+  <g filter="url(#shadow)">
+    <rect x="446" y="222" width="708" height="708" rx="36" fill="#07121d"/>
+    <rect x="442" y="208" width="708" height="708" rx="36" fill="url(#edge)"/>
+    <rect x="438" y="194" width="708" height="708" rx="36" fill="url(#board)" stroke="#72b8ce" stroke-width="3"/>
+  </g>
+
+  <!-- Top copper zones -->
+  <g opacity="0.96">
+    <rect x="696" y="452" width="192" height="192" rx="18" fill="url(#copper)" opacity="0.86"/>
+    <path d="M792 548 L558 314 L616 314 L792 490 Z" fill="url(#copper)" opacity="0.7"/>
+    <path d="M792 548 L1026 314 L968 314 L792 490 Z" fill="url(#copper)" opacity="0.7"/>
+    <path d="M792 548 L558 782 L616 782 L792 606 Z" fill="url(#copper)" opacity="0.7"/>
+    <path d="M792 548 L1026 782 L968 782 L792 606 Z" fill="url(#copper)" opacity="0.7"/>
+  </g>
+
+  <!-- 76.2 mm prop clearance circles -->
+  <g fill="none" stroke="#62d2ff" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 10">
+    <circle cx="558" cy="314" r="190"/>
+    <circle cx="1026" cy="314" r="190"/>
+    <circle cx="558" cy="782" r="190"/>
+    <circle cx="1026" cy="782" r="190"/>
+  </g>
+
+  <!-- Four motors and folding props -->
+  <g>
+    <g transform="translate(558 314)">
+      <circle r="51" fill="url(#silver)" stroke="#edf6ff" stroke-width="4"/>
+      <circle r="25" fill="#586472" stroke="#d4dce6" stroke-width="4"/>
+      <g fill="#d5e1ec" opacity="0.5" stroke="#ffffff" stroke-width="2">
+        <path d="M0 0 C-30 -25 -92 -28 -159 -5 C-95 12 -38 15 0 0Z"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(120)"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(240)"/>
+      </g>
+      <circle r="8" fill="#1b232b"/>
+    </g>
+    <g transform="translate(1026 314)">
+      <circle r="51" fill="url(#silver)" stroke="#edf6ff" stroke-width="4"/>
+      <circle r="25" fill="#586472" stroke="#d4dce6" stroke-width="4"/>
+      <g fill="#d5e1ec" opacity="0.5" stroke="#ffffff" stroke-width="2">
+        <path d="M0 0 C-30 -25 -92 -28 -159 -5 C-95 12 -38 15 0 0Z"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(120)"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(240)"/>
+      </g>
+      <circle r="8" fill="#1b232b"/>
+    </g>
+    <g transform="translate(558 782)">
+      <circle r="51" fill="url(#silver)" stroke="#edf6ff" stroke-width="4"/>
+      <circle r="25" fill="#586472" stroke="#d4dce6" stroke-width="4"/>
+      <g fill="#d5e1ec" opacity="0.5" stroke="#ffffff" stroke-width="2">
+        <path d="M0 0 C-30 -25 -92 -28 -159 -5 C-95 12 -38 15 0 0Z"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(120)"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(240)"/>
+      </g>
+      <circle r="8" fill="#1b232b"/>
+    </g>
+    <g transform="translate(1026 782)">
+      <circle r="51" fill="url(#silver)" stroke="#edf6ff" stroke-width="4"/>
+      <circle r="25" fill="#586472" stroke="#d4dce6" stroke-width="4"/>
+      <g fill="#d5e1ec" opacity="0.5" stroke="#ffffff" stroke-width="2">
+        <path d="M0 0 C-30 -25 -92 -28 -159 -5 C-95 12 -38 15 0 0Z"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(120)"/>
+        <path d="M0 0 C25 -30 28 -92 5 -159 C-12 -95 -15 -38 0 0Z" transform="rotate(240)"/>
+      </g>
+      <circle r="8" fill="#1b232b"/>
+    </g>
+  </g>
+
+  <!-- Motor mount holes -->
+  <g fill="#081017" stroke="#c89d43" stroke-width="3">
+    <circle cx="519" cy="275" r="7"/><circle cx="597" cy="275" r="7"/>
+    <circle cx="519" cy="353" r="7"/><circle cx="597" cy="353" r="7"/>
+    <circle cx="987" cy="275" r="7"/><circle cx="1065" cy="275" r="7"/>
+    <circle cx="987" cy="353" r="7"/><circle cx="1065" cy="353" r="7"/>
+    <circle cx="519" cy="743" r="7"/><circle cx="597" cy="743" r="7"/>
+    <circle cx="519" cy="821" r="7"/><circle cx="597" cy="821" r="7"/>
+    <circle cx="987" cy="743" r="7"/><circle cx="1065" cy="743" r="7"/>
+    <circle cx="987" cy="821" r="7"/><circle cx="1065" cy="821" r="7"/>
+  </g>
+
+  <!-- Four 0.6 g ESCs -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g transform="translate(646 410) rotate(-45)">
+      <rect x="-42" y="-19" width="84" height="38" rx="5" fill="url(#red)" stroke="#ff9b94" stroke-width="2"/>
+      <rect x="-30" y="-12" width="23" height="24" rx="2" fill="#15191d"/>
+      <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">ESC1</text>
+    </g>
+    <g transform="translate(938 410) rotate(45)">
+      <rect x="-42" y="-19" width="84" height="38" rx="5" fill="url(#red)" stroke="#ff9b94" stroke-width="2"/>
+      <rect x="-30" y="-12" width="23" height="24" rx="2" fill="#15191d"/>
+      <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">ESC2</text>
+    </g>
+    <g transform="translate(646 686) rotate(45)">
+      <rect x="-42" y="-19" width="84" height="38" rx="5" fill="url(#red)" stroke="#ff9b94" stroke-width="2"/>
+      <rect x="-30" y="-12" width="23" height="24" rx="2" fill="#15191d"/>
+      <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">ESC3</text>
+    </g>
+    <g transform="translate(938 686) rotate(-45)">
+      <rect x="-42" y="-19" width="84" height="38" rx="5" fill="url(#red)" stroke="#ff9b94" stroke-width="2"/>
+      <rect x="-30" y="-12" width="23" height="24" rx="2" fill="#15191d"/>
+      <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">ESC4</text>
+    </g>
+  </g>
+
+  <!-- XT30 -->
+  <g transform="translate(466 548)">
+    <rect x="-38" y="-42" width="76" height="84" rx="10" fill="url(#red)" stroke="#ff8e86" stroke-width="3"/>
+    <rect x="-25" y="-29" width="17" height="58" rx="4" fill="#171c21"/>
+    <rect x="8" y="-29" width="17" height="58" rx="4" fill="#171c21"/>
+    <text x="0" y="-56" text-anchor="middle" fill="#ffb3ae" font-size="15" font-weight="700">XT30</text>
+  </g>
+
+  <!-- Central components -->
+  <g>
+    <g transform="translate(727 476)">
+      <rect x="-35" y="-24" width="70" height="48" rx="4" fill="url(#chip)" stroke="#71808e" stroke-width="2"/>
+      <text y="4" text-anchor="middle" fill="#dbe6f0" font-size="13">INA226</text>
+    </g>
+    <g transform="translate(865 521)">
+      <rect x="-58" y="-30" width="116" height="60" rx="7" fill="#252d35" stroke="#77828c" stroke-width="2"/>
+      <rect x="-33" y="-22" width="66" height="44" rx="3" fill="#5d6269" stroke="#b5bcc4"/>
+      <text y="54" text-anchor="middle" fill="#a9c4d8" font-size="13">6A SYNC BUCK</text>
+    </g>
+    <g transform="translate(792 604)">
+      <rect x="-56" y="-26" width="112" height="52" rx="4" fill="url(#chip)" stroke="#71808e" stroke-width="2"/>
+      <text y="5" text-anchor="middle" fill="#dbe6f0" font-size="13">3x EFUSE</text>
+    </g>
+    <g transform="translate(792 691)">
+      <rect x="-73" y="-26" width="146" height="52" rx="5" fill="#202830" stroke="#71808e" stroke-width="2"/>
+      <g fill="#d4a840">
+        <rect x="-58" y="-9" width="12" height="18" rx="2"/>
+        <rect x="-40" y="-9" width="12" height="18" rx="2"/>
+        <rect x="-22" y="-9" width="12" height="18" rx="2"/>
+        <rect x="-4" y="-9" width="12" height="18" rx="2"/>
+        <rect x="14" y="-9" width="12" height="18" rx="2"/>
+        <rect x="32" y="-9" width="12" height="18" rx="2"/>
+      </g>
+      <text x="0" y="42" text-anchor="middle" fill="#a9c4d8" font-size="13">PDB → H743 FC</text>
+    </g>
+  </g>
+
+  <!-- SMD passives -->
+  <g fill="#c6a55a" stroke="#f2d891" stroke-width="1">
+    <rect x="655" y="485" width="18" height="9" rx="2"/>
+    <rect x="642" y="514" width="9" height="18" rx="2"/>
+    <rect x="920" y="470" width="18" height="9" rx="2"/>
+    <rect x="942" y="493" width="9" height="18" rx="2"/>
+    <rect x="880" y="624" width="18" height="9" rx="2"/>
+    <rect x="904" y="646" width="9" height="18" rx="2"/>
+    <rect x="674" y="630" width="18" height="9" rx="2"/>
+  </g>
+
+  <!-- Board title -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="792" y="858" fill="#d8e9f5" font-size="21" font-weight="700">4 AXIS TOF / PDB FRAME</text>
+    <text x="792" y="884" fill="#8fb7ce" font-size="13">JLC CLI CONCEPT · NOT FOR ORDER</text>
+  </g>
+
+  <!-- Callouts -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <path d="M1190 328 L1324 294" fill="none" stroke="#62d2ff" stroke-width="2"/>
+    <circle cx="1190" cy="328" r="5" fill="#62d2ff"/>
+    <text x="1336" y="287" fill="#d7edfb" font-size="18" font-weight="700">76.2 mm prop envelope</text>
+    <text x="1336" y="313" fill="#7f9aaf" font-size="14">GF3018 two-blade</text>
+
+    <path d="M1060 520 L1180 520" fill="none" stroke="#f2c86e" stroke-width="2"/>
+    <circle cx="1060" cy="520" r="5" fill="#f2c86e"/>
+    <text x="1194" y="512" fill="#f4d58b" font-size="18" font-weight="700">Battery bus</text>
+    <text x="1194" y="538" fill="#9c8a60" font-size="14">2 oz copper, 20 A class</text>
+
+    <path d="M958 700 L1180 690" fill="none" stroke="#7fe0c2" stroke-width="2"/>
+    <circle cx="958" cy="700" r="5" fill="#7fe0c2"/>
+    <text x="1194" y="680" fill="#a9efda" font-size="18" font-weight="700">FC interface</text>
+    <text x="1194" y="706" fill="#5da28e" font-size="14">I2C + ALERT + VBAT_SENSE</text>
+
+    <path d="M454 548 L330 548" fill="none" stroke="#ff8e86" stroke-width="2"/>
+    <circle cx="454" cy="548" r="5" fill="#ff8e86"/>
+    <text x="318" y="540" text-anchor="end" fill="#ffc0ba" font-size="18" font-weight="700">2S input</text>
+    <text x="318" y="566" text-anchor="end" fill="#a96864" font-size="14">XT30 + fuse + reverse protection</text>
+
+    <path d="M558 314 L1190 230" fill="none" stroke="#ffd36e" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="1194" y="224" fill="#ffd36e" font-size="18" font-weight="700">4 × 0.6 g ESC</text>
+    <text x="1194" y="250" fill="#9c8a60" font-size="14">6 A peak / 4 A continuous</text>
+  </g>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <text x="80" y="1020" fill="#d2e0eb" font-size="20" font-weight="700">Concept decisions</text>
+    <text x="80" y="1052" fill="#8496a8" font-size="15">Square integrated central PCB · separate load paths · optional companion later</text>
+    <text x="1210" y="1052" text-anchor="end" fill="#657a8e" font-size="13">Render 2026-12-11 / Codex</text>
+  </g>
+</svg>

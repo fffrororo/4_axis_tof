@@ -1,7 +1,7 @@
 # codex_ws 工作说明
 
 > 文档编号：WS-CODEX-001  
-> 版本：v1.5
+> 版本：v1.7
 > 状态：生效  
 > 负责人：Codex  
 > 更新日期：2026-12-11
@@ -39,9 +39,11 @@ Codex 可以修订计划，但必须递增版本，记录变更原因，并在�
 - DSH 上岗任务：`00_management/tasks/TASK-20261211-003_DSH_ONBOARDING/plan.md`
 - 待确认问题：`01_requirements/OPEN_QUESTIONS.md`
 - PX4 + ROS 2 架构评估：`02_architecture/PX4_ROS2_TIO_FORMER_ASSESSMENT_v0.1.md`
-- v0.7 分电板 + H743 分阶段架构：`02_architecture/FC_ARCHITECTURE_v0.7.md`
+- v0.9 100 mm 一体分电板 + H743 架构：`02_architecture/FC_ARCHITECTURE_v0.9.md`
 - 方形分电板方案评审：`02_architecture/PDB_STAGED_COMPUTE_ASSESSMENT_v0.1.md`
-- 整机质量与动力预算：`03_hardware/SYSTEM_MASS_BUDGET_v0.4.md`
-- 方形分电板物料清单：`03_hardware/POWER_DISTRIBUTION_BOARD_BOM_v0.2_DRAFT.md`
-- 最近 DSH 评审结论：`00_management/reviews/TASK-20261211-011_PDB_STAGED_ARCH_REVIEW_review.md`
+- 整机质量与动力预算：`03_hardware/SYSTEM_MASS_BUDGET_v0.6.md`
+- 0.6 g 电调选型：`03_hardware/ESC_SELECTION_v0.2.md`
+- 一体分电板概念：`03_hardware/PDB_FRAME_CONCEPT_v0.2.md`
+- 修正后效果图：`03_hardware/jlc_preview/PDB_FRAME_RENDER_v0.2.png`
+- 最近 DSH 评审结论：`00_management/reviews/TASK-20261211-012_PDB_FRAME_ESC_REVIEW_review.md`
 
