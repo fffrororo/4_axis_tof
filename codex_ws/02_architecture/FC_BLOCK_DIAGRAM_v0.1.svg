@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1050" viewBox="0 0 1700 1050">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#536273"/>
+    </marker>
+    <style>
+      .title { font: 700 34px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17202b; }
+      .subtitle { font: 400 18px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #5e6c7b; }
+      .section { font: 700 21px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #243344; }
+      .blockTitle { font: 700 20px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17202b; }
+      .blockText { font: 400 16px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #465566; }
+      .small { font: 400 14px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #5b6877; }
+      .wire { stroke: #536273; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .line { stroke: #8794a3; stroke-width: 2; fill: none; }
+      .power { fill: #fff3e7; stroke: #e08b37; stroke-width: 2; }
+      .mcu { fill: #eaf2ff; stroke: #3f7cc5; stroke-width: 3; }
+      .sensor { fill: #e8f7f2; stroke: #2f9479; stroke-width: 2; }
+      .interface { fill: #f2effb; stroke: #785bb0; stroke-width: 2; }
+      .support { fill: #f4f6f8; stroke: #8794a3; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1700" height="1050" fill="#f7f9fc"/>
+  <text x="60" y="62" class="title">2S 微型四轴飞控板 · 硬件框图</text>
+  <text x="60" y="94" class="subtitle">方案 v0.1 · STM32F405RGT6 · 外部电调 · 4 路 ToF · 嘉立创 4 层板</text>
+
+  <rect x="50" y="125" width="430" height="865" rx="8" fill="#ffffff" stroke="#d4dae1"/>
+  <text x="75" y="165" class="section">电源与保护</text>
+
+  <rect x="90" y="200" width="330" height="90" rx="7" class="power"/>
+  <text x="112" y="235" class="blockTitle">2S VBAT 输入</text>
+  <text x="112" y="263" class="blockText">6.0–8.4 V · 反接保护 · TVS</text>
+
+  <rect x="90" y="330" width="330" height="105" rx="7" class="power"/>
+  <text x="112" y="365" class="blockTitle">TPS62130A · 5V / 3A</text>
+  <text x="112" y="394" class="blockText">2S 转 5V buck</text>
+  <text x="112" y="418" class="small">接收机、VTX、外部外设</text>
+
+  <rect x="90" y="475" width="330" height="105" rx="7" class="power"/>
+  <text x="112" y="510" class="blockTitle">TPS62825 · 3.3V / 2A</text>
+  <text x="112" y="539" class="blockText">5V 转 3.3V buck</text>
+  <text x="112" y="563" class="small">MCU、Flash、ToF mux</text>
+
+  <rect x="90" y="620" width="330" height="105" rx="7" class="power"/>
+  <text x="112" y="655" class="blockTitle">TPS7A2033 · 3.3V LDO</text>
+  <text x="112" y="684" class="blockText">传感器低噪声电源</text>
+  <text x="112" y="708" class="small">IMU、气压计独立滤波</text>
+
+  <rect x="90" y="765" width="330" height="105" rx="7" class="power"/>
+  <text x="112" y="800" class="blockTitle">TPS22918 · ToF 负载开关</text>
+  <text x="112" y="829" class="blockText">MCU 控制整组复位</text>
+  <text x="112" y="853" class="small">故障隔离与低功耗</text>
+
+  <path d="M 255 290 L 255 330" class="wire"/>
+  <path d="M 255 435 L 255 475" class="wire"/>
+  <path d="M 255 580 L 255 620" class="wire"/>
+  <path d="M 255 725 L 255 765" class="wire"/>
+
+  <rect x="570" y="330" width="430" height="300" rx="8" class="mcu"/>
+  <text x="610" y="380" class="blockTitle">STM32F405RGT6</text>
+  <text x="610" y="414" class="blockText">LQFP-64 · 168 MHz</text>
+  <text x="610" y="443" class="blockText">1 MB Flash · 192 KB RAM</text>
+  <text x="610" y="485" class="section">资源分配</text>
+  <text x="610" y="517" class="blockText">SPI1: IMU</text>
+  <text x="610" y="544" class="blockText">SPI2: 黑匣子 Flash</text>
+  <text x="610" y="571" class="blockText">I2C1: 前向 ToF</text>
+  <text x="610" y="598" class="blockText">I2C2: 侧/下 ToF mux</text>
+
+  <path d="M 420 650 L 570 530" class="wire"/>
+  <path d="M 420 820 L 570 575" class="wire"/>
+  <path d="M 420 385 L 570 430" class="wire"/>
+
+  <rect x="1130" y="150" width="500" height="175" rx="7" class="sensor"/>
+  <text x="1155" y="187" class="blockTitle">ICM-42688-P</text>
+  <text x="1155" y="216" class="blockText">主 IMU · SPI1</text>
+  <text x="1155" y="244" class="small">板中心 · 远离 buck 电感与安装孔</text>
+  <text x="1155" y="270" class="small">独立低噪声 3.3V · 局部大面积地</text>
+  <path d="M 1000 390 L 1130 255" class="wire"/>
+
+  <rect x="1130" y="350" width="500" height="150" rx="7" class="sensor"/>
+  <text x="1155" y="387" class="blockTitle">BMP390 · 气压计</text>
+  <text x="1155" y="416" class="blockText">I2C3</text>
+  <text x="1155" y="444" class="small">独立通气孔 · 防桨洗直吹</text>
+  <path d="M 1000 455 L 1130 425" class="wire"/>
+
+  <rect x="1130" y="525" width="500" height="150" rx="7" class="support"/>
+  <text x="1155" y="562" class="blockTitle">W25Q128JV · 16 MB</text>
+  <text x="1155" y="591" class="blockText">黑匣子 Flash · SPI2</text>
+  <text x="1155" y="619" class="small">刷写、日志与故障记录</text>
+  <path d="M 1000 520 L 1130 600" class="wire"/>
+
+  <rect x="1130" y="700" width="500" height="105" rx="7" class="sensor"/>
+  <text x="1155" y="736" class="blockTitle">前向 M1 · VL53L5CX</text>
+  <text x="1155" y="765" class="blockText">I2C1 专用 · 8 x 8 多区 · 15 Hz 起始</text>
+  <path d="M 1000 575 L 1130 752" class="wire"/>
+
+  <rect x="1130" y="790" width="190" height="120" rx="7" class="support"/>
+  <text x="1148" y="826" class="blockTitle">TCA9548A</text>
+  <text x="1148" y="854" class="blockText">I2C2</text>
+  <text x="1148" y="880" class="small">8 通道 mux</text>
+  <path d="M 1000 600 L 1130 885" class="wire"/>
+
+  <rect x="1435" y="770" width="195" height="58" rx="7" class="sensor"/>
+  <text x="1452" y="796" class="blockText">左侧 M2 · VL53L1X</text>
+  <text x="1452" y="818" class="small">CH0</text>
+
+  <rect x="1435" y="838" width="195" height="58" rx="7" class="sensor"/>
+  <text x="1452" y="864" class="blockText">右侧 M3 · VL53L1X</text>
+  <text x="1452" y="886" class="small">CH1</text>
+
+  <rect x="1435" y="906" width="195" height="58" rx="7" class="sensor"/>
+  <text x="1452" y="932" class="blockText">下向 M4 · VL53L1X</text>
+  <text x="1452" y="954" class="small">CH2</text>
+
+  <path d="M 1320 870 L 1435 799" class="wire"/>
+  <path d="M 1320 890 L 1435 867" class="wire"/>
+  <path d="M 1320 910 L 1435 935" class="wire"/>
+
+  <rect x="570" y="700" width="430" height="280" rx="8" class="interface"/>
+  <text x="605" y="742" class="section">外部接口</text>
+  <text x="605" y="780" class="blockText">USART2 · ELRS / CRSF 接收机</text>
+  <text x="605" y="811" class="blockText">USART3 · GPS / 外部罗盘</text>
+  <text x="605" y="842" class="blockText">USART6 · 数字 VTX / 调试</text>
+  <text x="605" y="873" class="blockText">TIM1 / TIM8 · 4 路 DShot</text>
+  <text x="605" y="904" class="blockText">USB-C · SWD · 蜂鸣器 / LED</text>
+  <text x="605" y="940" class="small">所有外接连接器加 ESD、限流和应力释放</text>
+  <path d="M 785 630 L 785 700" class="wire"/>
+
+  <rect x="50" y="1010" width="1580" height="22" rx="5" fill="#eef1f4"/>
+  <text x="65" y="1027" class="small">设计基线：4 层板 · 2S 数字负载 · 外部电调 · 不集成无线发射功率级 · 嘉立创 SMT 料号下单前复核</text>
+</svg>
+

@@ -13,6 +13,7 @@
 | `TASK-20261211-003_DSH_ONBOARDING` | DSH 项目上岗与规则确认 | `DONE` | `TASK-20261211-003_DSH_ONBOARDING/plan.md` | DSH | `reviews/TASK-20261211-003_DSH_ONBOARDING_review.md` |
 | `TASK-20261211-004_DSH_GUI_VISIBILITY` | DSH 桌面可见工作区 | `DONE` | `TASK-20261211-004_DSH_GUI_VISIBILITY/plan.md` | Codex | 可见会话与 `workspace.json` 已验证 |
 | `TASK-20261211-005_DSH_DEFAULT_MODEL` | DSH 默认模型设置 | `DONE` | `TASK-20261211-005_DSH_DEFAULT_MODEL/plan.md` | Codex | YAML、配置 dump 和实际调用已验证 |
+| `TASK-20261211-006_FC_CHIPSET_TOF_MOUNT` | 飞控芯片选型与 ToF 安装评审 | `DONE` | `TASK-20261211-006_FC_CHIPSET_TOF_MOUNT/plan.md` | DSH | `reviews/TASK-20261211-006_FC_CHIPSET_TOF_MOUNT_review.md` |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 

@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v1.4  
+> 版本：v1.5  
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -236,6 +236,8 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - `TASK-20261211-003_DSH_ONBOARDING` 已由 DSH 执行并通过 Codex 评审。
 - DSH 桌面应用中已显示 `4_axis_tof_ws`，并完成首个可见只读会话。
 - DSH 全局、desktop 和 headless 默认模型已统一为 `DeepSeek V4.1 Flash 1017`，实际调用已验证。
-- 飞控和 ToF 技术设计任务尚未批准或发布。
+- 飞控芯片选型与 ToF 安装方案已完成 v0.1，经 DSH 独立评审后修订为 v0.2。
+- v0.2 已关闭 MCU 引脚、电源链、ToF 功耗和机械图阻塞项。
+- 飞控板框、电调形式、接收机和真实机架仍待确认，尚未进入原理图阶段。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。
 
