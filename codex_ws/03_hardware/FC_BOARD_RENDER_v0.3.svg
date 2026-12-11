@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <linearGradient id="pcbGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c28"/>
+      <stop offset="0.55" stop-color="#0b211e"/>
+      <stop offset="1" stop-color="#071714"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2d58b"/>
+      <stop offset="1" stop-color="#a97727"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#07100e" flood-opacity="0.28"/>
+    </filter>
+    <style>
+      .title { font: 700 34px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17202b; }
+      .subtitle { font: 400 18px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #5e6c7b; }
+      .section { font: 700 23px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #243344; }
+      .label { font: 700 16px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #243344; }
+      .small { font: 400 13px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #5d6a78; }
+      .chipText { font: 700 12px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #d9e2e8; text-anchor: middle; }
+      .chipSub { font: 400 9px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #9fb0ba; text-anchor: middle; }
+      .tofText { font: 700 12px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #fff3e7; text-anchor: middle; }
+      .pin { stroke: #b7c2c9; stroke-width: 2; }
+      .trace { stroke: #c7a65d; stroke-width: 2; fill: none; opacity: 0.25; }
+      .callout { stroke: #8794a3; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1200" fill="#eef2f5"/>
+  <text x="60" y="58" class="title">六向 ToF 微型飞控板 · 概念渲染</text>
+  <text x="60" y="91" class="subtitle">v0.3 · 30.5 × 30.5 mm · 4 层板 · STM32F405 · 1× VL53L5CX + 5× VL53L1X · 嘉立创 SMT 方向</text>
+
+  <rect x="45" y="120" width="1010" height="1005" rx="10" fill="#ffffff" stroke="#d4dae1"/>
+  <text x="75" y="163" class="section">顶视图 · 器件与连接器布局</text>
+
+  <g filter="url(#shadow)">
+    <rect x="180" y="250" width="600" height="600" rx="38" fill="url(#pcbGrad)" stroke="#d7b15f" stroke-width="3"/>
+  </g>
+
+  <path d="M 235 310 L 720 310 L 720 790 L 235 790 Z" class="trace"/>
+  <path d="M 260 355 L 260 745 M 305 355 L 305 745 M 350 355 L 350 745 M 395 355 L 395 745 M 440 355 L 440 745 M 485 355 L 485 745 M 530 355 L 530 745 M 575 355 L 575 745 M 620 355 L 620 745 M 665 355 L 665 745 M 710 355 L 710 745" class="trace"/>
+  <path d="M 240 370 L 720 370 M 240 415 L 720 415 M 240 460 L 720 460 M 240 505 L 720 505 M 240 550 L 720 550 M 240 595 L 720 595 M 240 640 L 720 640 M 240 685 L 720 685 M 240 730 L 720 730" class="trace"/>
+
+  <g>
+    <circle cx="229" cy="299" r="12" fill="#0a1b18" stroke="url(#goldGrad)" stroke-width="5"/>
+    <circle cx="731" cy="299" r="12" fill="#0a1b18" stroke="url(#goldGrad)" stroke-width="5"/>
+    <circle cx="229" cy="801" r="12" fill="#0a1b18" stroke="url(#goldGrad)" stroke-width="5"/>
+    <circle cx="731" cy="801" r="12" fill="#0a1b18" stroke="url(#goldGrad)" stroke-width="5"/>
+  </g>
+
+  <!-- MCU -->
+  <rect x="438" y="510" width="210" height="210" rx="10" fill="#171a1d" stroke="#55626d" stroke-width="3"/>
+  <rect x="467" y="539" width="152" height="152" rx="6" fill="none" stroke="#38434c" stroke-width="2"/>
+  <text x="543" y="604" class="chipText" style="font-size:16px">STM32F405RGT6</text>
+  <text x="543" y="628" class="chipSub">LQFP-64 · 168 MHz</text>
+  <g class="pin">
+    <path d="M 448 520 L 430 520 M 458 520 L 440 520 M 468 520 L 450 520 M 478 520 L 460 520 M 488 520 L 470 520 M 498 520 L 480 520 M 508 520 L 490 520 M 518 520 L 500 520"/>
+    <path d="M 448 710 L 430 710 M 458 710 L 440 710 M 468 710 L 450 710 M 478 710 L 460 710 M 488 710 L 470 710 M 498 710 L 480 710 M 508 710 L 490 710 M 518 710 L 500 710"/>
+    <path d="M 448 530 L 448 512 M 448 550 L 448 532 M 448 570 L 448 552 M 448 590 L 448 572 M 448 610 L 448 592 M 448 630 L 448 612 M 448 650 L 448 632 M 448 670 L 448 652 M 448 690 L 448 672"/>
+    <path d="M 638 530 L 638 512 M 638 550 L 638 532 M 638 570 L 638 552 M 638 590 L 638 572 M 638 610 L 638 592 M 638 630 L 638 612 M 638 650 L 638 632 M 638 670 L 638 652 M 638 690 L 638 672"/>
+  </g>
+
+  <!-- IMU -->
+  <rect x="582" y="410" width="62" height="74" rx="5" fill="#253039" stroke="#78909c" stroke-width="2"/>
+  <text x="613" y="449" class="chipText">IMU</text>
+  <text x="613" y="466" class="chipSub">ICM-42688-P</text>
+  <circle cx="613" cy="386" r="9" fill="#596a74"/>
+  <text x="613" y="388" class="chipSub">SPI1</text>
+
+  <!-- Barometer -->
+  <rect x="655" y="478" width="44" height="44" rx="5" fill="#2d3942" stroke="#78909c" stroke-width="2"/>
+  <text x="677" y="505" class="chipText" style="font-size:10px">BMP390</text>
+
+  <!-- Flash -->
+  <rect x="610" y="650" width="115" height="70" rx="5" fill="#25282b" stroke="#6d7780" stroke-width="2"/>
+  <text x="667" y="681" class="chipText">W25Q128JV</text>
+  <text x="667" y="699" class="chipSub">16 MB BLACKBOX</text>
+
+  <!-- Mux -->
+  <rect x="329" y="480" width="104" height="142" rx="6" fill="#25282b" stroke="#6d7780" stroke-width="2"/>
+  <text x="381" y="538" class="chipText">TCA9548A</text>
+  <text x="381" y="558" class="chipSub">I2C MUX · 0x70</text>
+  <g class="pin">
+    <path d="M 340 492 L 320 492 M 360 492 L 340 492 M 380 492 L 360 492 M 400 492 L 380 492 M 420 492 L 400 492"/>
+    <path d="M 340 610 L 320 610 M 360 610 L 340 610 M 380 610 L 360 610 M 400 610 L 380 610 M 420 610 L 400 610"/>
+  </g>
+
+  <!-- Power section -->
+  <rect x="242" y="340" width="105" height="82" rx="5" fill="#3b342a" stroke="#b8904b" stroke-width="2"/>
+  <text x="294" y="370" class="chipText">5V BUCK</text>
+  <text x="294" y="388" class="chipSub">TPS62130A</text>
+  <text x="294" y="404" class="chipSub">3A</text>
+
+  <rect x="242" y="625" width="90" height="76" rx="5" fill="#3b342a" stroke="#b8904b" stroke-width="2"/>
+  <text x="287" y="654" class="chipText">3V3 BUCK</text>
+  <text x="287" y="672" class="chipSub">TPS6282533</text>
+  <text x="287" y="688" class="chipSub">2A</text>
+
+  <rect x="512" y="790" width="105" height="42" rx="5" fill="#3b342a" stroke="#b8904b" stroke-width="2"/>
+  <text x="565" y="816" class="chipText">ToF LOAD SW</text>
+
+  <!-- ToF connectors -->
+  <g>
+    <rect x="430" y="214" width="100" height="32" rx="5" fill="#3f3023" stroke="#e08b37" stroke-width="3"/>
+    <text x="480" y="236" class="tofText">M1 · 前向</text>
+    <rect x="430" y="854" width="100" height="32" rx="5" fill="#1d3a31" stroke="#41a98b" stroke-width="3"/>
+    <text x="480" y="876" class="tofText">M2 · 后向</text>
+    <rect x="147" y="525" width="32" height="100" rx="5" fill="#1d3a31" stroke="#41a98b" stroke-width="3"/>
+    <text x="163" y="576" class="tofText" transform="rotate(-90 163 576)">M3 · 左</text>
+    <rect x="781" y="525" width="32" height="100" rx="5" fill="#1d3a31" stroke="#41a98b" stroke-width="3"/>
+    <text x="797" y="576" class="tofText" transform="rotate(90 797 576)">M4 · 右</text>
+    <rect x="607" y="214" width="90" height="32" rx="5" fill="#1d3a31" stroke="#41a98b" stroke-width="3"/>
+    <text x="652" y="236" class="tofText">M5 · 上</text>
+    <rect x="293" y="854" width="90" height="32" rx="5" fill="#1d3a31" stroke="#41a98b" stroke-width="3"/>
+    <text x="338" y="876" class="tofText">M6 · 下</text>
+  </g>
+
+  <!-- External connectors -->
+  <rect x="697" y="230" width="62" height="18" rx="4" fill="#30383f" stroke="#aab4bc"/>
+  <text x="728" y="203" class="small" text-anchor="middle">GPS / MAG</text>
+  <rect x="697" y="270" width="62" height="18" rx="4" fill="#30383f" stroke="#aab4bc"/>
+  <text x="728" y="307" class="small" text-anchor="middle">VTX</text>
+  <rect x="697" y="310" width="62" height="18" rx="4" fill="#30383f" stroke="#aab4bc"/>
+  <text x="728" y="348" class="small" text-anchor="middle">RX</text>
+
+  <rect x="788" y="396" width="50" height="80" rx="6" fill="#c2c9cf" stroke="#697681" stroke-width="2"/>
+  <rect x="798" y="408" width="30" height="56" rx="8" fill="#262b30"/>
+  <text x="813" y="500" class="small" text-anchor="middle">USB-C</text>
+
+  <rect x="525" y="854" width="118" height="18" rx="4" fill="#30383f" stroke="#aab4bc"/>
+  <text x="584" y="895" class="small" text-anchor="middle">4-in-1 ESC</text>
+
+  <rect x="250" y="808" width="82" height="18" rx="4" fill="#30383f" stroke="#aab4bc"/>
+  <text x="291" y="846" class="small" text-anchor="middle">SWD</text>
+  <circle cx="654" cy="752" r="8" fill="#d5a742"/>
+  <circle cx="682" cy="752" r="8" fill="#4a9bd8"/>
+
+  <!-- Labels -->
+  <line x1="480" y1="214" x2="480" y2="170" class="callout"/>
+  <text x="480" y="157" class="label" text-anchor="middle">M1 前向 · I2C1 专用</text>
+  <line x1="480" y1="886" x2="480" y2="926" class="callout"/>
+  <text x="480" y="950" class="label" text-anchor="middle">M2 后向 · I2C2 mux CH0</text>
+  <line x1="147" y1="575" x2="105" y2="575" class="callout"/>
+  <text x="98" y="570" class="label" text-anchor="end">M3 左侧</text>
+  <text x="98" y="590" class="small" text-anchor="end">mux CH1</text>
+  <line x1="813" y1="575" x2="865" y2="575" class="callout"/>
+  <text x="872" y="570" class="label">M4 右侧</text>
+  <text x="872" y="590" class="small">mux CH2</text>
+
+  <rect x="75" y="996" width="940" height="95" rx="8" fill="#f4f6f8" stroke="#d4dae1"/>
+  <text x="95" y="1026" class="label">六向 ToF 连接器</text>
+  <text x="95" y="1053" class="small">M1 前向：VL53L5CX / I2C1　M2 后向：VL53L1X / CH0　M3 左：CH1　M4 右：CH2　M5 上：CH3　M6 下：CH4</text>
+  <text x="95" y="1076" class="small">全部 XSHUT 为 MCU 开漏驱动；INT 和 I2C 高电平不得超过 3.3V。</text>
+
+  <rect x="1085" y="120" width="665" height="510" rx="10" fill="#ffffff" stroke="#d4dae1"/>
+  <text x="1115" y="163" class="section">六向感知与总线分配</text>
+
+  <g transform="translate(1415 385)">
+    <circle cx="0" cy="-150" r="76" fill="#fff3e7" stroke="#e08b37" stroke-width="4"/>
+    <text x="0" y="-155" class="label" text-anchor="middle">M1 前</text>
+    <text x="0" y="-132" class="small" text-anchor="middle">L5CX</text>
+    <circle cx="0" cy="150" r="52" fill="#e8f7f2" stroke="#2f9479" stroke-width="4"/>
+    <text x="0" y="147" class="label" text-anchor="middle">M2 后</text>
+    <text x="0" y="169" class="small" text-anchor="middle">L1X</text>
+    <circle cx="-150" cy="0" r="52" fill="#e8f7f2" stroke="#2f9479" stroke-width="4"/>
+    <text x="-150" y="-3" class="label" text-anchor="middle">M3 左</text>
+    <text x="-150" y="19" class="small" text-anchor="middle">L1X</text>
+    <circle cx="150" cy="0" r="52" fill="#e8f7f2" stroke="#2f9479" stroke-width="4"/>
+    <text x="150" y="-3" class="label" text-anchor="middle">M4 右</text>
+    <text x="150" y="19" class="small" text-anchor="middle">L1X</text>
+    <circle cx="72" cy="-70" r="42" fill="#e8f7f2" stroke="#2f9479" stroke-width="3"/>
+    <text x="72" y="-74" class="small" text-anchor="middle">M5 上</text>
+    <text x="72" y="-56" class="small" text-anchor="middle">CH3</text>
+    <circle cx="-72" cy="70" r="42" fill="#e8f7f2" stroke="#2f9479" stroke-width="3"/>
+    <text x="-72" y="66" class="small" text-anchor="middle">M6 下</text>
+    <text x="-72" y="84" class="small" text-anchor="middle">CH4</text>
+  </g>
+
+  <text x="1115" y="570" class="label">电源与接口</text>
+  <text x="1115" y="599" class="small">2S VBAT → TPS62130A 5V/3A → TPS6282533DMQR 3.3V/2A</text>
+  <text x="1115" y="624" class="small">TPS7A2033 仅供 IMU/气压计；TCA9548A 地址 0x70；BMP390 地址 0x76。</text>
+
+  <rect x="1085" y="650" width="665" height="475" rx="10" fill="#ffffff" stroke="#d4dae1"/>
+  <text x="1115" y="693" class="section">等轴测概念外观</text>
+
+  <g transform="translate(1195 785)">
+    <polygon points="45,175 250,68 520,185 315,302" fill="#0b211e" stroke="#c8a65c" stroke-width="4"/>
+    <polygon points="45,175 315,302 315,330 45,203" fill="#071714"/>
+    <polygon points="315,302 520,185 520,214 315,330" fill="#061210"/>
+
+    <circle cx="92" cy="172" r="8" fill="#071714" stroke="#d8b262" stroke-width="3"/>
+    <circle cx="278" cy="86" r="8" fill="#071714" stroke="#d8b262" stroke-width="3"/>
+    <circle cx="475" cy="192" r="8" fill="#071714" stroke="#d8b262" stroke-width="3"/>
+    <circle cx="289" cy="284" r="8" fill="#071714" stroke="#d8b262" stroke-width="3"/>
+
+    <g transform="translate(248 142) skewY(-23)">
+      <rect x="0" y="0" width="90" height="90" rx="5" fill="#171a1d" stroke="#5f6b74" stroke-width="2"/>
+      <rect x="13" y="13" width="64" height="64" fill="none" stroke="#3d4850"/>
+      <text x="45" y="43" class="chipText">F405</text>
+      <text x="45" y="60" class="chipSub">LQFP-64</text>
+    </g>
+    <g transform="translate(375 170) skewY(23)">
+      <rect x="0" y="0" width="32" height="38" rx="3" fill="#263039" stroke="#78909c"/>
+      <text x="16" y="23" class="chipSub">IMU</text>
+    </g>
+    <g transform="translate(186 178) skewY(-23)">
+      <rect x="0" y="0" width="47" height="62" rx="3" fill="#25282b" stroke="#6d7780"/>
+      <text x="23" y="33" class="chipSub">MUX</text>
+    </g>
+
+    <rect x="33" y="182" width="44" height="14" rx="3" fill="#3f3023" stroke="#e08b37"/>
+    <rect x="300" y="294" width="44" height="14" rx="3" fill="#1d3a31" stroke="#41a98b"/>
+    <rect x="506" y="226" width="14" height="44" rx="3" fill="#1d3a31" stroke="#41a98b"/>
+    <rect x="58" y="230" width="14" height="44" rx="3" fill="#1d3a31" stroke="#41a98b"/>
+
+    <path d="M 325 112 L 378 86" class="callout"/>
+    <text x="386" y="82" class="small">M1 前向 JST-SH</text>
+    <path d="M 315 318 L 360 345" class="callout"/>
+    <text x="368" y="350" class="small">M2 后向</text>
+  </g>
+
+  <rect x="45" y="1140" width="1705" height="35" rx="6" fill="#dfe5ea"/>
+  <text x="65" y="1163" class="small">概念布局非最终布线：进入 PCB 前需冻结机架孔距、电调连接器、接收机型号和六路 ToF 模块实物尺寸。</text>
+</svg>
+
