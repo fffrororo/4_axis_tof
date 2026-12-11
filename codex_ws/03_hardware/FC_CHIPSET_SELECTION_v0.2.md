@@ -35,7 +35,7 @@
 | ToF 组电源开关 | `TPS22918DBVR` | SOT-23-6 | 5.5V，2A 负载开关 | 可由 MCU 整组复位 ToF | `TPS22917` |
 | USB ESD | `USBLC6-2SC6` | SOT-23-6 | USB D+/D-/VBUS 保护 | 通用、成本低 | `USBLC6-2SC6Y` |
 | ToF/I2C ESD | `TPD4E05U06DQAR` | USON-10 | 4 通道 5.5V ESD | 保护外接传感器总线 | `TPD4E05U06` 替代封装 |
-| LED 电平转换 | `74LVC1T45GW,125` | SOT-23-6 | 3.3V -> 5V | WS2812 数据电平匹配 | 直连并降低可靠性 |
+| LED 电平转换 | `SN74LVC1T45DBVR` | SOT-23-6 | 3.3V -> 5V | WS2812 数据电平匹配 | 直连并降低可靠性 |
 | 反接保护 PMOS | `DMP3098L-7` | SOT-23 | 30V，低导通电阻 | 简化 2S 输入保护 | `AO3401A` |
 | 电源指示/状态 | 常规 LED | 0603 | 5V/3.3V/状态 | 便于首板调试 |  |
 
