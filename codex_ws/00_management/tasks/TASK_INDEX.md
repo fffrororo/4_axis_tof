@@ -16,6 +16,7 @@
 | `TASK-20261211-006_FC_CHIPSET_TOF_MOUNT` | 飞控芯片选型与 ToF 安装评审 | `DONE` | `TASK-20261211-006_FC_CHIPSET_TOF_MOUNT/plan.md` | DSH | `reviews/TASK-20261211-006_FC_CHIPSET_TOF_MOUNT_review.md` |
 | `TASK-20261211-007_DISABLE_SCHEDULED_DSH` | 关闭 DSH 自动计划任务 | `DONE` | `TASK-20261211-007_DISABLE_SCHEDULED_DSH/plan.md` | Codex | 任务状态 Disabled，Next Run Time N/A |
 | `TASK-20261211-008_SIX_TOF_BOARD_RENDER` | 六向 ToF 飞控板概念渲染 | `DONE` | `TASK-20261211-008_SIX_TOF_BOARD_RENDER/plan.md` | Codex | v0.3 架构、SVG 和 PNG 已验证 |
+| `TASK-20261211-009_PX4_ROS2_ARCHITECTURE_REVIEW` | PX4 + ROS2 与 TIO-Former 架构评估 | `DONE` | `TASK-20261211-009_PX4_ROS2_ARCHITECTURE_REVIEW/plan.md` | Codex | 结论：H743 飞控 + 独立伴飞板，等待用户冻结 BOM |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 

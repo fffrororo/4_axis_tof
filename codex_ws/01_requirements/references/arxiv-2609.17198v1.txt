@@ -1,0 +1,992 @@
+
+===== PAGE 1 =====
+TIO-Former: Ultra-Lightweight 6-Directional ToF-Inertial Odometry for
+Nano-UAVs via a Streaming Causal Transformer
+Yang Liu†1,2, Yifan He†2, Wenhao Zhao†2, Xiangyu Mo2, Yang Xu2, Hao Wei2,
+Mingze Ma2, Huan Li2, Yifan Wu2, Fei Gao1,2, Zipeng Dai2, Xin Zhou*1,2
+1Zhejiang University, Hangzhou, China
+2Differential Robotics, Hangzhou, China
+†These authors contributed equally to this work.
+*Corresponding author. E-mail: 923137104@qq.com (Xin Zhou).
+Abstract—Autonomous nano-UAV navigation requires ac-
+curate ego-motion estimation under stringent size, weight,
+power, and computing (SWaP-C) constraints, where visual
+sensorsandLiDARsexceedpayloadlimits,opticalflowdegrades
+in low-texture scenes, and inertial-only state estimation is
+susceptibletoaccumulateddrift.Whilemulti-zonetime-of-flight
+(ToF) arrays provide a lightweight metric complement, 6-DoF
+estimation from merely 384 ranges per frame is challenged
+by invalid returns, anisotropic observability, and temporal
+computational scaling. We propose TIO-FORMER, a camera-
+free, optical-flow-free, and mapless range-inertial odometry
+framework driven by an IMU and an ultra-lightweight (15 g)
+payload of six orthogonal 8×8 ToF arrays. Our frontend
+pairs consecutive range grids with a bilateral gated difference,
+whileIMU-guidedcross-attentiondynamicallyroutesdirectional
+features conditioned on platform kinematics. A Streaming
+Causal Transformer couples an uncompressed Local KV cache
+with compressed Chunk-FIFO memory, maintaining bounded
+inference cost and memory footprint independent of flight
+duration.Inreal-flightevaluations,TIO-FORMERreducesopen-
+Fig.1. OverviewofTIO-FORMER.(a)Real-worldflight.(b)Six-direction
+loop position error by 54.4% compared to nano-UAV optical ToFsensingwithsix8×8arraysanda15gToFpayload.(c)Open-loop
+flow and by 66.4%–89.1% over learned inertial baselines. We 3Dtrajectorycomparisonagainstgroundtruth(GT),CrazyflieFlow,AirIO,
+also evaluate performance across multiple environments and andTLIO.ThebottomrowsummarizespositionATEandonboardlatency;
+robustness under severe sensing degradation. Deployed on an streaminginferencerunsat15Hz.
+edge RISC-V companion computer, TIO-FORMER achieves
+a P95 latency of 10.466 ms and peak resident memory of supply 384 direct range measurements per frame with
+6.324MiB(<5%systemRAM),demonstratingthatsparserange
+negligible bandwidth overhead.
+sensing provides practical geometric anchoring for resource-
+Prior sparse-ToF navigation has largely targeted reactive
+constrained micro-aerial robots. Code is available at https:
+//github.com/Ly041021/TIO-Former. obstacleavoidance,pre-mappedlocalization,orplanarSLAM
+assisted by optical flow [4]–[6]. In this paper, we show
+I. INTRODUCTION that such ultra-sparse range sensing can support continuous,
+Deploying autonomous nano-scale unmanned aerial ve- standalone 6-DoF range-inertial odometry without cameras,
+hicles (nano-UAVs) in confined, GPS-denied environments optical flow, or prior maps. Realizing this capability re-
+demands accurate and drift-resilient ego-motion estimation quires addressing three coupled challenges: (i) measurement
+under stringent size, weight, power, and computing (SWaP- dropouts and invalid returns introduce spurious inter-frame
+C) budgets. While visual-inertial odometry (VIO) and Li- range transitions; (ii) directional observability varies dy-
+DAR SLAM provide rich geometric constraints [1], [2], namically with platform motion and scene layout; and (iii)
+their physical payload and computational burdens remain maintaining temporal context over continuous flights quickly
+prohibitive for gram-scale platforms. Downward optical flow breaches onboard memory and latency bounds.
+offersalightweightalternative[3],butdegradesseverelyover Simple zero-padding or heuristic imputation of missing
+low-texture surfaces or in dim lighting; range-based height returns creates artificial motion discontinuities across validity
+estimates can also become unreliable over uneven terrain. transitions. Furthermore, sparse range observations constrain
+Inertial-only state estimation operates independently of visual spatial motion axes anisotropically, making uniform fea-
+appearance but remains susceptible to accumulated drift. ture pooling suboptimal and demanding motion-conditioned
+Multi-zone time-of-flight (ToF) arrays present an attractive geometric fusion. While temporal context is critical to
+metric alternative: arranged orthogonally, six 8×8 sensors resolve geometric degeneracies, storing an uncompressed
+6202
+peS
+51
+]OR.sc[
+1v89171.9062:viXra
+===== PAGE 2 =====
+key–valuehistoryscaleslinearlywithflightduration.Aviable been explored [8], they depend on bulky, high-bandwidth
+estimatormustthereforeexplicitlygatemeasurementvalidity, LiDAR sensors. In contrast, our work achieves standalone
+dynamically route directional observations using inertial 6-DoF relative state estimation without cameras, optical flow,
+context, and retain recent temporal detail and compressed or prior maps, operating exclusively on six orthogonal 8×8
+earlier context within fixed per-step compute and memory ToF arrays and a single IMU.
+budgets.
+B. Learned Odometry and Temporal Fusion
+To address these challenges, we propose TIO-FORMER
+Learned inertial odometry models regress relative dis-
+(Fig. 1), an end-to-end learned range-inertial odometry
+placements or synthetic kinematic measurements to mitigate
+framework. First, consecutive range grids are coupled with a
+integration drift [9]–[11]. Recent efforts improve IMU fea-
+bilateral gated difference, which weights inter-frame range
+ture observability [12], incorporate aerodynamic priors via
+changes by measurement reliability at both temporal end-
+Transformers and extended Kalman filters [13], optimize
+points,retainingabsolutemetricdepthwhilesuppressingarti-
+microcontroller deployment [14], and learn transferable
+facts from missing returns. Second, inertial features extracted
+inertial representations [15]. While these approaches rely
+over a short temporal window dynamically query directional
+solely on proprioceptive sensing, our framework introduces
+ToF tokens through cross-attention, prioritizing geometri-
+sparse exteroceptive range measurements to continuously
+cally informative views conditioned on the instantaneous
+anchor dead reckoning against external geometry.
+motion state. Third, a Streaming Causal Transformer pairs an
+Multimodal learning frameworks fuse heterogeneous
+uncompressed Local KV cache with bounded Chunk-FIFO
+streams to improve estimation robustness [16]–[18], fre-
+memory, maintaining bounded per-step inference cost and
+quently utilizing cross-attention for inter-modal align-
+memory footprint independent of trajectory duration. Finally,
+ment [19] and causal attention for temporal tracking [20].
+multi-horizon trajectory supervision reinforces integrated
+trajectory consistency on the 𝑆𝐸(3) manifold alongside step- Rather than adopting generic feature concatenation, we
+formulate directional cross-attention where inertial motion
+wise relative pose regression.
+queries selectively retrieve spatial tokens across six discrete
+Our primary contributions are summarized as follows:
+physical directions, dynamically down-weighting degraded
+• A camera-free, optical-flow-free, and mapless 6-DoF
+or uninformative views.
+range-inertial odometry framework driven solely by an
+Recurrent networks summarize history in a fixed-size
+IMU and six orthogonal 8×8 ToF arrays with a total
+state, whereas unrestricted causal Transformer caches grow
+ToF sensor mass of 15 g, enabling continuous metric
+with flight duration. Sliding windows bound this growth
+localization.
+but discard older tokens. Our two-tier memory combines an
+• A reliability-gated range frontend and an IMU-guided
+uncompressed Local KV cache with fixed-capacity Chunk-
+directional cross-attention module, coupled with a two-
+FIFO memory of learned summaries, preserving recent detail
+tier streaming Transformer that maintains bounded per-
+and compressed earlier context within bounded inference and
+step inference cost and memory footprint independent
+memory budgets.
+of flight duration.
+• Full-stack onboard deployment on a nano-UAV and III. METHODOLOGY
+evaluation across a real-flight benchmark (> 4.5 km A. State and Inputs
+over four distinct indoor scenes), demonstrating real-
+Let T𝑡 = (R𝑡 ,p𝑡) ∈ SE(3) denote the transformation
+time edge execution on a low-power RISC-V SoC while
+from the body frame to the world frame at time step 𝑡.
+significantly outperforming commercial optical flow and
+At each 15 Hz cycle, the system receives six orthogonal ToF
+learned inertial baselines. grids D
+𝑡
+(𝑖) ∈R8×8 (𝑖 =1,...,6), collectively denoted as D𝑡,
+alongside synchronized 200 Hz IMU angular velocities and
+II. RELATEDWORK
+linear accelerations resampled within the interval [𝜏 𝑡−1 ,𝜏 𝑡]
+A. Lightweight Perception and Sparse Range Sensing to form I𝑡 ∈ R8×6. Raw millimeter ranges are converted to
+Visual-inertial odometry (VIO) and LiDAR SLAM deliver meters(𝑑 =10−3𝑑 mm )toalignwithSIinertialunits,retaining
+robust metric state estimation [1], [2], yet their sensing absolute metric scale without artificial normalization.
+payloads and computational demands exceed the SWaP-C The relative motion target ΔT𝑡 = T 𝑡 − − 1 1 T𝑡 comprises the
+envelopeofnano-UAVs.Downwardopticalflowenableslow- body-frame translation Δp𝑡 = R⊤ 𝑡−1 (p𝑡 −p𝑡−1 ) and relative
+power velocity estimation [3], and PULP-DroNet demon- rotation ΔR𝑡 =R⊤ 𝑡−1 R𝑡. Given the predicted relative transla-
+strates microcontroller-class visual navigation [7]; however, tion Δpˆ𝑡 and axis-angle rotation vector Δ𝝓ˆ 𝑡, the trajectory is
+vision-based cues degrade drastically under aggressive ma- recursively integrated as:
+neuvers, motion blur, or poor illumination. Multi-zone time- ΔRˆ 𝑡 =exp([Δ𝝓ˆ 𝑡] × ),
+of-flight (ToF) arrays provide direct metric range constraints (1)
+at ultra-low spatial resolution. Prior studies utilize matrix Rˆ 𝑡 =Rˆ 𝑡−1 ΔRˆ 𝑡 , pˆ𝑡 =pˆ𝑡−1 +Rˆ 𝑡−1 Δpˆ𝑡 .
+ToFprimarilyforreactiveobstacleavoidance[4],localization Here [a] b = a × b defines the skew-symmetric cross-
+×
+against pre-built maps [5], or planar swarm SLAM aided product matrix, and (·)∨ is its inverse map, satisfying
+by optical flow [6]. While dense range-inertial systems have ([a] )∨ = a. The operators exp and log denote the matrix
+×
+===== PAGE 3 =====
+Fig.2. ArchitectureofTIO-FORMER.Causalimputationandthebilateralgateddifferencefeedaweight-sharedCNNandacross-viewTransformer.IMU
+queriesthenaggregatethesixdirectionalToFtokens,whileaStreamingCausalTransformercombinesaLocalKVcachewithcompressedChunk-FIFO
+memoryforboundedstreaminginference.
+exponential and logarithm. Because body-frame translations (a) Causal imputation
+are accumulated using the estimated orientations, orientation
+Current valid neighbors
+errors also contribute to positional drift, motivating multi- Filled
+Fill
+horizon trajectory supervision. Past observations A = 0
+Imputed values remain unreliable; no future inputs.
+B. Reliability-Aware ToF Encoding
+(b) Bilateral gated difference
+The operations below apply independently to each sensor At−1 At Joint gate ΔDt
+grid; the directional index (𝑖) is omitted until inter-view 0 0 ⊙ = 0 0
+⊙(D̃ t−D̃ t−1)
+0 0
+fusion. Let D˜ 𝑡 denote a causally imputed range grid and ΔD𝑡 0 0 0 0 0 0
+denote the bilateral gated difference. Either endpoint invalid → zero difference
+Reliability and causal imputation. Specular reflections,
+Fig.3. Causalimputationandthebilateralgateddifference,illustratedwith
+multi-path interference, and out-of-range surfaces frequently
+schematicgridexcerptsandbinaryreliabilitymasks.(a)Invalidentriesare
+cause missing returns or heavy measurement noise in multi- filledusingcurrentvalidneighborsandpastobservationswhileretaining
+zone ToF sensors. Furthermore, sudden transitions between zeroreliability(hatchedorangecells).(b)Theelement-wiseproductofthe
+masksat𝑡−1and𝑡 gatestherangedifference:aninvalidendpointyields
+validreturnsandzero/defaultvaluesinducespuriousapparent
+zero,whilegreencellsretaindifferencesvalidatbothendpoints.
+motion. We decouple geometric structure from measurement
+validity by constructing a deterministic reliability mask A𝑡 ∈ degradation masks and autoregressive noise during training.
+[0,1]8×8 based on sensor return status 𝑠 and measured range Training sequences undergo corruption with probability 0.6:
+𝑑:
+discrete, spatial-patch, or temporal-burst masks with missing
+𝑤(𝑑,𝑠) =I[0.015≤ 𝑑 ≤4.0]
+ 1
+0
+,
+.5,
+𝑠
+𝑠
+=
+=
+0
+1
+,
+0, (2)
+r
+w
+a
+e
+ti
+i
+o
+g
+s
+ht
+𝜌
+s
+∈
+of
+{0
+⌊
+.
+𝜌
+1
+|
+,
+Ω
+0
+v
+.
+a
+3
+li
+,
+d
+0
+|⌋
+.5
+v
+}
+a
+z
+li
+e
+d
+ro
+pi
+o
+x
+u
+e
+t
+ls
+bo
+p
+t
+r
+h
+io
+r
+r
+an
+to
+ge
+i
+s
+m
+a
+p
+n
+u
+d
+ta
+r
+t
+e
+io
+li
+n
+a
+.
+bi
+R
+li
+e
+ty
+-
+tained returns are perturbed with autoregressive colored noise
+
+
+0, otherwise,
+𝑛 𝑡 = 𝛾𝑛 𝑡−1 +𝜖 𝑡, where 𝛾 = 0.9 and 𝜖 𝑡 ∼ N(0,(1−𝛾2)𝜎2)
+where the sensor status flag 𝑠 reflects measurement con- with 𝜎 =0.01 m.
+fidence: 𝑠 = 0 indicates a verified valid return, while Bilateral gated difference. Here, bilateral refers to joint
+𝑠 = 10 denotes a newly acquired target not detected in gating by the reliability weights at both temporal endpoints,
+𝑡−1 and 𝑡:
+the preceding cycle (metrically valid but lacking temporal
+tracking continuity). All other status codes (e.g., weak ΔD𝑡 =A𝑡−1 ⊙A𝑡 ⊙ (D˜ 𝑡 −D˜ 𝑡−1 ),
+s m ig e n as a u l, re e m xc e e n s t s s iv ( e 𝑤 n = ois 0 e ) , . o P r ix n e o ls n- w de it t h ec 𝑠 tio = ns 1 ) 0 in a d re ic a a s te sig in n v e a d lid a X𝑡 =Cat(D˜ 𝑡−1 ,D˜ 𝑡 ,ΔD𝑡) ∈R3×8×8. (3)
+reduced weight of 0.5 and excluded as spatial interpolation The three-channel input provides an explicit inductive
+donors.Invalidpixelsarecausallyimputedusingvalidspatial bias by representing metric scene geometry and inter-frame
+neighbors and preceding measurements to produce D˜ 𝑡, while range changes in separate channels. While consecutive grids
+their reliability weights remain zero to distinguish imputed [D˜ 𝑡−1 ,D˜ 𝑡] anchor absolute distance to obstacle boundaries
+estimates from true observations. and surface orientations, requiring standard 2D spatial con-
+Trainingperturbations.Toimproverobustnesstoobserva- volutions to implicitly deduce motion across input channels
+tion dropouts and fluctuating returns, we introduce stochastic forces the network to approximate numerical differentiation
+===== PAGE 4 =====
+over noisy and sparse measurements. Explicitly injecting motion axes or strong geometric parallax are dynamically
+ΔD𝑡 directly exposes first-order inter-frame range-change emphasized, while degenerate or noise-corrupted views are
+cues along the sensor boresight, capturing dynamic scene suppressed before temporal propagation.
+expansion, contraction, and tilt that correlate with platform With linear projections q𝑡 = W𝑄h
+𝑡
+𝐼 , k
+𝑡
+(𝑖) = W𝐾f
+𝑡
+(𝑖) ,
+linear velocity and angular rates. and v
+𝑡
+(𝑖)
+= W𝑉f
+𝑡
+(𝑖)
+, cross-attention weights across the six
+The bilateral gated difference accounts for measurement directional tokens are given by:
+validity at both temporal endpoints. Although causal imputa- √
+t d i i o f n fe p re ro n v ci id n e g s o n v u e m r e fi r l i l c e a d l c e o n n tr t i i e n s ui w ty o f u o ld r 2 i D ntr c o o d n u v c o e lu s t e io v n er s e , n f a a i l v se e 𝛼 𝑡 (𝑖) = (cid:205)6 exp e ( x q p ⊤ 𝑡 (q k ⊤ 𝑡 (𝑖 k )/ (𝑗)/ 𝑑 √ he 𝑑 ad ) ) , (5)
+𝑗=1 𝑡 𝑡 head
+motion artifacts whenever measurement validity transitions
+evaluated per attention head with head dimension 𝑑 .
+occur—such as target re-acquisition or sudden dropouts. The head
+Stacking the directional keys and values into K𝑡 and V𝑡,
+joint endpoint weight A𝑡−1 ⊙ A𝑡 suppresses a difference
+multi-head attention is computed with a residual connection
+when either endpoint is invalid and attenuates it when
+and layer normalization:
+either endpoint has reduced reliability. Thus, X𝑡 provides
+the directional encoder with metric spatial information and z𝑡 =LN (cid:0) q𝑡 +MHA(q𝑡 ,K𝑡 ,V𝑡) (cid:1) ∈R𝑑 f. (6)
+reliability-weighted range-change cues.
+Pixel-level gating suppresses invalid range differences, while
+Spatial view encoding. To minimize the parameter
+cross-attention reweights directional features according to the
+footprint and memory bandwidth on resource-constrained
+current platform motion. The residual connection ensures
+hardware, a single weight-shared 2D CNN 𝑓 𝐷 extracts local
+an uninterrupted inertial pathway if exteroceptive range
+spatial features across all six sensor grids. Because local
+observations become degenerate across all directions.
+geometric primitives—such as surface normals, obstacle
+boundaries, and radial range-rate gradients—exhibit identical D. Streaming Causal Transformer with Bounded Memory
+measurement physics regardless of mounting orientation,
+Online state estimation on physical robots demands strictly
+weight sharing provides effective cross-view statistical reg-
+autoregressive inference aligned with chronological sensor
+ularization while avoiding separate CNN parameters for
+telemetry, preventing non-causal future information leak-
+each view. To subsequently restore directional identity and
+age [20]. While recurrent architectures (e.g., GRUs) naturally
+decouple local geometric extraction from platform extrinsic
+enforce causality, their single hidden state creates an infor-
+(𝑖)
+orientation, learnable physical view embeddings e are
+view mation bottleneck that suffers from gradient degradation and
+addedtothepooledrepresentations.Across-viewTransformer
+memory fading during prolonged maneuvers. Conversely,
+layer then models omnidirectional spatial dependencies:
+Transformers capture expressive multi-time-scale kinematic
+e
+𝑡
+(𝑖) = 𝑓 𝐷(X
+𝑡
+(𝑖))+e
+v
+(𝑖
+ie
+)
+w
+,
+(4)
+d
+co
+ep
+m
+e
+p
+n
+l
+d
+e
+e
+x
+n
+it
+c
+y
+ie
+a
+s,
+nd
+bu
+a
+t
+ca
+s
+u
+ta
+s
+n
+a
+d
+l
+a
+d
+rd
+ep
+s
+e
+e
+n
+l
+d
+f-
+e
+a
+n
+t
+c
+te
+ie
+n
+s
+tio
+u
+n
+nle
+in
+ss
+cu
+s
+r
+t
+s
+ric
+q
+t
+u
+ly
+adr
+c
+a
+o
+t
+n
+ic
+-
+F𝑡 =Tr view ([e 𝑡 (1),...,e 𝑡 (6)]) ∈R6×𝑑 f, strained. To reconcile causal online execution with long-
+horizon temporal modeling under severe SWaP-C constraints,
+where F𝑡 = [f
+𝑡
+(1),...,f
+𝑡
+(6)] denotes the contextualized direc-
+we formulate the temporal backbone as a Streaming Causal
+tional tokens. This omnidirectional self-attention distributes
+Transformer governed by a two-tier bounded memory archi-
+global geometric context across viewpoints before motion-
+tecture.
+conditioned selection.
+Incontinuousflight,retainingallpastkey–value(KV)pairs
+causes cache memory and per-step attention cost to grow
+C. IMU-Guided Directional Fusion
+linearly with the number of processed frames, increasing
+Following AI-IO [13], we deploy a three-layer 1D CNN
+pressure on embedded memory and latency budgets. Sliding-
+as the inertial encoder, mapping I𝑡 to a local inertial feature
+window truncation circumvents memory growth but entirely
+h
+𝑡
+𝐼 = 𝑓 𝐼(I𝑡) that captures high-frequency body dynamics
+discards distant trajectory history. We resolve this trade-off
+across the sampling window.
+by decoupling temporal resolution: recent key–value pairs
+Themotioninformationprovidedbyeachdirectionalrange
+are retained without compression to track agile accelerations,
+view depends on the scene geometry and the vehicle motion.
+while evicted tokens are progressively compressed into fixed-
+For instance, forward acceleration induces pronounced range-
+capacity Chunk-FIFO memory.
+rate variations along the frontal boresight, whereas lateral
+Each Transformer layer maintains an uncompressed Local
+views parallel to planar walls or open corridors yield KVcache L𝑡 ofcapacity𝐶 forrecentkey–valuepairs.When
+geometrically degenerate returns. Uniform pooling assigns L𝑡 reaches capacity, the oldest 𝐺 pairs are evicted, pooled,
+equal weights to all views, whereas channel concatenation and transformed by a lightweight projection MLP 𝜙 𝑚:
+doesnotexplicitlycomputemotion-conditionedviewweights.
+𝐺
+Motivatedbythesedifferencesandpriorcross-modalattention 1 ∑︁
+methods in visual-inertial state estimation [19], we use IMU- [k¯ 𝑟;v¯𝑟] = 𝜙 𝑚 (cid:169) (cid:173)𝐺 [k𝑟,𝑗;v𝑟,𝑗](cid:170) (cid:174) . (7)
+guided cross-attention to weight directional ToF features. (cid:171)
+𝑗=1
+(cid:172)
+Using inertial features as queries, the module attends to the The resulting summary token is enqueued into Chunk-FIFO
+six directional ToF tokens: directions aligned with dominant memory M𝑡 of capacity 𝑆, discarding the oldest summary
+===== PAGE 5 =====
+upon overflow. The causal attention mechanism then queries IV. EXPERIMENTSANDRESULTS
+the concatenated context:
+We evaluate tracking accuracy, multi-environment per-
+C𝑡 =L𝑡 ∪M𝑡 , |L𝑡| ≤𝐶, |M𝑡| ≤𝑆, (8) formance, robustness under severe sensing degradation,
+individual architectural components, and onboard real-time
+where lower-triangular causal masking ensures that the query execution.
+token at step 𝑡 attends solely to preceding historical states,
+A. Experimental Setup and Evaluation Protocol
+strictly preventing lookahead bias.
+Withhyperparametersettings𝐶 =8,𝐺 =4,and𝑆 =4,this 1) Flight Benchmark (Crazyflie Platform): Flight exper-
+memory design spans 24 frames of temporal history (≈1.6 s iments were conducted on a Crazyflie nano-UAV equipped
+at15Hz)whileattendingtoonly12retrievaltokensperstep. with a custom sensor expansion deck (Fig. 4). The onboard
+Becausethecachecapacitiesandmodeldimensionsarefixed, companion computer (LicheeRV Nano with an SG2002
+per-stepinferencecostandmemoryfootprintremainbounded SoC) samples the six-axis IMU via CPX at 200 Hz and
+independently of flight duration. Finally, a lightweight MLP queries six TOFSense-M sensors over UART to acquire
+poseheadmapsthecontextualizedstatetoincremental6-DoF orthogonal 8×8 range grids at 15 Hz. Each sensor module
+motion estimates (Δpˆ𝑡 ,Δ𝝓ˆ 𝑡). has a mass of 2.5 g, contributing an aggregate exteroceptive
+payload of only 15 g. Ground-truth poses were recorded
+E. Trajectory Supervision via an external motion capture system across both canonical
+geometric trajectories (circles, figure-eights, squares, straight
+To mitigate drift accumulated during pose integration,
+lines) and random 3D flights. The benchmark comprises
+we employ multi-horizon trajectory supervision [15], cou-
+9,492.01 s of flight across 2,195.22 m of total trajectory
+pling step-wise pose regression with multi-scale manifold
+length,withcanonicalpathsaccountingfor20%ofthedataset
+constraints, global path-length regularization, and residual
+and random flights constituting the remaining 80%. Random
+smoothness.
+flights are partitioned into training, validation, and test sets
+Let SL1𝛽 denote the component-averaged Smooth L1 loss
+w an i d th e t 𝑡 𝜙 hre = sh Δ o 𝝓 l ˆ d 𝑡 − 𝛽. [ D lo e g fi ( n Δ i R ng 𝑡) t ] h ∨ e w st i e t p h e r r o r t o a r t s io a n s v e e 𝑡 𝑝 ct = or Δ m pˆ𝑡 a − pp Δ in p g 𝑡 ( ( f 7 s o t 0 r an t : e d 1 s a t 5 r i d n : i g z 1 . e 5 d ); to al 4 l – c 7 an m on t i r c a a je l c p t a o t r h y s l a e n n d gth h s e ) ld a - r o e u s t t t r e ic s t t ly se r q e u s e e n rv c e e d s
+[·]∨, the local regression objective is formulated as:
+To ensure multi-sensor temporal synchronization, IMU
+L step =mean
+(cid:2)
+SL1 0.05 (e 𝑡
+𝑝
+)+SL1 0.02 (e 𝑡
+𝜙
+)
+(cid:3).
+(9)
+timestampsaremappedtotheSG2002monotonicclockusing
+𝑡 four-timestamp bidirectional clock synchronization between
+theflightcontrollerandcompanioncomputer,aligninginertial
+Because small translational biases and orientation drifts
+telemetry with the multi-view ToF acquisitions. Network
+compound rapidly, multi-horizon objectives supervise com-
+posed motion across horizons H𝑝 = {4,8,16,32} and H𝑅 = inputs adhere to a fixed spatial order: front, right, back,
+{4,8,16}: down, left, and up.
+L
+m
+𝑝
+h
+=
+ℎ
+m
+∈H
+ea
+𝑝
+n
+,𝑡
+SL1 0.05
+(cid:0)
+(pˆ𝑡+ℎ−pˆ𝑡)−(p𝑡+ℎ−p𝑡)
+(cid:1),
+(10)
+L m 𝑅 h = ℎ m ∈H ea 𝑅 n ,𝑡 (cid:13) (cid:13)[log(ΔRˆ⊤ 𝑡,ℎ ΔR𝑡,ℎ)]∨(cid:13) (cid:13) 2 ,
+where integrated positions pˆ𝑡 = pˆ 0 +(cid:205)𝑡 𝜏=1 Rˆ 𝜏−1 Δpˆ𝜏 accu-
+mulate body-frame translations rotated into the world frame,
+ΔR𝑡,ℎ = ΔR𝑡+1 ···ΔR𝑡+ℎ denotes chronological 𝑆𝑂(3)
+composition,andL𝑅 penalizesthecanonical𝑆𝑂(3)geodesic
+mh
+distance.Errorsareaverageduniformlyacrossvalidhorizons.
+To constrain global scale fidelity and suppress high-
+frequency prediction jitter, we incorporate trajectory scale
+Fig. 4. Crazyflie nano-UAV platform equipped with six orthogonal
+and residual smoothness objectives:
+TOFSense-M arrays, an onboard 200 Hz IMU, and a LicheeRV Nano
+L scale =SL1 0.10 (cid:18) max((cid:205) (cid:205) 𝑡 𝑡 ∥ ∥ Δ Δ p pˆ 𝑡 𝑡 ∥ ∥ 2 2 ,10−6) −1 (cid:19) , (11) com 2 p ) an M ion ul c t o i m -E pu n t v er ir fo o r n t m im e e- n sy t n D ch a ro t n a iz s e e d t: str T e o am a in s g se in s f s er p en e c r e f . ormance
+L res =m 𝑡 e ≥ a 2 nSL1 0.02 (e 𝑡 𝑝 −e 𝑡 𝑝 −1 ). a w c a r s oss de d p iv lo er y s e e d sp o a n tia a l n geo e m xt e e t n r d ie e s d , - t e h n e d id u e ra n n ti c c e al a se e n ri s a i l ng p p la a t y f l o o r a m d
+L penalizes path-length bias, while L penalizes step- across four distinct real-world scenes spanning 2,362 m of
+scale res
+active flight: multiple office spaces (1,368 m, dense non-
+to-step changes in translation error, reducing high-frequency
+convex clutter), a pantry (524 m, reflective tiles and specular
+prediction jitter without directly penalizing rapid vehicle
+surfaces), a long corridor (194 m, longitudinal geometric
+motion. The joint training objective is:
+degeneracy), and a meeting room (276 m). Each environment
+L =L +0.02L 𝑝 +0.005(L𝑅 +L +L ). (12) is partitioned under the identical 70 : 15 : 15 protocol
+step mh mh scale res
+===== PAGE 6 =====
+TABLEI TABLEII
+OPEN-LOOPTRACKINGACCURACYONTHETESTSET. MULTI-ENVIRONMENTACCURACY(ATE𝑝,M;MEAN±STDOVERTHREE
+SEEDS).
+ATE𝑝 RPE𝑝 RPE𝑅 EDR
+Method/Input (m)↓ (m)↓ (deg)↓ (%)↓
+Method Corridor Office Pantry Meetingroom
+CrazyflieFlow 0.259 0.0079 0.576 11.65 TLIO[11](IMU) 1.241±0.038 0.985±0.021 1.152±0.045 1.026±0.019
+TLIO[11](IMU) 1.084±0.0110.0519±0.00020.603±0.00157.46±0.32 AirIO[12](IMU) 0.412±0.035 0.345±0.028 0.389±0.032 0.356±0.024
+AirIO[12](IMU) 0.351±0.0500.0067±0.00070.571±0.00224.49±3.49
+NaiveToF+IMU 0.531±0.082 0.418±0.063 0.412±0.091 0.443±0.055
+NaiveToF+IMU 0.462±0.0750.0069±0.00040.532±0.00928.46±3.47 Ours 0.142±0.009 0.158±0.012 0.091±0.006 0.114±0.007
+TIO-FORMER(Ours)0.118±0.0070.0039±0.00010.504±0.001 7.18±0.37
+beyond simply adding sensor inputs. Fig. 5 shows better
+with test trajectories ranging from 4 to 7 m, providing a
+preservation of loops and sharp corners with TIO-FORMER.
+standardized benchmark for multi-environment evaluation.
+Multi-Environment Performance: Table II reports the
+3) Baselines and Evaluation Metrics: We benchmark lowest ATE for TIO-FORMER in all four scenes (0.091–
+TIO-FORMER against three representative paradigms: 1) 0.158 m). These results establish performance on held-out
+Crazyflie Flow, the commercial baseline combining down-
+sequences within each environment. The lowest error in
+wardopticalflow,single-pointToF,andcomplementaryfilter-
+the pantry may reflect stronger geometric constraints from
+ing; 2) learning-based inertial odometry baselines TLIO [11]
+nearbysurfaces.CrazyflieFlowisomittedbecauseoffrequent
+and AirIO [12]; and 3) Naive ToF+IMU, an ablative
+tracking divergence on low-texture surfaces.
+baselineprocessingidenticalmulti-viewToFandIMUstreams
+via static channel concatenation without cross-attention or C. Robustness Under Directional Blind Spots and Sensing
+temporal memory. Degeneracy
+GT Ours Flow AirIO TLIO Physicaldeploymentsfrequentlyencountersensordropouts,
+structural openings, and non-reflective surfaces. We evaluate
+robustness under these sensing conditions.
+1)DynamicRoutingRobustnessunderDirectionalLoss:
+Under nominal sensing, cross-attention reduces position ATE
+by 7.8% relative to concatenation (0.118 m vs. 0.128 m).
+Its advantage broadens substantially under directional view
+dropouts(Fig.6):acrossonetofivemissingviews,theaverage
+relative ATE increase is restricted to 57.19% for cross-
+attention, compared to 151.84% for concatenation. When
+five of the six directional sensors are masked out, cross-
+attention retains an ATE of 0.307 m and a failure rate of
+22.12%, whereas concatenation yields an ATE of 0.569 m
+and a failure rate of 53.31%. These results demonstrate that
+motion-conditioned cross-attention maintains lower trajectory
+error and failure rates than concatenation under directional
+Fig.5. Qualitativedead-reckoningtrajectorycomparisonsacrosscanonical observation loss.
+paths (circle, square, figure-eight) and random flights. All trajectories
+representunalignedopen-loopintegrationsfromtheinitialpose.
+Tracking accuracy is quantified using position Absolute 300
+Trajectory Error (ATE𝑝), frame-to-frame relative translation
+200
+and rotation errors (RPE𝑝, RPE𝑅 at 66.7 ms), and Endpoint Drift Rate EDR = ∥pˆ𝑇 −p𝑇∥ 2 /𝐿 gt ×100%. ATE and RPE 100
+are computed as per-sequence RMSE and averaged over the 0
+0 1 2 3 4 5
+test set. For learning-based models, tables report the mean Missing ToF views
+and standard deviation over three random seeds.
+B. System-Level Tracking and Multi-Environment Evaluation
+TableIshowsthatTIO-FORMERachieves0.118mposition
+ATE, reducing error by 54.4% relative to Crazyflie Flow and
+by 66.4%–89.1% relative to the learned inertial baselines.
+Lower endpoint drift supports the role of sparse range
+measurements as external geometric constraints on inertial
+integration.
+The higher error of Naive ToF+IMU suggests that direc-
+tionalfusionandtemporalcontexthelpexploitrangegeometry
+)%(
+esaercni
+ETA
+60 (a) 346
+40
+213
+136 20
+0
+0 1 2 3 4 5
+Missing ToF views
+)%(
+etar
+eruliaF
+Cross-Attn. Avg. Pooling Concat.
+(b) 53.3
+31.5
+22.1
+Fig.6. Fusionrobustnessunderdirectionalobservationdegradation.(a)
+RelativeATE𝑝 degradation;(b)failurerate(EDR>20%).Curvesaggregate
+persistent,random,andburstfailures;shadingmarkstheextremefive-view-
+losssetting.
+Motion-ConditionedAttentionVisualization:Tointerpret
+the learned behavior of the IMU-guided cross-attention
+module,weanalyzethedirectionalattentiondistributions𝛼(𝑖)
+𝑡
+conditioned on dominant body-frame translational kinematics
+acrossthetestset (Fig.7).Flightintervalsaregroupedbysix
+translationdirections(forward,backward,leftward,rightward,
+upward, and downward) using ground-truth velocity, with
+===== PAGE 7 =====
+Forward 0.193 0.174 0.170 0.171 0.147 0.145
+0.22
+Backward 0.163 0.194 0.178 0.168 0.149 0.149
+Leftward 0.170 0.173 0.202 0.162 0.147 0.146
+0.17
+Rightward 0.162 0.176 0.169 0.202 0.145 0.145
+Upward 0.149 0.150 0.161 0.160 0.182 0.198
+0.12
+Downward 0.149 0.153 0.163 0.154 0.187 0.194
+F B L R U D
+thgiew
+noitnetta
+naeM
+Fig. 7. Directional cross-attention weights conditioned on dominant
+translationalkinematics,evaluatedonthetestset(meanoverthreeseeds).
+Redboxeshighlightrow-wisemaxima.F,B,L,R,U,andDdenotefront,
+back,left,right,up,anddowndirections,respectively.
+attention weights averaged over all heads, temporal intervals,
+and three random seeds.
+AsshowninFig.7,theroutingmoduleexhibitspronounced
+motion-correlated directional selectivity. During horizontal
+motion, IMU-guided attention assigns the highest average
+weightstoviewsalignedwiththemotiondirection,producing
+the diagonal pattern across F, B, L, and R. In contrast,
+during vertical maneuvers (both upward and downward),
+the network consistently concentrates the highest attention
+on the downward sensor. This preference may be explained
+by more consistent range returns from nearby floors, whereas
+upward measurements can be affected by ceiling distance
+and fixtures.
+2)ResiliencetoMeasurementCorruptionviaStochastic
+Augmentation: Fig. 8 compares training with and without
+stochastic degradation augmentation. Under missing pixel
+ratios of 30% and 50%, the augmented model maintains low
+ATEs of 0.154 m and 0.174 m, respectively. Even under
+extreme out-of-distribution corruption with 70% missing
+measurements, the augmented model maintains an ATE of
+0.245 m with a 12.0% failure rate, whereas the unaugmented
+baseline diverges rapidly (0.760 m ATE, 74.3% failure rate).
+0.8
+0.6
+0.4
+0.2
+0 30 50 70
+Missing ratio (%)
+)m(
+ESMR
+ETA
+0.760
+(a) 75
+50
+0.245 25
+0
+0 30 50 70
+Missing ratio (%)
+)%(
+etar
+eruliaF
+TABLEIII
+COMPONENTABLATIONSONTHETESTSET.
+ATE𝑝 EDR
+Component Variant (m)↓ (%)↓
+Reference TIO-Former(Ours) 0.118±0.007 7.18±0.37
+Sensor IMU-onlybaseline 0.816±0.023 39.48±1.53
+Modality ToF-onlybaseline 0.156±0.009 8.76±0.13
+Spatial Down-viewonly 0.937±0.003 47.52±1.92
+Coverage Fourlateralviewsonly 0.129±0.002 7.29±0.28
+Range SingleframeD𝑡 0.306±0.004 14.29±0.58
+Rep. Metricpair[D𝑡−1 ,D𝑡] 0.158±0.004 8.78±0.73
+Cross ChannelConcatenation 0.128±0.002 7.82±0.25
+Fusion MaskedAveragePooling 0.126±0.007 7.46±0.31
+ViewEnc. W/oViewTransformer 0.129±0.003 7.25±0.71
+Loss& Single-step Lsteponly 0.159±0.005 9.39±0.72
+Training W/o L scale& Lresterms 0.132±0.004 8.12±0.41
+TABLEIV
+TEMPORALMEMORY:ACCURACYANDONBOARDEXECUTION.
+(a)Trajectoryaccuracy
+ATE𝑝 EDR
+Backbone Tok./Hist. (m)↓ (%)↓
+Memoryless 0/1 0.525±0.125 32.04±6.32
+GRU2 — 0.206±0.083 12.28±5.41
+KV8 8/8 0.134±0.008 7.39±0.12
+KV12 12/12 0.134±0.002 7.58±0.36
+KV24 24/24 0.133±0.006 7.59±0.23
+KV32 32/32 0.130±0.007 7.36±0.25
+KV8+FIFO4(Avg.) 12/24 0.129±0.006 7.35±0.38
+KV8+FIFO4(Ours) 12/24 0.118±0.007 7.18±0.37
+(b)Referenceaccuracyanddeployment
+ATEref P95 RSS 𝛿 max
+Backbone (m)↓ (ms)↓ (MiB)↓ (mm)↓
+Memoryless 2.908±0.709 6.413 6.281 22.80
+GRU2 1.675±0.664 7.732 4.26 19.35
+KV8 0.526±0.086 8.767 6.301 25.86
+KV12 0.486±0.058 8.853 6.316 10.09
+KV24 0.475±0.082 9.059 6.363 10.36
+KV32 0.518±0.033 9.216 6.395 10.87
+KV8+FIFO4(Avg.) 0.456±0.108 9.661 5.69 17.41
+KV8+FIFO4(Ours) 0.389±0.013 10.466 6.324 5.41
+accuracy, whereas downward-only sensing produces severe
+drift. Over planar ground, downward ranges mainly constrain
+No augmentation Augmented altitude and tilt; lateral views provide additional constraints
+74.3%
+(b) on horizontal motion.
+2) Causal Imputation and Bilateral Gated Difference:
+Buildingonthemetricpair,causalimputationandthebilateral
+12.0% gated difference reduce ATE by 25.3%. Imputation fills
+missing entries while preserving observed metric ranges,
+and the gated difference provides explicit range-change cues
+while suppressing artifacts from validity transitions.
+Fig. 8. Ablation of controlled degradation augmentation under varying
+missing rates. (a) ATE𝑝 RMSE; (b) failure rate (EDR > 20%). Curves 3) Multi-Horizon Trajectory Supervision: Multi-horizon
+and uncertainty bands denote mean and standard deviation across three supervisionimprovesATEby25.8%oversingle-steptraining.
+degradationmodes;backgroundshadingmarkstheextreme𝜌=70%out-
+Scaleandresidualregularizationfurtherimproveaccuracy:the
+of-distribution(OOD)conditionwithheldduringtraining.
+formerpenalizespath-lengthbias,whilethelatterdiscourages
+abrupt changes in prediction error. Together with multi-
+D. Ablation Study on Core Architectural Mechanisms
+horizon supervision, they target accumulated drift and local
+Ablationsonthebenchmarktestsetisolatethecontributions jitter.
+of individual subsystems (Tables III and IV). 4) Streaming Temporal Memory Trade-Offs: In Ta-
+1)SensorModalityandSpatialViewCoverage:TableIII ble IV(a), Tok./Hist. denotes retrieved tokens/history frames,
+shows that both modalities contribute, with a larger penalty and Avg. denotes unprojected mean pooling. Memoryless
+when ToF is removed. Four lateral views approach six-view estimation accumulates severe drift (0.525 m ATE), while
+===== PAGE 8 =====
+GRU2 exhibits greater variability across random seeds. In [2] C.Campos,R.Elvira,J.J.G.Rodríguez,J.M.M.Montiel,andJ.D.
+contrast, linearly expanding the uncompressed KV window Tardós, “ORB-SLAM3: An accurate open-source library for visual,
+visual-inertial, and multimap SLAM,” IEEE Trans. Robot., vol. 37,
+from 8 to 32 tokens yields diminishing accuracy gains
+no.6,pp.1874–1890,2021.
+(0.134 m to 0.130 m) while scaling memory consumption. [3] K.McGuire,G.deCroon,C.D.Wagter,K.Tuyls,andH.Kappen,
+Under a fixed 12-token retrieval budget, KV8+FIFO4 “Efficientopticalflowandstereovisionforvelocityestimationand
+obstacle avoidance on an autonomous pocket drone,” IEEE Robot.
+extends context to 24 frames and outperforms KV12 and
+Autom.Lett.,vol.2,no.2,pp.1070–1076,2017.
+unprojected mean pooling. It also improves accuracy by [4] H. Müller, V. Niculescu, T. Polonelli, M. Magno, and L. Benini,
+11.3% over uncompressed KV24 while halving active token “Robustandefficientdepth-basedobstacleavoidanceforautonomous
+miniaturizedUAVs,”IEEETrans.Robot.,vol.39,no.6,pp.4935–4951,
+retrieval,showingthatcompressedhistoryismoreusefulthan
+Dec.2023.
+a larger uncompressed cache under the real-time deadline. [5] H.Mülleretal.,“Fullyon-boardlow-powerlocalizationwithmultizone
+Edge Deployment Consistency: Table IV(b) evaluates time-of-flightsensorsonnano-UAVs,”inProc.Design,Autom.Test
+Eur.Conf.Exhib.(DATE),2023,pp.1–6.
+five 20 m random flights. The maximum cumulative position
+[6] C.Friess,V.Niculescu,T.Polonelli,M.Magno,andL.Benini,“Fully
+discrepancy between onboard mixed-precision and Python onboardSLAMfordistributedmappingwithaswarmofnano-drones,”
+FP32 outputs is 𝛿
+max
+= max𝑡 ∥pˆb
+𝑡
+oard − pˆP
+𝑡
+ython∥
+2
+. TIO- IEEEInternetThingsJ.,vol.11,no.20,pp.32363–32380,2024.
+FORMER achieves the lowest 𝛿
+max
+(5.41 mm) and reference [7] D
+an
+.
+d
+P
+L
+a
+.
+lo
+B
+ss
+e
+i
+n
+,
+in
+A
+i,
+.
+“
+L
+A
+oq
+6
+u
+4
+e
+-
+r
+m
+ci
+W
+o,
+D
+F.
+NN
+Co
+-b
+n
+a
+ti
+s
+,
+ed
+E.
+vi
+F
+su
+la
+a
+m
+l
+a
+n
+n
+av
+d
+i
+,
+g
+D
+at
+.
+io
+S
+n
+c
+e
+a
+n
+ra
+g
+m
+in
+u
+e
+z
+f
+z
+o
+a
+r
+,
+ATE (0.389±0.013 m), confirming accurate long-horizon autonomousnano-drones,”IEEEInternetThingsJ.,vol.6,no.5,pp.
+streaming under mixed-precision deployment. 8357–8371,2019.
+[8] K.Koide,A.Takanose,S.Oishi,andM.Yokozuka,“Tightlycoupled
+range-inertial odometry and mapping with exact point cloud down-
+E. Onboard Real-Time Streaming Deployment on Edge
+sampling,”inProc.IEEEInt.Conf.Robot.Autom.(ICRA),2025,pp.
+Hardware 2642–2648.
+[9] C.Chen,X.Lu,A.Markham,andN.Trigoni,“IONet:Learningto
+TABLEV curethecurseofdriftininertialodometry,”inProc.AAAIConf.Artif.
+ONBOARDRESOURCEUSEANDTIMINGOFTIO-FORMER. Intell.,vol.32,no.1,2018,pp.6468–6476.
+[10] S.Herath,H.Yan,andY.Furukawa,“RoNIN:Robustneuralinertial
+Metric Value navigationinthewild,”inProc.IEEEInt.Conf.Robot.Autom.(ICRA),
+2020,pp.3146–3152.
+EmbeddedHardwareSoC SG2002(C906@850MHz+CV181xTPU) [11] W.Liuetal.,“TLIO:Tightlearnedinertialodometry,”IEEERobot.
+HeterogeneousPipeline TPU(BF16)+CPURVV(FP32) Autom.Lett.,vol.5,no.4,pp.5653–5660,2020.
+ModelParameters/StorageFootprint 1.117M/3.958MiB
+[12] Y. Qiu, C. Xu, Y. Chen, S. Zhao, J. Geng, and S. Scherer, “AirIO:
+PeakResidentSetSize(RSS) 6.324MiB(4.94%of128MiBRAM)
+LearninginertialodometrywithenhancedIMUfeatureobservability,”
+Per-StepLatency(Mean/P95) 10.038ms/10.466ms arXivpreprintarXiv:2501.15659,2025.
+MaximumObservedLatency 20.609ms(30.90%ofbudget) [13] J.Cui,F.Yu,L.Zhang,Y.Hu,andD.Zou,“AI-IO:Anaerodynamics-
+Single-CoreCPUUtilization 14.89% inspired real-time inertial odometry for quadrotors,” arXiv preprint
+InverseMeanComputeTime 99.62Hz
+DeadlineOverruns(>66.7ms) 0/5,000(0.000%) arXiv:2603.00597,2026.
+[14] S.S.Saha,S.S.Sandha,L.A.Garcia,andM.Srivastava,“TinyOdom:
+Hardware-aware efficient neural inertial navigation,” Proc. ACM
+On the SG2002, the ToF CNN runs on the TPU in Interact. Mobile Wearable Ubiquitous Technol., vol. 6, no. 2, pp.
+BF16,whileIMUencoding,directionalfusion,andstreaming 1–32,2022.
+[15] S. Zhao, S. Zhou, R. Blanchard, Y. Qiu, W. Wang, and S. Scherer,
+memoryrunonthe850MHzRISC-VCPUusingFP32RVV.
+“Tartan IMU: A light foundation model for inertial positioning in
+Table V reports a P95 latency of 10.466 ms, a peak RSS of robotics,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit.
+6.324 MiB, and zero deadline overruns across 5,000 cycles, (CVPR),2025,pp.22520–22529.
+[16] R. Clark, S. Wang, H. Wen, A. Markham, and N. Trigoni, “VINet:
+confirming real-time streaming under the tested conditions.
+Visual-inertialodometryasasequence-to-sequencelearningproblem,”
+inProc.AAAIConf.Artif.Intell.,vol.31,no.1,2017,pp.3998–4005.
+V. CONCLUSION [17] C. Chen et al., “Selective sensor fusion for neural visual-inertial
+odometry,”inProc.IEEE/CVFConf.Comput.Vis.PatternRecognit.
+We presented TIO-FORMER, a camera-free, optical-flow-
+(CVPR),2019,pp.10542–10551.
+free, and mapless 6-DoF range-inertial odometry framework [18] C.X.Luetal.,“milliEgo:Single-chipmmWaveradar-aidedegomotion
+for nano-UAVs. The bilateral gated difference, IMU-guided estimation via deep sensor fusion,” in Proc. ACM Conf. Embedded
+NetworkedSensorSyst.(SenSys),2020,pp.109–122.
+directional fusion, and two-tier temporal memory jointly
+[19] W.Weietal.,“BotVIO:Alightweighttransformer-basedvisual-inertial
+improve tracking over optical-flow and learned inertial odometryforrobotics,”IEEETrans.Robot.,vol.41,pp.3760–3778,
+baselines in the evaluated flights. Fixed cache capacities 2025.
+[20] Y. B. Kurt, A. Akman, and A. A. Alatan, “Causal transformer for
+bound per-step inference cost and memory independently
+fusion and pose estimation in deep visual-inertial odometry,” arXiv
+of flight duration; onboard measurements demonstrate real- preprintarXiv:2409.08769,2024.
+time processing under the tested conditions. Limited sensing
+range and geometric degeneracy remain challenges for open-
+loop estimation. Future work will explore lightweight loop
+closure and self-supervised pretraining to improve long-term
+robustness.
+REFERENCES
+[1] T. Qin, P. Li, and S. Shen, “VINS-Mono: A robust and versatile
+monocularvisual-inertialstateestimator,”IEEETrans.Robot.,vol.34,
+no.4,pp.1004–1020,2018.
