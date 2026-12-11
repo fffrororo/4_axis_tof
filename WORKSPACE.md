@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v2.5
+> 版本：v2.7
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -256,10 +256,16 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 整机质量、动力、续航和称重门见 `codex_ws/03_hardware/SYSTEM_MASS_BUDGET_v0.6.md`。
 - 嘉立创 CLI 已创建 eprj3 概念工程；修正后的等比效果图见 `codex_ws/03_hardware/jlc_preview/PDB_FRAME_RENDER_v0.2.png`。
 - 100 mm 一体板 Stage 1 质量基线为 161.6–167.6 g；直接增加伴飞板会跌破 2.1:1，Stage 2 必须先重新设计。
+- 飞控已改为自建 `STM32F405RGT6`。
+- ToF 已确认方案 A：前向 `VL53L5CX`，后/左/右/上/下 `VL53L1X`，全部通过 `TCA9548A` 接 I2C1。
+- 伴飞板首版不安装，只预留安装位置、独立 5V、UART、EN、SYNC 和 RESET。
+- DSH 已完成 F405 引脚评审。已采纳 R1：L1X INT 仅测试点、L5CX INT=PB4、PB2/PB3空置、PDB→FC 8-pin、伴飞5V独立电源、ToF六路PPTC。
+- 当前飞控参考设计见 `codex_ws/03_hardware/F4_PINMAP_v0.2.md` 和 `codex_ws/02_architecture/FC_ARCHITECTURE_v1.1.md`。
 - DSH 已完成质量、动力与 v0.4 BOM 独立评审，6 项阻塞结论已吸收到 v0.5 架构和 BOM。
 - 项目问题确认方式已改为当前对话中的对话框式提问，不再使用 Windows 系统弹窗。
 - 100 mm 一体板是否采用 1.6 mm 或 2.0 mm、开槽外形、法兰衬套和具体孔位仍待验证。
 - 电调控制协议、尺寸、焊盘和数据手册仍缺失。
+- F405 引脚功能已通过评审；VL53 模块电平、L5CX ULD Flash 链接预算、PX4 mux 锁和 0.6 g 电调协议仍未关闭。
 - DSH 已完成分电板与阶段计算评审，5 个方案级阻塞已吸收到 v0.7；反接保护、BUCK、三路 eFuse、保险、I2C 反灌和实际板框仍未冻结。
 - TOFSense-M 官方数据手册、LicheeRV Nano 实际 UART 数、USB/电池 ORing、20A 输入保护和 5V 新器件的 JLC 封装仍是原理图前阻塞项。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。

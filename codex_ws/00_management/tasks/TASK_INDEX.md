@@ -1,7 +1,7 @@
 # 任务索引
 
 > 文档编号：WS-TASKS-001  
-> 版本：v1.7
+> 版本：v1.9
 > 状态：生效  
 > 负责人：Codex  
 > 更新日期：2026-12-11
@@ -20,6 +20,7 @@
 | `TASK-20261211-010_MASS_POWER_BOM_REVIEW` | 整机质量、动力与 v0.4 BOM 独立评审 | `DONE` | `TASK-20261211-010_MASS_POWER_BOM_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已生成 v0.5 架构/BOM 与 v0.2 质量预算 |
 | `TASK-20261211-011_PDB_STAGED_ARCH_REVIEW` | 方形分电板与分阶段计算架构评审 | `DONE` | `TASK-20261211-011_PDB_STAGED_ARCH_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已生成 v0.7 架构、v0.2 分电板 BOM 和 v0.4 质量预算 |
 | `TASK-20261211-012_PDB_FRAME_ESC_REVIEW` | 一体分电板与 0.6 g 电调评审 | `DONE` | `TASK-20261211-012_PDB_FRAME_ESC_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；90 mm 改为 100 mm 候选，Stage 2 暂不成立 |
+| `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW` | F405 + 六向 VL53 I2C 引脚与接口评审 | `DONE` | `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已采纳 R1 引脚、8-pin PDB 和伴飞独立电源 |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 
