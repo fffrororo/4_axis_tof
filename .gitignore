@@ -1,0 +1,47 @@
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local automation output
+codex_ws/00_management/logs/*
+dsh_ws/00_management/logs/*
+!codex_ws/00_management/logs/.gitkeep
+!dsh_ws/00_management/logs/.gitkeep
+
+# Editors and temporary files
+*.tmp
+*.swp
+*.swo
+*~
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# KiCad local state and backups
+*.kicad_prl
+*.kicad_pro.lock
+*-backups/
+fp-info-cache
+
+# Local secrets
+.env
+.env.*
+!.env.example
+

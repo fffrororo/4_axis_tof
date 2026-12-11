@@ -1,0 +1,30 @@
+# DSH 自动派发
+
+本目录包含 DeepSeek Harness 的无界面任务派发工具。
+
+## 已验证入口
+
+- 命令：`dsh.cmd`
+- 安装位置：`D:\deepseekharness_software\resources\runtime\cli\bin\dsh.cmd`
+- 运行模式：`dsh --profile headless --json "<task>"`
+- 工作目录：当前工作区根目录，即 `D:\4_axis_tof_ws`
+
+## 派发流程
+
+1. Codex 将批准版计划写到 `dsh_ws/00_management/inbox/TASK-ID/plan.md`，状态必须是 `APPROVED`。
+2. `dispatch-pending.ps1` 扫描收件箱并计算计划哈希。
+3. 同一计划版本只自动派发一次；需要重跑时使用 `-Force`。
+4. 在任务目录创建 `.hold` 可以暂停自动派发。
+5. DSH 的 stdout、stderr、派发状态保存在 `dsh_ws/00_management/logs/dsh-dispatch/`。
+6. DSH 执行报告按计划要求写入 `dsh_ws/00_management/reports/`。
+
+## 常用命令
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\dispatch-pending.ps1 -ShowOutput
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\dispatch-pending.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\register-dispatch-task.ps1
+```
+
+自动派发不代替用户批准。只有计划明确为 `APPROVED` 且没有 `.hold` 时才会执行。
+
