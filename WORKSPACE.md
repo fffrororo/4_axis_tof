@@ -228,7 +228,7 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 工作区骨架已建立。
 - 根目录治理规则已建立。
 - 当前任务 `TASK-20261211-001_WORKSPACE_BOOTSTRAP` 已完成工作区初始化，不包含技术设计结论。
-- Git 远端已关联，自动推送与 DSH headless 自动派发脚本已建立。
+- Git 远端已关联，首次提交已推送，自动推送与 DSH headless 自动派发脚本已建立。
 - `TASK-20261211-003_DSH_ONBOARDING` 已由 DSH 执行并通过 Codex 评审。
 - 飞控和 ToF 技术设计任务尚未批准或发布。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。

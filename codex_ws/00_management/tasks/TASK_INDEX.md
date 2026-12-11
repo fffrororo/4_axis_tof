@@ -9,7 +9,7 @@
 | 任务编号 | 名称 | 状态 | 计划 | 执行方 | 评审 |
 | --- | --- | --- | --- | --- | --- |
 | `TASK-20261211-001_WORKSPACE_BOOTSTRAP` | 工作区与协作流程初始化 | `DONE` | `TASK-20261211-001_WORKSPACE_BOOTSTRAP/plan.md` | Codex | 本文档与 `WORKSPACE.md` |
-| `TASK-20261211-002_GIT_WORKSPACE_SYNC` | Git 仓库关联与自动推送 | `IN_PROGRESS` | `TASK-20261211-002_GIT_WORKSPACE_SYNC/plan.md` | Codex | 待首次推送验证 |
+| `TASK-20261211-002_GIT_WORKSPACE_SYNC` | Git 仓库关联与自动推送 | `DONE` | `TASK-20261211-002_GIT_WORKSPACE_SYNC/plan.md` | Codex | 远端引用与自动推送日志已验证 |
 | `TASK-20261211-003_DSH_ONBOARDING` | DSH 项目上岗与规则确认 | `DONE` | `TASK-20261211-003_DSH_ONBOARDING/plan.md` | DSH | `reviews/TASK-20261211-003_DSH_ONBOARDING_review.md` |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。

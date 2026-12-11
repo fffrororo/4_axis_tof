@@ -39,8 +39,22 @@ try {
     }
 
     Write-PushLog "START: branch=$branch remote=$remote"
-    $output = (& $git.Source -c "safe.directory=$RepoRoot" push origin $branch 2>&1 | Out-String)
-    $exitCode = $LASTEXITCODE
+    $startInfo = New-Object System.Diagnostics.ProcessStartInfo
+    $startInfo.FileName = $git.Source
+    $startInfo.Arguments = '-c "safe.directory={0}" push origin "{1}"' -f $RepoRoot, $branch
+    $startInfo.WorkingDirectory = $RepoRoot
+    $startInfo.UseShellExecute = $false
+    $startInfo.CreateNoWindow = $true
+    $startInfo.RedirectStandardOutput = $true
+    $startInfo.RedirectStandardError = $true
+    $process = New-Object System.Diagnostics.Process
+    $process.StartInfo = $startInfo
+    [void]$process.Start()
+    $stdout = $process.StandardOutput.ReadToEnd()
+    $stderr = $process.StandardError.ReadToEnd()
+    $process.WaitForExit()
+    $exitCode = $process.ExitCode
+    $output = (($stdout + $stderr).TrimEnd())
     if ($exitCode -eq 0) {
         Write-PushLog "OK: branch=$branch"
     }
