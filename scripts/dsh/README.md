@@ -21,10 +21,17 @@
 ## 常用命令
 
 ```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\show-workspace.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\dispatch-pending.ps1 -ShowOutput
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\dispatch-pending.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\register-dispatch-task.ps1
 ```
 
 自动派发不代替用户批准。只有计划明确为 `APPROVED` 且没有 `.hold` 时才会执行。
+
+## 桌面可见会话
+
+- DSH 桌面工作区：`D:\4_axis_tof_ws`
+- 聚焦已有 DSH 窗口：运行 `show-workspace.ps1`
+- headless 会话和桌面 GUI 会话分开保存。自动派发日志可在 `dsh_ws/00_management/logs/dsh-dispatch/` 查看；人工观察需要在桌面 GUI 的新会话中发送任务。
 

@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v1.2  
+> 版本：v1.3  
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -67,6 +67,9 @@ DSH 自动化入口：
 - 任务收件箱：`dsh_ws/00_management/inbox/TASK-ID/plan.md`
 - 派发脚本：`scripts/dsh/dispatch-pending.ps1`
 - 派发日志：`dsh_ws/00_management/logs/dsh-dispatch/`
+- 桌面工作区：`D:\4_axis_tof_ws`，已添加到 DSH 左侧工作区列表。
+- 聚焦 DSH：`scripts/dsh/show-workspace.ps1`。
+- headless 会话和桌面 GUI 会话分开保存；需要人工观察时在桌面工作区新建会话。
 
 ## 3. 目录所有权与分类
 
@@ -230,6 +233,7 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 当前任务 `TASK-20261211-001_WORKSPACE_BOOTSTRAP` 已完成工作区初始化，不包含技术设计结论。
 - Git 远端已关联，首次提交已推送，自动推送与 DSH headless 自动派发脚本已建立。
 - `TASK-20261211-003_DSH_ONBOARDING` 已由 DSH 执行并通过 Codex 评审。
+- DSH 桌面应用中已显示 `4_axis_tof_ws`，并完成首个可见只读会话。
 - 飞控和 ToF 技术设计任务尚未批准或发布。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。
 
