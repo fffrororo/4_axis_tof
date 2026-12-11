@@ -1,7 +1,7 @@
 # 任务索引
 
 > 文档编号：WS-TASKS-001  
-> 版本：v1.1  
+> 版本：v1.3
 > 状态：生效  
 > 负责人：Codex  
 > 更新日期：2026-12-11
@@ -17,6 +17,7 @@
 | `TASK-20261211-007_DISABLE_SCHEDULED_DSH` | 关闭 DSH 自动计划任务 | `DONE` | `TASK-20261211-007_DISABLE_SCHEDULED_DSH/plan.md` | Codex | 任务状态 Disabled，Next Run Time N/A |
 | `TASK-20261211-008_SIX_TOF_BOARD_RENDER` | 六向 ToF 飞控板概念渲染 | `DONE` | `TASK-20261211-008_SIX_TOF_BOARD_RENDER/plan.md` | Codex | v0.3 架构、SVG 和 PNG 已验证 |
 | `TASK-20261211-009_PX4_ROS2_ARCHITECTURE_REVIEW` | PX4 + ROS2 与 TIO-Former 架构评估 | `DONE` | `TASK-20261211-009_PX4_ROS2_ARCHITECTURE_REVIEW/plan.md` | Codex | 结论：H743 飞控 + 独立伴飞板，等待用户冻结 BOM |
+| `TASK-20261211-010_MASS_POWER_BOM_REVIEW` | 整机质量、动力与 v0.4 BOM 独立评审 | `DONE` | `TASK-20261211-010_MASS_POWER_BOM_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已生成 v0.5 架构/BOM 与 v0.2 质量预算 |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 

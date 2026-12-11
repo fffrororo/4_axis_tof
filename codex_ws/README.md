@@ -1,7 +1,7 @@
 # codex_ws 工作说明
 
 > 文档编号：WS-CODEX-001  
-> 版本：v1.1  
+> 版本：v1.3
 > 状态：生效  
 > 负责人：Codex  
 > 更新日期：2026-12-11
@@ -38,4 +38,10 @@ Codex 可以修订计划，但必须递增版本，记录变更原因，并在�
 - Git 同步任务：`00_management/tasks/TASK-20261211-002_GIT_WORKSPACE_SYNC/plan.md`
 - DSH 上岗任务：`00_management/tasks/TASK-20261211-003_DSH_ONBOARDING/plan.md`
 - 待确认问题：`01_requirements/OPEN_QUESTIONS.md`
+- PX4 + ROS 2 架构评估：`02_architecture/PX4_ROS2_TIO_FORMER_ASSESSMENT_v0.1.md`
+- v0.5 双板架构：`02_architecture/FC_ARCHITECTURE_v0.5.md`
+- 整机质量与动力预算：`03_hardware/SYSTEM_MASS_BUDGET_v0.2.md`
+- v0.5 初版物料清单：`03_hardware/FC_BOM_v0.5_DRAFT.md`
+- 当前 DSH 任务：`00_management/tasks/TASK-20261211-010_MASS_POWER_BOM_REVIEW/plan.md`
+- 最近 DSH 评审结论：`00_management/reviews/TASK-20261211-010_MASS_POWER_BOM_REVIEW_review.md`
 
