@@ -14,5 +14,12 @@ if ($LASTEXITCODE -ne 0) {
     throw "Failed to register scheduled task: $TaskName"
 }
 
+$settings = New-ScheduledTaskSettingsSet `
+    -AllowStartIfOnBatteries `
+    -DontStopIfGoingOnBatteries `
+    -StartWhenAvailable `
+    -MultipleInstances IgnoreNew
+Set-ScheduledTask -TaskName $TaskName -Settings $settings | Out-Null
+
 Write-Host "Registered task '$TaskName' every $IntervalMinutes minute(s)."
 
