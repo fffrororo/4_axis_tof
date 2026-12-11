@@ -35,3 +35,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\dsh\register-dispa
 - 聚焦已有 DSH 窗口：运行 `show-workspace.ps1`
 - headless 会话和桌面 GUI 会话分开保存。自动派发日志可在 `dsh_ws/00_management/logs/dsh-dispatch/` 查看；人工观察需要在桌面 GUI 的新会话中发送任务。
 
+## 默认模型
+
+- Provider：`opencode-go`
+- Model：`opencode-go/deepseek-v4.1-flash`
+- 显示名：`DeepSeek V4.1 Flash 1017`
+- Reasoning effort：`high`
+
+默认值同时写入 DSH 全局配置、desktop profile 和 headless profile。修改前的备份位于对应配置文件旁的 `.bak-model-20261211-165336`。
+
