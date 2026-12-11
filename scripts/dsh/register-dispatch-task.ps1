@@ -1,8 +1,13 @@
 [CmdletBinding()]
 param(
     [int]$IntervalMinutes = 5,
-    [string]$TaskName = "DSH Project Dispatcher"
+    [string]$TaskName = "DSH Project Dispatcher",
+    [switch]$ConfirmRegister
 )
+
+if (-not $ConfirmRegister) {
+    throw "Scheduled DSH dispatch is disabled by project policy. Pass -ConfirmRegister only after explicit user approval."
+}
 
 $dispatchScript = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "dispatch-pending.ps1")).Path
 $powershell = Join-Path $env:SystemRoot "System32\WindowsPowerShell\v1.0\powershell.exe"

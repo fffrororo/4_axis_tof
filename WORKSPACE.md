@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v1.5  
+> 版本：v1.6  
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -40,7 +40,7 @@
 
 ### 2.3 DSH
 
-DSH 指 DeepSeek Harness（DeepSeekHardness）桌面应用所承载的 Agent。本项目通过其官方 `dsh` CLI 的 `headless` profile 自动派发任务，不依赖模拟鼠标或键盘操作 GUI。
+DSH 指 DeepSeek Harness（DeepSeekHardness）桌面应用所承载的 Agent。本项目通过其官方 `dsh` CLI 的 `headless` profile 手动派发任务，不依赖模拟鼠标或键盘操作 GUI。
 
 DSH 是受计划约束的执行角色，不是需求所有者。DSH 的默认职责如下：
 
@@ -139,7 +139,7 @@ Codex 使用执行计划模板编写 `plan.md`，至少包含：
 
 只有状态为 `APPROVED` 且版本、范围和验收标准完整的计划才能发布到 DSH 收件箱。计划修订时必须递增版本，并明确旧版本是否作废。
 
-发布后，`scripts/dsh/dispatch-pending.ps1` 会按计划哈希派发一次。任务目录中的 `.hold` 文件可阻止自动派发。自动派发日志只处理 stdout、stderr 和派发状态，不能替代 DSH 的执行报告。
+发布后，由用户或 Codex 手动运行 `scripts/dsh/dispatch-pending.ps1`，按计划哈希派发一次。任务目录中的 `.hold` 文件可阻止派发。派发日志只处理 stdout、stderr 和派发状态，不能替代 DSH 的执行报告。
 
 ### 5.4 DSH 执行
 
@@ -232,7 +232,8 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 工作区骨架已建立。
 - 根目录治理规则已建立。
 - 当前任务 `TASK-20261211-001_WORKSPACE_BOOTSTRAP` 已完成工作区初始化，不包含技术设计结论。
-- Git 远端已关联，首次提交已推送，自动推送与 DSH headless 自动派发脚本已建立。
+- Git 远端已关联，首次提交已推送，自动推送与 DSH headless 手动派发脚本已建立。
+- Windows 计划任务 `DSH Project Dispatcher` 已禁用，DSH 默认由用户手动触发。
 - `TASK-20261211-003_DSH_ONBOARDING` 已由 DSH 执行并通过 Codex 评审。
 - DSH 桌面应用中已显示 `4_axis_tof_ws`，并完成首个可见只读会话。
 - DSH 全局、desktop 和 headless 默认模型已统一为 `DeepSeek V4.1 Flash 1017`，实际调用已验证。

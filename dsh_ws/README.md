@@ -29,7 +29,7 @@ Codex 通过本机 DeepSeek Harness 官方 CLI 的 `headless` profile 发送任�
 - 问题报告：`00_management/issues/TASK-ID_issue-NNN_短名称.md`
 - 技术产物：按内容放入 `01_requirements` 至 `08_release` 对应目录。
 - 原始证据：优先放在对应任务或测试目录下的 `evidence/`，大文件必须说明来源和重建方法。
-- 自动派发日志：`00_management/logs/dsh-dispatch/`，由 Codex 管理，DSH 不修改。
+- 手动派发日志：`00_management/logs/dsh-dispatch/`，由 Codex 管理，DSH 不修改。
 
 ## 完成前检查
 

@@ -14,7 +14,7 @@ Codex 在本项目中担任任务发布者和技术负责人。所有正式任�
 - 维护需求、架构、接口、风险和决策记录。
 - 编写 `00_management/tasks/TASK-ID/plan.md`。
 - 将批准版计划发布到 `dsh_ws/00_management/inbox/TASK-ID/plan.md`。
-- 使用 `scripts/dsh/dispatch-pending.ps1` 或已注册的计划任务触发 DSH headless 执行。
+- 使用 `scripts/dsh/dispatch-pending.ps1` 手动触发 DSH headless 执行。
 - 审核 DSH 的执行报告和证据，编写评审记录。
 - 维护任务索引、阻塞项和下一任务入口。
 
