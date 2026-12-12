@@ -1,0 +1,230 @@
+{
+ "files": [
+  {
+   "file": "P1.esch2",
+   "texts": 71,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P2.esch2",
+   "texts": 48,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P3.esch2",
+   "texts": 49,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P4.esch2",
+   "texts": 11,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P5.esch2",
+   "texts": 52,
+   "overlaps": 1,
+   "hits": [
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "J2",
+      "src": "ATTR:Designator",
+      "box": [
+       205,
+       760,
+       216,
+       770
+      ]
+     },
+     "b": {
+      "text": "未冻结器件保持 TBD 标注；通用无源件的封装须在 BOM 冻结时按具体料号复核。",
+      "src": "TEXT",
+      "box": [
+       60,
+       766,
+       425,
+       776
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P6.esch2",
+   "texts": 41,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P7.esch2",
+   "texts": 54,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P8.esch2",
+   "texts": 65,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P9.esch2",
+   "texts": 12,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P10.esch2",
+   "texts": 42,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P11.esch2",
+   "texts": 45,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P12.esch2",
+   "texts": 45,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P13.esch2",
+   "texts": 47,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P14.esch2",
+   "texts": 57,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P15.esch2",
+   "texts": 7,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P16.esch2",
+   "texts": 31,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P17.esch2",
+   "texts": 67,
+   "overlaps": 4,
+   "hits": [
+    {
+     "ratio": 0.49,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       600,
+       555,
+       616.5,
+       565
+      ]
+     },
+     "b": {
+      "text": "PWM1 OUT",
+      "src": "ATTR:Value",
+      "box": [
+       565,
+       556,
+       609,
+       566
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       565,
+       480,
+       581.5,
+       490
+      ]
+     },
+     "b": {
+      "text": "J16",
+      "src": "ATTR:Designator",
+      "box": [
+       565,
+       474,
+       581.5,
+       484
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       565,
+       384,
+       581.5,
+       394
+      ]
+     },
+     "b": {
+      "text": "J17",
+      "src": "ATTR:Designator",
+      "box": [
+       565,
+       378,
+       581.5,
+       388
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       565,
+       288,
+       581.5,
+       298
+      ]
+     },
+     "b": {
+      "text": "J18",
+      "src": "ATTR:Designator",
+      "box": [
+       565,
+       282,
+       581.5,
+       292
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P18.esch2",
+   "texts": 34,
+   "overlaps": 0,
+   "hits": []
+  }
+ ],
+ "total": 5
+}

@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v2.7
+> 版本：v2.9
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -261,11 +261,19 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 伴飞板首版不安装，只预留安装位置、独立 5V、UART、EN、SYNC 和 RESET。
 - DSH 已完成 F405 引脚评审。已采纳 R1：L1X INT 仅测试点、L5CX INT=PB4、PB2/PB3空置、PDB→FC 8-pin、伴飞5V独立电源、ToF六路PPTC。
 - 当前飞控参考设计见 `codex_ws/03_hardware/F4_PINMAP_v0.2.md` 和 `codex_ws/02_architecture/FC_ARCHITECTURE_v1.1.md`。
+- 用户已确认两块 PCB 使用两个独立嘉立创工程，DSH 用嘉立创 CLI 绘制参考原理图，不进行 layout。
+- 电调已确认 PWM 输入，焊盘为 B+/B-/S/LED/U/V/W。
+- 立创商城 L5CX 裸片有货，L5CX-SATEL、L1X-SATEL 和现有 L1X 模块均缺货；原理图先保留六路通用 6-pin 并标 TBD。
 - DSH 已完成质量、动力与 v0.4 BOM 独立评审，6 项阻塞结论已吸收到 v0.5 架构和 BOM。
 - 项目问题确认方式已改为当前对话中的对话框式提问，不再使用 Windows 系统弹窗。
 - 100 mm 一体板是否采用 1.6 mm 或 2.0 mm、开槽外形、法兰衬套和具体孔位仍待验证。
 - 电调控制协议、尺寸、焊盘和数据手册仍缺失。
 - F405 引脚功能已通过评审；VL53 模块电平、L5CX ULD Flash 链接预算、PX4 mux 锁和 0.6 g 电调协议仍未关闭。
+- 当前 DSH 任务为两块板的参考原理图绘制，输出位于嘉立创目录和 `dsh_ws/03_hardware/jlc_schematics/`。
+- 原理图 v1.1 已完成 Codex 复核：`U1` 网表 64 脚、9 个电源脚入网，PDB/FC 网表断言 19/19 和 50/50 通过，两块 PCB 仍为 0 图元。
+- 原理图 v1.1 状态为 `PASS_WITH_ACTIONS`；FC P1 仍受厂商双部件符号的 10 mil 脚距和第二部件脚名渗入影响，layout 前必须通过 GUI 修正符号并重跑 v1.2。
+- 当前 DRC 为 0 error；PDB 124 条、FC 268 条 warning，另有 6 处机器检出文字叠压，均转入 layout 前动作。
+- v1.0/v1.1 产物、网表、PDF、PNG、目检记录和 SHA256 清单已归档到 `dsh_ws/03_hardware/jlc_schematics/` 与 `dsh_ws/99_archive/`。
 - DSH 已完成分电板与阶段计算评审，5 个方案级阻塞已吸收到 v0.7；反接保护、BUCK、三路 eFuse、保险、I2C 反灌和实际板框仍未冻结。
 - TOFSense-M 官方数据手册、LicheeRV Nano 实际 UART 数、USB/电池 ORing、20A 输入保护和 5V 新器件的 JLC 封装仍是原理图前阻塞项。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。

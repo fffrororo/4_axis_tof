@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"errors":[],"steps":["info","open","ready","netlistFile","netlistStr","pdf","savePdf","png","savePng"],"projectId":"fea104ff8182038e3782c031fd830b95f5cca722f04e04aede23505b4aacbac1","schematic":"Schematic1","firstPage":"P1","netlistLength":53079,"netSaved":true,"pdf":{"name":"PDB_SCHEMATIC_v1.1.pdf","size":398139},"pdfSaved":true,"png":{"name":"PDB_PNG_v1.1.zip","size":6801682},"pngSaved":true},"logs":[],"durationMs":59439}

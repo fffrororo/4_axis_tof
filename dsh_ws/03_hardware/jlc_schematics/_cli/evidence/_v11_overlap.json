@@ -1,0 +1,599 @@
+{
+ "files": [
+  {
+   "file": "P1.esch2",
+   "texts": 71,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P2.esch2",
+   "texts": 103,
+   "overlaps": 16,
+   "hits": [
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "STM32F405RGT6 飞控板 v1.1 P2  MCU 电源脚 / VDD-VDDA-VBAT 去耦",
+      "src": "TEXT",
+      "box": [
+       62,
+       806,
+       389.5,
+       816
+      ]
+     },
+     "b": {
+      "text": "SPI1_SCK",
+      "src": "ATTR:NET",
+      "box": [
+       68,
+       810,
+       112,
+       820
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "STM32F405RGT6 飞控板 v1.1 P2  MCU 电源脚 / VDD-VDDA-VBAT 去耦",
+      "src": "TEXT",
+      "box": [
+       62,
+       806,
+       389.5,
+       816
+      ]
+     },
+     "b": {
+      "text": "SPI1_MISO",
+      "src": "ATTR:NET",
+      "box": [
+       62.5,
+       800,
+       112,
+       810
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "STM32F405RGT6 飞控板 v1.1 P2  MCU 电源脚 / VDD-VDDA-VBAT 去耦",
+      "src": "TEXT",
+      "box": [
+       62,
+       806,
+       389.5,
+       816
+      ]
+     },
+     "b": {
+      "text": "PDB_PG",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       810,
+       385,
+       820
+      ]
+     }
+    },
+    {
+     "ratio": 0.34,
+     "a": {
+      "text": "STM32F405RGT6 飞控板 v1.1 P2  MCU 电源脚 / VDD-VDDA-VBAT 去耦",
+      "src": "TEXT",
+      "box": [
+       62,
+       806,
+       389.5,
+       816
+      ]
+     },
+     "b": {
+      "text": "I2C1_SCL",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       800,
+       396,
+       810
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "U1:2 为同一器件 U1 的电源部件（与 P1 的 U1:1 共用位号, 网表合并为 64 脚）。",
+      "src": "TEXT",
+      "box": [
+       62,
+       786,
+       449.5,
+       796
+      ]
+     },
+     "b": {
+      "text": "SPI1_MOSI",
+      "src": "ATTR:NET",
+      "box": [
+       62.5,
+       790,
+       112,
+       800
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "U1:2 为同一器件 U1 的电源部件（与 P1 的 U1:1 共用位号, 网表合并为 64 脚）。",
+      "src": "TEXT",
+      "box": [
+       62,
+       786,
+       449.5,
+       796
+      ]
+     },
+     "b": {
+      "text": "I2C1_SDA",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       790,
+       396,
+       800
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "电源分配: 1 VBAT / 19,32,48,64 VDD → 3V3 ; 13 VDDA → 3V3A ; 12 VSSA / 18,63 VSS → GND。",
+      "src": "TEXT",
+      "box": [
+       62,
+       766,
+       535.5,
+       776
+      ]
+     },
+     "b": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       322,
+       760,
+       338.5,
+       770
+      ]
+     }
+    },
+    {
+     "ratio": 0.39,
+     "a": {
+      "text": "电源分配: 1 VBAT / 19,32,48,64 VDD → 3V3 ; 13 VDDA → 3V3A ; 12 VSSA / 18,63 VSS → GND。",
+      "src": "TEXT",
+      "box": [
+       62,
+       766,
+       535.5,
+       776
+      ]
+     },
+     "b": {
+      "text": "WS2812_DIN_MCU",
+      "src": "ATTR:NET",
+      "box": [
+       35,
+       770,
+       112,
+       780
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "电源分配: 1 VBAT / 19,32,48,64 VDD → 3V3 ; 13 VDDA → 3V3A ; 12 VSSA / 18,63 VSS → GND。",
+      "src": "TEXT",
+      "box": [
+       62,
+       766,
+       535.5,
+       776
+      ]
+     },
+     "b": {
+      "text": "USART1_TX",
+      "src": "ATTR:NET",
+      "box": [
+       62.5,
+       760,
+       112,
+       770
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "电源分配: 1 VBAT / 19,32,48,64 VDD → 3V3 ; 13 VDDA → 3V3A ; 12 VSSA / 18,63 VSS → GND。",
+      "src": "TEXT",
+      "box": [
+       62,
+       766,
+       535.5,
+       776
+      ]
+     },
+     "b": {
+      "text": "TOF_XSHUT_D",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       770,
+       412.5,
+       780
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "去耦: VDD 4 路各 100 nF + 10 µF ; VDDA 100 nF + 1 µF ; VBAT 100 nF。",
+      "src": "TEXT",
+      "box": [
+       62,
+       746,
+       431,
+       756
+      ]
+     },
+     "b": {
+      "text": "USART1_RX",
+      "src": "ATTR:NET",
+      "box": [
+       62.5,
+       750,
+       112,
+       760
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "去耦: VDD 4 路各 100 nF + 10 µF ; VDDA 100 nF + 1 µF ; VBAT 100 nF。",
+      "src": "TEXT",
+      "box": [
+       62,
+       746,
+       431,
+       756
+      ]
+     },
+     "b": {
+      "text": "USB_DM",
+      "src": "ATTR:NET",
+      "box": [
+       79,
+       740,
+       112,
+       750
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "去耦: VDD 4 路各 100 nF + 10 µF ; VDDA 100 nF + 1 µF ; VBAT 100 nF。",
+      "src": "TEXT",
+      "box": [
+       62,
+       746,
+       431,
+       756
+      ]
+     },
+     "b": {
+      "text": "IMU_INT1",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       750,
+       396,
+       760
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "去耦: VDD 4 路各 100 nF + 10 µF ; VDDA 100 nF + 1 µF ; VBAT 100 nF。",
+      "src": "TEXT",
+      "box": [
+       62,
+       746,
+       431,
+       756
+      ]
+     },
+     "b": {
+      "text": "TIME_SYNC",
+      "src": "ATTR:NET",
+      "box": [
+       352,
+       740,
+       401.5,
+       750
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "U1:2 电源部件 + 去耦",
+      "src": "TEXT",
+      "box": [
+       42,
+       734,
+       146,
+       744
+      ]
+     },
+     "b": {
+      "text": "USB_DM",
+      "src": "ATTR:NET",
+      "box": [
+       79,
+       740,
+       112,
+       750
+      ]
+     }
+    },
+    {
+     "ratio": 0.6,
+     "a": {
+      "text": "U1:2 电源部件 + 去耦",
+      "src": "TEXT",
+      "box": [
+       42,
+       734,
+       146,
+       744
+      ]
+     },
+     "b": {
+      "text": "USB_DP",
+      "src": "ATTR:NET",
+      "box": [
+       79,
+       730,
+       112,
+       740
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P3.esch2",
+   "texts": 49,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P4.esch2",
+   "texts": 11,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P5.esch2",
+   "texts": 52,
+   "overlaps": 1,
+   "hits": [
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "J2",
+      "src": "ATTR:Designator",
+      "box": [
+       213,
+       760,
+       224,
+       770
+      ]
+     },
+     "b": {
+      "text": "未冻结器件保持 TBD 标注；通用无源件的封装须在 BOM 冻结时按具体料号复核。",
+      "src": "TEXT",
+      "box": [
+       68,
+       766,
+       433,
+       776
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P6.esch2",
+   "texts": 41,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P7.esch2",
+   "texts": 54,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P8.esch2",
+   "texts": 65,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P9.esch2",
+   "texts": 12,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P10.esch2",
+   "texts": 42,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P11.esch2",
+   "texts": 45,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P12.esch2",
+   "texts": 45,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P13.esch2",
+   "texts": 47,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P14.esch2",
+   "texts": 57,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P15.esch2",
+   "texts": 7,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P16.esch2",
+   "texts": 31,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P17.esch2",
+   "texts": 67,
+   "overlaps": 4,
+   "hits": [
+    {
+     "ratio": 0.49,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       632,
+       555,
+       648.5,
+       565
+      ]
+     },
+     "b": {
+      "text": "PWM1 OUT",
+      "src": "ATTR:Value",
+      "box": [
+       597,
+       556,
+       641,
+       566
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       597,
+       480,
+       613.5,
+       490
+      ]
+     },
+     "b": {
+      "text": "J16",
+      "src": "ATTR:Designator",
+      "box": [
+       597,
+       474,
+       613.5,
+       484
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       597,
+       384,
+       613.5,
+       394
+      ]
+     },
+     "b": {
+      "text": "J17",
+      "src": "ATTR:Designator",
+      "box": [
+       597,
+       378,
+       613.5,
+       388
+      ]
+     }
+    },
+    {
+     "ratio": 0.4,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       597,
+       288,
+       613.5,
+       298
+      ]
+     },
+     "b": {
+      "text": "J18",
+      "src": "ATTR:Designator",
+      "box": [
+       597,
+       282,
+       613.5,
+       292
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P18.esch2",
+   "texts": 34,
+   "overlaps": 0,
+   "hits": []
+  }
+ ],
+ "total": 21
+}

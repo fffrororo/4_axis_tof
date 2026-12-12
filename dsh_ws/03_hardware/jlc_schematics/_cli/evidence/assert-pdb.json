@@ -1,0 +1,241 @@
+{
+ "summary": {
+  "board": "pdb",
+  "checks": 19,
+  "passed": 19,
+  "failed": 0,
+  "generatedAt": "2026-12-12T06:39:09.143Z"
+ },
+ "results": [
+  {
+   "id": "AC-003.1",
+   "desc": "Every v1.0 net still exists with no pins removed",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "id": "AC-003.2",
+   "desc": "Only U1 power pins were added (to 3V3 / 3V3A / GND)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "id": "AC-006.VBAT_RAW",
+   "desc": "net VBAT_RAW connects J1",
+   "pass": true,
+   "detail": [
+    "J1-1",
+    "F1-1"
+   ]
+  },
+  {
+   "id": "AC-006.VIN_F",
+   "desc": "net VIN_F connects F1",
+   "pass": true,
+   "detail": [
+    "F1-2",
+    "Q1-3",
+    "Q1-2",
+    "Q1-1"
+   ]
+  },
+  {
+   "id": "AC-006.PROT",
+   "desc": "net PROT connects R2",
+   "pass": true,
+   "detail": [
+    "Q1-8",
+    "Q1-7",
+    "Q1-6",
+    "Q1-5",
+    "D1-1",
+    "R2-1",
+    "U1-10",
+    "TP2-1"
+   ]
+  },
+  {
+   "id": "AC-006.VBAT",
+   "desc": "net VBAT connects R2",
+   "pass": true,
+   "detail": [
+    "R2-2",
+    "U1-8",
+    "U1-9",
+    "R3-1",
+    "TP1-1",
+    "U2-4",
+    "U2-5",
+    "U2-6",
+    "U2-10",
+    "C3-1",
+    "C4-1",
+    "C7-1",
+    "J5-1",
+    "J6-1",
+    "J7-1",
+    "J8-1"
+   ]
+  },
+  {
+   "id": "AC-006.INA226_ALERT",
+   "desc": "net INA226_ALERT connects U1",
+   "pass": true,
+   "detail": [
+    "U1-3",
+    "J2-5",
+    "TP6-1"
+   ]
+  },
+  {
+   "id": "AC-006.I2C_SDA",
+   "desc": "net I2C_SDA connects J2",
+   "pass": true,
+   "detail": [
+    "J2-3",
+    "R5-1",
+    "D2-1",
+    "R7-1",
+    "TP4-1"
+   ]
+  },
+  {
+   "id": "AC-006.I2C_SCL",
+   "desc": "net I2C_SCL connects J2",
+   "pass": true,
+   "detail": [
+    "J2-4",
+    "R6-1",
+    "D2-4",
+    "R8-1",
+    "TP5-1"
+   ]
+  },
+  {
+   "id": "AC-006.PDB_PG",
+   "desc": "net PDB_PG connects J2",
+   "pass": true,
+   "detail": [
+    "U2-14",
+    "TP11-1",
+    "J2-7"
+   ]
+  },
+  {
+   "id": "AC-006.COMP_EN",
+   "desc": "net COMP_EN connects J2",
+   "pass": true,
+   "detail": [
+    "U4-2",
+    "R15-1",
+    "J2-8",
+    "TP12-1"
+   ]
+  },
+  {
+   "id": "AC-006.FC_5V",
+   "desc": "net FC_5V connects U3 + J4",
+   "pass": true,
+   "detail": [
+    "U3-5",
+    "C11-1",
+    "J4-1",
+    "TP9-1"
+   ]
+  },
+  {
+   "id": "AC-006.CP_5V",
+   "desc": "net CP_5V connects U4 + J3",
+   "pass": true,
+   "detail": [
+    "U4-5",
+    "C13-1",
+    "J3-1",
+    "TP10-1"
+   ]
+  },
+  {
+   "id": "AC-006.5V",
+   "desc": "net 5V connects L1 + U3",
+   "pass": true,
+   "detail": [
+    "U1-6",
+    "L1-2",
+    "C5-1",
+    "C6-1",
+    "R10-1",
+    "TP8-1",
+    "U3-2",
+    "U3-3",
+    "U3-4",
+    "U4-3",
+    "U4-4",
+    "R7-2",
+    "R8-2"
+   ]
+  },
+  {
+   "id": "AC-006.ESC_PWM1",
+   "desc": "net ESC_PWM1 connects J5 + J9",
+   "pass": true,
+   "detail": [
+    "J5-3",
+    "J9-1"
+   ]
+  },
+  {
+   "id": "AC-006.ESC_PWM2",
+   "desc": "net ESC_PWM2 connects J6 + J10",
+   "pass": true,
+   "detail": [
+    "J6-3",
+    "J10-1"
+   ]
+  },
+  {
+   "id": "AC-006.ESC_PWM3",
+   "desc": "net ESC_PWM3 connects J7 + J11",
+   "pass": true,
+   "detail": [
+    "J7-3",
+    "J11-1"
+   ]
+  },
+  {
+   "id": "AC-006.ESC_PWM4",
+   "desc": "net ESC_PWM4 connects J8 + J12",
+   "pass": true,
+   "detail": [
+    "J8-3",
+    "J12-1"
+   ]
+  },
+  {
+   "id": "AC-006.8pin",
+   "desc": "PDB→FC J2 8-pin mapping matches the frozen definition",
+   "pass": true,
+   "detail": {
+    "got": {
+     "1": "GND",
+     "2": "GND",
+     "3": "I2C_SDA",
+     "4": "I2C_SCL",
+     "5": "INA226_ALERT",
+     "6": "VBAT_SENSE",
+     "7": "PDB_PG",
+     "8": "COMP_EN"
+    },
+    "want": {
+     "1": "GND",
+     "2": "GND",
+     "3": "I2C_SDA",
+     "4": "I2C_SCL",
+     "5": "INA226_ALERT",
+     "6": "VBAT_SENSE",
+     "7": "PDB_PG",
+     "8": "COMP_EN"
+    }
+   }
+  }
+ ]
+}

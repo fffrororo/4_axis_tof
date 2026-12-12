@@ -1,10 +1,10 @@
 # 任务索引
 
 > 文档编号：WS-TASKS-001  
-> 版本：v1.9
+> 版本：v2.2
 > 状态：生效  
 > 负责人：Codex  
-> 更新日期：2026-12-11
+> 更新日期：2026-12-12
 
 | 任务编号 | 名称 | 状态 | 计划 | 执行方 | 评审 |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | `TASK-20261211-011_PDB_STAGED_ARCH_REVIEW` | 方形分电板与分阶段计算架构评审 | `DONE` | `TASK-20261211-011_PDB_STAGED_ARCH_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已生成 v0.7 架构、v0.2 分电板 BOM 和 v0.4 质量预算 |
 | `TASK-20261211-012_PDB_FRAME_ESC_REVIEW` | 一体分电板与 0.6 g 电调评审 | `DONE` | `TASK-20261211-012_PDB_FRAME_ESC_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；90 mm 改为 100 mm 候选，Stage 2 暂不成立 |
 | `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW` | F405 + 六向 VL53 I2C 引脚与接口评审 | `DONE` | `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已采纳 R1 引脚、8-pin PDB 和伴飞独立电源 |
+| `TASK-20261212-014_JLC_REFERENCE_SCHEMATICS` | 嘉立创 CLI 两块 PCB 参考原理图 | `DONE` | `TASK-20261212-014_JLC_REFERENCE_SCHEMATICS/plan.md` | DSH | v1.0 已完成并归档；缺陷由任务 015 继承 |
+| `TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX` | 两块原理图 MCU 全引脚与可读性修订 | `PASS_WITH_ACTIONS` | `TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX/plan.md` | DSH | `reviews/TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX_review.md`；layout 前需处理 MCU 符号与剩余 DRC |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 

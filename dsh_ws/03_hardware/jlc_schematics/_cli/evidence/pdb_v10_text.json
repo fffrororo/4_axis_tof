@@ -1,0 +1,50 @@
+{
+ "file": "dsh_ws\\03_hardware\\jlc_schematics\\PDB_SCHEMATIC_v1.0.pdf",
+ "pageCount": 4,
+ "pages": [
+  {
+   "page": 1,
+   "mediaBox": [
+    0,
+    0,
+    863.28,
+    601.91
+   ],
+   "runCount": 0,
+   "runs": []
+  },
+  {
+   "page": 2,
+   "mediaBox": [
+    0,
+    0,
+    851.76,
+    601.91
+   ],
+   "runCount": 0,
+   "runs": []
+  },
+  {
+   "page": 3,
+   "mediaBox": [
+    0,
+    0,
+    856.08,
+    601.91
+   ],
+   "runCount": 0,
+   "runs": []
+  },
+  {
+   "page": 4,
+   "mediaBox": [
+    0,
+    0,
+    853.2,
+    601.91
+   ],
+   "runCount": 0,
+   "runs": []
+  }
+ ]
+}

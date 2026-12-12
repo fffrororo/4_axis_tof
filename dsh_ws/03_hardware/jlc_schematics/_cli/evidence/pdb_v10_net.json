@@ -1,0 +1,952 @@
+{
+ "file": "dsh_ws\\99_archive\\SCHEMATICS_v1.0_2026-12-12\\PDB_SCHEMATIC_v1.0.net",
+ "componentCount": 65,
+ "netCount": 48,
+ "components": [
+  {
+   "designator": "J1",
+   "footprint": "CONN-TH_2P-P5.00_XT30PW-M36",
+   "parttype": "XT30PW-M36",
+   "value": "XT30PW-M36",
+   "supplierPart": "C9900222726",
+   "manufacturer": ""
+  },
+  {
+   "designator": "F1",
+   "footprint": "F1206",
+   "parttype": "FUSE",
+   "value": "25A TBD",
+   "supplierPart": "C9900021114",
+   "manufacturer": ""
+  },
+  {
+   "designator": "Q1",
+   "footprint": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+   "parttype": "AO4407",
+   "value": "20A 级反接保护 TBD",
+   "supplierPart": "C382328",
+   "manufacturer": "KEXIN(科信)"
+  },
+  {
+   "designator": "R1",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "10k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "D1",
+   "footprint": "SMB_L4.6-W3.6-LS5.4-RD",
+   "parttype": "SMBJ12A",
+   "value": "SMBJ12A",
+   "supplierPart": "C356757",
+   "manufacturer": "JJW(捷捷微)"
+  },
+  {
+   "designator": "R2",
+   "footprint": "RES-SMD_L6.3-W3.2_R2512",
+   "parttype": "HoLRS2512-3W-0.25mR-1%",
+   "value": "0.25mR",
+   "supplierPart": "C5127850",
+   "manufacturer": "Milliohm(毫欧)"
+  },
+  {
+   "designator": "U1",
+   "footprint": "MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL",
+   "parttype": "INA226AIDGSR",
+   "value": "INA226AIDGSR",
+   "supplierPart": "C49851",
+   "manufacturer": "TI(德州仪器)"
+  },
+  {
+   "designator": "R3",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "75k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R4",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "10k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C1",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "100nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R5",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "22R",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R6",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "22R",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "D2",
+   "footprint": "USON-10_L2.5-W1.0-P0.50-BL",
+   "parttype": "TPD4E05U06DQAR_C125795",
+   "value": "TPD4E05U06",
+   "supplierPart": "C125795",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R7",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "2.2k DNP",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R8",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "2.2k DNP",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP1",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "VBAT",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP2",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "PROT",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP3",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "GND",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP4",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "SDA",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP5",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "SCL",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP6",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "ALERT",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP7",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "VBAT_SENSE",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "U2",
+   "footprint": "VQFN-14_L3.5-W3.5-P0.50-TL-EP_TPS54622RHLT",
+   "parttype": "TPS54620RHLR",
+   "value": "TPS54620RHLR",
+   "supplierPart": "C263274",
+   "manufacturer": "TI(德州仪器)"
+  },
+  {
+   "designator": "L1",
+   "footprint": "IND-SMD_L2.5-W2.0-VLS252012CX-150M",
+   "parttype": "2.2uH",
+   "value": "2.2uH",
+   "supplierPart": "C9900023765",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C2",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "100nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C3",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C4",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C7",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "1uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C5",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "22uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C6",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "22uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R9",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "100k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R10",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "52.3k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R11",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "10k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R12",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "10k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C8",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C9",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP8",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "5V",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP11",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "PDB_PG",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "U3",
+   "footprint": "WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR",
+   "parttype": "TPS259540DSGR",
+   "value": "TPS259540 1.5A",
+   "supplierPart": "C2155771",
+   "manufacturer": "TI(德州仪器)"
+  },
+  {
+   "designator": "R13",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "ILIM TBD 1.5A",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C10",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C11",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "22uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "U4",
+   "footprint": "WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR",
+   "parttype": "TPS259540DSGR",
+   "value": "TPS259540 2.5A",
+   "supplierPart": "C2155771",
+   "manufacturer": "TI(德州仪器)"
+  },
+  {
+   "designator": "R14",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "ILIM TBD 2.5A",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C12",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "10nF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "C13",
+   "footprint": "C0603",
+   "parttype": "C0603",
+   "value": "22uF",
+   "supplierPart": "C9900029884",
+   "manufacturer": ""
+  },
+  {
+   "designator": "R15",
+   "footprint": "SOD-523_L1.2-W0.8-LS1.6-BI",
+   "parttype": "R0603",
+   "value": "100k",
+   "supplierPart": "C9900026936",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J2",
+   "footprint": "CONN-SMD_HX-1.25-8AWB",
+   "parttype": "HX-1.25-8AWB",
+   "value": "PDB→FC 8P TBD",
+   "supplierPart": "C52016412",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "J3",
+   "footprint": "CONN-TH_2P-P5.00_XT30PW-M36",
+   "parttype": "XT30PW-M36",
+   "value": "伴飞 5V 2P TBD",
+   "supplierPart": "C9900222726",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J4",
+   "footprint": "CONN-SMD_2P-P1.25_HX-1.25-2AWB",
+   "parttype": "HX-1.25-2AWB",
+   "value": "FC 5V 2P TBD",
+   "supplierPart": "C52016406",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "TP9",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "FC_5V",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP10",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "CP_5V",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP12",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "COMP_EN",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J5",
+   "footprint": "CONN-TH_PZ2.54-1X7P-ZW",
+   "parttype": "PZ2.54-1X7P-ZW",
+   "value": "ESC1 7P TBD",
+   "supplierPart": "C2838018",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J6",
+   "footprint": "CONN-TH_PZ2.54-1X7P-ZW",
+   "parttype": "PZ2.54-1X7P-ZW",
+   "value": "ESC2 7P TBD",
+   "supplierPart": "C2838018",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J7",
+   "footprint": "CONN-TH_PZ2.54-1X7P-ZW",
+   "parttype": "PZ2.54-1X7P-ZW",
+   "value": "ESC3 7P TBD",
+   "supplierPart": "C2838018",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J8",
+   "footprint": "CONN-TH_PZ2.54-1X7P-ZW",
+   "parttype": "PZ2.54-1X7P-ZW",
+   "value": "ESC4 7P TBD",
+   "supplierPart": "C2838018",
+   "manufacturer": ""
+  },
+  {
+   "designator": "J9",
+   "footprint": "CONN-SMD_2P-P1.25_HX-1.25-2AWB",
+   "parttype": "HX-1.25-2AWB",
+   "value": "PWM1 IN",
+   "supplierPart": "C52016406",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "J10",
+   "footprint": "CONN-SMD_2P-P1.25_HX-1.25-2AWB",
+   "parttype": "HX-1.25-2AWB",
+   "value": "PWM2 IN",
+   "supplierPart": "C52016406",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "J11",
+   "footprint": "CONN-SMD_2P-P1.25_HX-1.25-2AWB",
+   "parttype": "HX-1.25-2AWB",
+   "value": "PWM3 IN",
+   "supplierPart": "C52016406",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "J12",
+   "footprint": "CONN-SMD_2P-P1.25_HX-1.25-2AWB",
+   "parttype": "HX-1.25-2AWB",
+   "value": "PWM4 IN",
+   "supplierPart": "C52016406",
+   "manufacturer": "hanxia(韩下)"
+  },
+  {
+   "designator": "TP13",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "ESC_LED1",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP14",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "ESC_LED2",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP15",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "ESC_LED3",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  },
+  {
+   "designator": "TP16",
+   "footprint": "TESTPOINT-TH_BD3.2",
+   "parttype": "TP-红色测试点",
+   "value": "ESC_LED4",
+   "supplierPart": "C9900007423",
+   "manufacturer": ""
+  }
+ ],
+ "nets": [
+  {
+   "name": "VBAT_RAW",
+   "pins": [
+    "J1-1",
+    "F1-1"
+   ]
+  },
+  {
+   "name": "GND",
+   "pins": [
+    "J1-2",
+    "R1-2",
+    "D1-2",
+    "U1-1",
+    "U1-2",
+    "U1-7",
+    "R4-2",
+    "C1-2",
+    "D2-2",
+    "D2-3",
+    "D2-5",
+    "D2-8",
+    "TP3-1",
+    "U2-2",
+    "U2-3",
+    "U2-15",
+    "C3-2",
+    "C4-2",
+    "C7-2",
+    "C5-2",
+    "C6-2",
+    "R9-2",
+    "R11-2",
+    "C8-2",
+    "C9-2",
+    "U3-8",
+    "U3-9",
+    "R13-2",
+    "C10-2",
+    "C11-2",
+    "U4-8",
+    "U4-9",
+    "R14-2",
+    "C12-2",
+    "C13-2",
+    "R15-2",
+    "J2-1",
+    "J2-2",
+    "J3-2",
+    "J4-2",
+    "J5-2",
+    "J6-2",
+    "J7-2",
+    "J8-2",
+    "J9-2",
+    "J10-2",
+    "J11-2",
+    "J12-2"
+   ]
+  },
+  {
+   "name": "VIN_F",
+   "pins": [
+    "F1-2",
+    "Q1-3",
+    "Q1-2",
+    "Q1-1"
+   ]
+  },
+  {
+   "name": "PROT",
+   "pins": [
+    "Q1-8",
+    "Q1-7",
+    "Q1-6",
+    "Q1-5",
+    "D1-1",
+    "R2-1",
+    "U1-10",
+    "TP2-1"
+   ]
+  },
+  {
+   "name": "FET_GATE",
+   "pins": [
+    "Q1-4",
+    "R1-1"
+   ]
+  },
+  {
+   "name": "VBAT",
+   "pins": [
+    "R2-2",
+    "U1-8",
+    "U1-9",
+    "R3-1",
+    "TP1-1",
+    "U2-4",
+    "U2-5",
+    "U2-6",
+    "U2-10",
+    "C3-1",
+    "C4-1",
+    "C7-1",
+    "J5-1",
+    "J6-1",
+    "J7-1",
+    "J8-1"
+   ]
+  },
+  {
+   "name": "INA226_ALERT",
+   "pins": [
+    "U1-3",
+    "TP6-1",
+    "J2-5"
+   ]
+  },
+  {
+   "name": "I2C_SDA_IC",
+   "pins": [
+    "U1-4",
+    "R5-2"
+   ]
+  },
+  {
+   "name": "I2C_SCL_IC",
+   "pins": [
+    "U1-5",
+    "R6-2"
+   ]
+  },
+  {
+   "name": "5V",
+   "pins": [
+    "U1-6",
+    "R7-2",
+    "R8-2",
+    "L1-2",
+    "C5-1",
+    "C6-1",
+    "R10-1",
+    "TP8-1",
+    "U3-2",
+    "U3-3",
+    "U3-4",
+    "U4-3",
+    "U4-4"
+   ]
+  },
+  {
+   "name": "VBAT_SENSE",
+   "pins": [
+    "R3-2",
+    "R4-1",
+    "C1-1",
+    "TP7-1",
+    "J2-6"
+   ]
+  },
+  {
+   "name": "I2C_SDA",
+   "pins": [
+    "R5-1",
+    "D2-1",
+    "R7-1",
+    "TP4-1",
+    "J2-3"
+   ]
+  },
+  {
+   "name": "I2C_SCL",
+   "pins": [
+    "R6-1",
+    "D2-4",
+    "R8-1",
+    "TP5-1",
+    "J2-4"
+   ]
+  },
+  {
+   "name": "BUCK_RT",
+   "pins": [
+    "U2-1",
+    "R9-1"
+   ]
+  },
+  {
+   "name": "BUCK_FB",
+   "pins": [
+    "U2-7",
+    "R10-2",
+    "R11-1"
+   ]
+  },
+  {
+   "name": "BUCK_COMP",
+   "pins": [
+    "U2-8",
+    "R12-1"
+   ]
+  },
+  {
+   "name": "BUCK_SS",
+   "pins": [
+    "U2-9",
+    "C9-1"
+   ]
+  },
+  {
+   "name": "BUCK_SW",
+   "pins": [
+    "U2-11",
+    "U2-12",
+    "L1-1",
+    "C2-2"
+   ]
+  },
+  {
+   "name": "BUCK_BOOT",
+   "pins": [
+    "U2-13",
+    "C2-1"
+   ]
+  },
+  {
+   "name": "PDB_PG",
+   "pins": [
+    "U2-14",
+    "TP11-1",
+    "J2-7"
+   ]
+  },
+  {
+   "name": "BUCK_COMP_C",
+   "pins": [
+    "R12-2",
+    "C8-1"
+   ]
+  },
+  {
+   "name": "EF1_DVDT",
+   "pins": [
+    "U3-1",
+    "C10-1"
+   ]
+  },
+  {
+   "name": "EF1_ILIM",
+   "pins": [
+    "U3-7",
+    "R13-1"
+   ]
+  },
+  {
+   "name": "FC_5V",
+   "pins": [
+    "U3-5",
+    "C11-1",
+    "J4-1",
+    "TP9-1"
+   ]
+  },
+  {
+   "name": "EF2_DVDT",
+   "pins": [
+    "U4-1",
+    "C12-1"
+   ]
+  },
+  {
+   "name": "COMP_EN",
+   "pins": [
+    "U4-2",
+    "R15-1",
+    "J2-8",
+    "TP12-1"
+   ]
+  },
+  {
+   "name": "EF2_ILIM",
+   "pins": [
+    "U4-7",
+    "R14-1"
+   ]
+  },
+  {
+   "name": "CP_5V",
+   "pins": [
+    "U4-5",
+    "C13-1",
+    "J3-1",
+    "TP10-1"
+   ]
+  },
+  {
+   "name": "ESC_PWM1",
+   "pins": [
+    "J5-3",
+    "J9-1"
+   ]
+  },
+  {
+   "name": "ESC_LED1",
+   "pins": [
+    "J5-4",
+    "TP13-1"
+   ]
+  },
+  {
+   "name": "MOT1_U",
+   "pins": [
+    "J5-5"
+   ]
+  },
+  {
+   "name": "MOT1_V",
+   "pins": [
+    "J5-6"
+   ]
+  },
+  {
+   "name": "MOT1_W",
+   "pins": [
+    "J5-7"
+   ]
+  },
+  {
+   "name": "ESC_PWM2",
+   "pins": [
+    "J6-3",
+    "J10-1"
+   ]
+  },
+  {
+   "name": "ESC_LED2",
+   "pins": [
+    "J6-4",
+    "TP14-1"
+   ]
+  },
+  {
+   "name": "MOT2_U",
+   "pins": [
+    "J6-5"
+   ]
+  },
+  {
+   "name": "MOT2_V",
+   "pins": [
+    "J6-6"
+   ]
+  },
+  {
+   "name": "MOT2_W",
+   "pins": [
+    "J6-7"
+   ]
+  },
+  {
+   "name": "ESC_PWM3",
+   "pins": [
+    "J7-3",
+    "J11-1"
+   ]
+  },
+  {
+   "name": "ESC_LED3",
+   "pins": [
+    "J7-4",
+    "TP15-1"
+   ]
+  },
+  {
+   "name": "MOT3_U",
+   "pins": [
+    "J7-5"
+   ]
+  },
+  {
+   "name": "MOT3_V",
+   "pins": [
+    "J7-6"
+   ]
+  },
+  {
+   "name": "MOT3_W",
+   "pins": [
+    "J7-7"
+   ]
+  },
+  {
+   "name": "ESC_PWM4",
+   "pins": [
+    "J8-3",
+    "J12-1"
+   ]
+  },
+  {
+   "name": "ESC_LED4",
+   "pins": [
+    "J8-4",
+    "TP16-1"
+   ]
+  },
+  {
+   "name": "MOT4_U",
+   "pins": [
+    "J8-5"
+   ]
+  },
+  {
+   "name": "MOT4_V",
+   "pins": [
+    "J8-6"
+   ]
+  },
+  {
+   "name": "MOT4_W",
+   "pins": [
+    "J8-7"
+   ]
+  }
+ ]
+}

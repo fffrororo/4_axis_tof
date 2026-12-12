@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"errors":["pcbPrims:Cannot read properties of undefined (reading 'getAllPrimitiveId')"],"project":"4_axis_tof_f4_fc","pcbDocs":["PCB1"],"schematic":"Schematic1","pages":["P1","P2","P3","P4","P5","P6","P7","P8","P9","P10","P11","P12","P13","P14","P15","P16","P17","P18"],"netlistLen":104661,"components":124,"nets":92,"pcbReady":true},"logs":[],"durationMs":2887}

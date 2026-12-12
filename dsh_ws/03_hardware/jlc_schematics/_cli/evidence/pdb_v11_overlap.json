@@ -1,0 +1,89 @@
+{
+ "files": [
+  {
+   "file": "P1.esch2",
+   "texts": 67,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P2.esch2",
+   "texts": 7,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P3.esch2",
+   "texts": 68,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P4.esch2",
+   "texts": 13,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P5.esch2",
+   "texts": 49,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P6.esch2",
+   "texts": 7,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P7.esch2",
+   "texts": 53,
+   "overlaps": 1,
+   "hits": [
+    {
+     "ratio": 0.9,
+     "a": {
+      "text": "yes",
+      "src": "ATTR:NO_CONNECT",
+      "box": [
+       600,
+       555,
+       616.5,
+       565
+      ]
+     },
+     "b": {
+      "text": "FC 5V 2P TBD",
+      "src": "ATTR:Value",
+      "box": [
+       565,
+       556,
+       631,
+       566
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "file": "P8.esch2",
+   "texts": 21,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P9.esch2",
+   "texts": 39,
+   "overlaps": 0,
+   "hits": []
+  },
+  {
+   "file": "P10.esch2",
+   "texts": 38,
+   "overlaps": 0,
+   "hits": []
+  }
+ ],
+ "total": 1
+}

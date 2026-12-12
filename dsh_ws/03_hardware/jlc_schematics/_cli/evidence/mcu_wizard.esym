@@ -1,0 +1,2 @@
+{"type":"DOCHEAD","ticket":4379}||{"docType":"SYMBOL","client":"1098182f85c08a69","uuid":"78400081ae322e37","updateTime":1797051310330,"version":"ed9d2be963c4365e1822172f21209e9597686a55205d8154e58df3001f350331","editVersion":"4.1.128","user":{}}|
+{"type":"META","ticket":4377,"id":"META"}||{"title":"STM32F405RGT6_FC_ALLPINS","description":"STM32F405RGT6 (LCSC C15742) LQFP-64, all 64 pins visible for netlist export. Single-part replacement built for the 4_axis_tof FC reference schematic.","tags":[],"docType":2}

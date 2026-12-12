@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"errors":[],"steps":["info","open","ready","netlistFile","netlistStr","pdf","savePdf","png","savePng"],"projectId":"204b4ca4a0220958e5c47d627d00d6366cefd968542e399eca95add774ca98ca","schematic":"Schematic1","firstPage":"P1","netlistLength":104661,"netSaved":true,"pdf":{"name":"FC_SCHEMATIC_v1.1.pdf","size":638573},"pdfSaved":true,"png":{"name":"FC_PNG_v1.1.zip","size":13112962},"pngSaved":true},"logs":[],"durationMs":110049}

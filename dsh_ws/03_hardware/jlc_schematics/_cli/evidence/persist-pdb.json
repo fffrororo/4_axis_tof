@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"errors":["pcbPrims:Cannot read properties of undefined (reading 'getAllPrimitiveId')"],"project":"4_axis_tof_pdb","pcbDocs":["PCB1"],"schematic":"Schematic1","pages":["P1","P2","P3","P4","P5","P6","P7","P8","P9","P10"],"netlistLen":53079,"components":65,"nets":48,"pcbReady":true},"logs":[],"durationMs":5117}
