@@ -1,0 +1,4540 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+CONN-TH_2P-P5.00_XT30PW-M36
+PARTTYPE
+XT30PW-M36
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+XT30PW-M36
+PCB Layer
+Default
+Symbol
+XT30PW-M36
+Designator
+J1
+Value
+XT30PW-M36
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+3D Model Title
+CONN-TH_2P-P5.00_XT30PW-M36
+Name
+XT30PW-M36
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+
+Supplier Footprint
+XT30
+Manufacturer Part
+XT30PW-M36
+Manufacturer
+
+Supplier Part
+C9900222726
+LCSC Part Name
+XT30PW-M36
+Unique ID
+gge1
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+F1206
+PARTTYPE
+FUSE
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FUSE
+PCB Layer
+Default
+Symbol
+FUSE
+Designator
+F1
+Value
+25A TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+FUSE
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+F1206
+Manufacturer Part
+FUSE
+Manufacturer
+
+Supplier Part
+C9900021114
+LCSC Part Name
+FUSE
+Unique ID
+gge2
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+SOP-8_L5.0-W4.0-P1.27-LS6.0-BL
+PARTTYPE
+AO4407
+DESCRIPTION
+数量:1个P沟道;漏源电压(Vdss):30V;连续漏极电流(Id):12A;导通电阻(RDS(on)):13mΩ@20V;耗散功率(Pd):3.1W;阈值电压(Vgs(th)):2.8V;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO4407
+PCB Layer
+Default
+Symbol
+AO4407
+Designator
+Q1
+Value
+20A 级反接保护 TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+数量:1个P沟道;漏源电压(Vdss):30V;连续漏极电流(Id):12A;导通电阻(RDS(on)):13mΩ@20V;耗散功率(Pd):3.1W;阈值电压(Vgs(th)):2.8V;
+Name
+AO4407
+Vgs
+±25V
+Output Capacitance(Coss)
+370pF
+Type
+P沟道
+Configuration
+-
+Operating Temperature
+-55℃~+150℃
+Reverse Transfer Capacitance (Crss@Vds)
+295pF
+Input Capacitance(Ciss)
+2.6nF
+Gate Charge(Qg)
+30nC
+Gate Threshold Voltage (Vgs(th))
+2.8V
+Pd - Power Dissipation
+3.1W
+RDS(on)
+13mΩ@20V
+Current - Continuous Drain(Id)
+12A
+Drain to Source Voltage
+30V
+Number
+1个P沟道
+3D Model Title
+SOP-8_L5.0-W4.0-H1.8-LS6.2-P1.27
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/AO4407/355266.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SOP-8
+Manufacturer Part
+AO4407
+Manufacturer
+KEXIN(科信)
+Supplier Part
+C382328
+LCSC Part Name
+1个P沟道 耐压:30V 电流:12A
+Unique ID
+gge3
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R1
+Value
+10k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge4
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SMB_L4.6-W3.6-LS5.4-RD
+PARTTYPE
+SMBJ12A
+DESCRIPTION
+极性:单向;反向工作电压(Vrwm):12V;钳位电压:19.9V;峰值脉冲电流(Ipp):30.2A;峰值脉冲功率(Ppp):600W@10/1000us;击穿电压(VBR):13.3V;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SMBJ12A
+PCB Layer
+Default
+Symbol
+SMBJ12A_C356757
+Designator
+D1
+Value
+SMBJ12A
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+极性:单向;反向工作电压(Vrwm):12V;钳位电压:19.9V;峰值脉冲电流(Ipp):30.2A;峰值脉冲功率(Ppp):600W@10/1000us;击穿电压(VBR):13.3V;
+Name
+SMBJ12A
+Junction Capacitance
+-
+Type
+TVS
+level of protection
+-
+Operating Temperature
+-55℃~+150℃
+Number of Channels
+单路
+Reverse Leakage Current (Ir)
+1uA
+Voltage - Breakdown
+13.3V
+Peak Pulse Power Dissipation (Ppp)
+600W@10/1000us
+Peak Pulse Current (Ipp)
+30.2A
+Clamping Voltage
+19.9V
+Reverse Stand-Off Voltage (Vrwm)
+12V
+Polarity
+单向
+3D Model Title
+SMB_L4.6-W3.6-LS5.4-RD
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/SMBJ12A/331852.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMB(DO-214AA)
+Manufacturer Part
+SMBJ12A
+Manufacturer
+JJW(捷捷微)
+Supplier Part
+C356757
+LCSC Part Name
+SMBJ12A
+Unique ID
+gge5
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+RES-SMD_L6.3-W3.2_R2512
+PARTTYPE
+HoLRS2512-3W-0.25mR-1%
+DESCRIPTION
+电阻类型:采样电阻;阻值:0.25mΩ;精度:±1%;功率:3W;安装方式:贴片;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HoLRS2512-3W-0.25mR-1%
+PCB Layer
+Default
+Symbol
+HOLRS2512-3W-0.25MR-1%
+Designator
+R2
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+电阻类型:采样电阻;阻值:0.25mΩ;精度:±1%;功率:3W;安装方式:贴片;
+Name
+0.25mR
+Mounting Type
+贴片
+Power(Watts)
+3W
+Tolerance
+±1%
+Value
+0.25mR
+Type
+采样电阻
+3D Model Title
+RES-SMD_L6.3-W3.2_R2512
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HoLRS2512-3W-0.25mR-1%2525/5730000.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+2512
+Manufacturer Part
+HoLRS2512-3W-0.25mR-1%
+Manufacturer
+Milliohm(毫欧)
+Supplier Part
+C5127850
+LCSC Part Name
+0.25mΩ ±1% 3W
+Unique ID
+gge6
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL
+PARTTYPE
+INA226AIDGSR
+DESCRIPTION
+放大器数:-;共模电压:0V~36V;增益:-;带宽(-3db):-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+INA226AIDGSR
+PCB Layer
+Default
+Symbol
+INA226AIDGSR
+Designator
+U1
+Value
+INA226AIDGSR
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+放大器数:-;共模电压:0V~36V;增益:-;带宽(-3db):-;
+Name
+INA226AIDGSR
+Features
+可编程阈值告警；使能/关断功能；双向检测；数字输出接口；高边检测；低边检测；功率监控
+Noise density(eN)
+-
+Common Mode Rejection Ratio (CMRR)
+140dB
+Slew Rate
+-
+Gain Error
+-
+Input Offset Voltage Drift(Vos TC)
+0.1uV/℃
+Output Current
+-
+Quiescent Current
+330uA
+Dual Supply
+-
+Single Supply
+2.7V~5.5V
+Differential Voltage
+±40V
+Operating Temperature
+-40℃~+125℃
+Vos - Input Offset Voltage
+2.5uV
+Ib - Input Bias Current
+100pA
+Bandwidth
+-
+Gain
+-
+Vcm - Common Mode Voltage
+0V~36V
+Number of Channels
+-
+3D Model Title
+MSOP-10_L3.0-W3.0-H1.1-LS5.0-P0.50
+Supplier
+LCSC
+Datasheet
+https://www.ti.com/lit/ds/symlink/ina226.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+VSSOP-10
+Manufacturer Part
+INA226AIDGSR
+Manufacturer
+TI(德州仪器)
+Supplier Part
+C49851
+LCSC Part Name
+高侧/低侧测量双向电流/功率监视器，具有I²C兼容接口
+Unique ID
+gge7
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R3
+Value
+75k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge8
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R4
+Value
+10k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge9
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C1
+Value
+100nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge10
+
+*
+]
+[
+DESIGNATOR
+TP1
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP1
+Value
+VBAT
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge11
+
+*
+]
+[
+DESIGNATOR
+TP2
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP2
+Value
+PROT
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge12
+
+*
+]
+[
+DESIGNATOR
+TP3
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP3
+Value
+GND
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge13
+
+*
+]
+[
+DESIGNATOR
+TP7
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP7
+Value
+VBAT_SENSE
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge14
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+VQFN-14_L3.5-W3.5-P0.50-TL-EP_TPS54622RHLT
+PARTTYPE
+TPS54620RHLR
+DESCRIPTION
+功能类型:降压型;工作电压:4.5V~17V;输出电压:800mV~15V;输出电流:6A;输出类型:可调;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPS54620RHLR
+PCB Layer
+Default
+Symbol
+TPS54620RHLR
+Designator
+U2
+Value
+TPS54620RHLR
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+功能类型:降压型;工作电压:4.5V~17V;输出电压:800mV~15V;输出电流:6A;输出类型:可调;
+Name
+TPS54620RHLR
+Features
+频率同步；逐波限流；可调软启动；过流保护；工作状态指示
+Output Type
+可调
+Switch tube (built-in/external)
+内置
+Quiescent Current
+600uA
+Topology
+降压式
+Number of Outputs
+1
+Synchronous Rectifier
+是
+Operating Temperature
+-40℃~+150℃@(TJ)
+Frequency - Switching
+1.6MHz
+Output Current
+6A
+Output Voltage
+800mV~15V
+Voltage - Supply
+4.5V~17V
+Function
+降压型
+3D Model Title
+VQFN-14_L3.5-W3.5-H1.0-P0.50-TL
+Supplier
+LCSC
+Datasheet
+https://www.ti.com/lit/ds/symlink/tps54620.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+VQFN-14-EP(3.5x3.5)
+Manufacturer Part
+TPS54620RHLR
+Manufacturer
+TI(德州仪器)
+Supplier Part
+C263274
+LCSC Part Name
+降压型 6A 4.5V~17V
+Unique ID
+gge15
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD_L2.5-W2.0-VLS252012CX-150M
+PARTTYPE
+2.2uH
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+2.2uH
+PCB Layer
+Default
+Symbol
+2.2UH_C9900023765
+Designator
+L1
+Value
+2.2uH
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+2.2uH
+3D Model Title
+IND-SMD_L2.5-W2.0-VLS252012CX-150M
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+IND-SMD
+Manufacturer Part
+2.2uH
+Manufacturer
+
+Supplier Part
+C9900023765
+LCSC Part Name
+2.2uH
+Unique ID
+gge16
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C2
+Value
+100nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge17
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C3
+Value
+10uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge18
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C4
+Value
+10uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge19
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C7
+Value
+1uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge20
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C5
+Value
+22uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge21
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C6
+Value
+22uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge22
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R9
+Value
+100k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge23
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R10
+Value
+52.3k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge24
+
+*
+]
+[
+DESIGNATOR
+R11
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R11
+Value
+10k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge25
+
+*
+]
+[
+DESIGNATOR
+R12
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R12
+Value
+10k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge26
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C8
+Value
+10nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge27
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C9
+Value
+10nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge28
+
+*
+]
+[
+DESIGNATOR
+TP8
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP8
+Value
+5V
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge29
+
+*
+]
+[
+DESIGNATOR
+TP11
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP11
+Value
+PDB_PG
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge30
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR
+PARTTYPE
+TPS259540DSGR
+DESCRIPTION
+通道数:1;工作电压:2.7V~18V;工作电压:2.7V~18V;安装方式:表面安装;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPS259540DSGR
+PCB Layer
+Default
+Symbol
+TPS259540DSGR
+Designator
+U3
+Value
+TPS259540 1.5A
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+通道数:1;工作电压:2.7V~18V;工作电压:2.7V~18V;安装方式:表面安装;
+Name
+TPS259540DSGR
+Features
+热保护；过流保护；过压钳位保护；欠压锁定；短路保护
+Height
+0.75mm
+Width
+2mm
+Length
+2mm
+Operating temperature
+-40℃~+125℃
+RDS(on)
+34mΩ
+Mounting Type
+表面安装
+Voltage Rating
+2.7V~18V
+Trigger Current
+500mA~4A
+Number of Lines
+1
+FET Type
+内置FET
+3D Model Title
+WSON-8_L2.0-W2.0-H0.8-P0.50
+Supplier
+LCSC
+Datasheet
+https://www.ti.com/lit/ds/symlink/tps2595.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+WSON-8-EP(2x2)
+Manufacturer Part
+TPS259540DSGR
+Manufacturer
+TI(德州仪器)
+Supplier Part
+C2155771
+LCSC Part Name
+2.7V至18V、4A、34mΩ电子保险丝，具有快速过压保护
+Unique ID
+gge31
+
+*
+]
+[
+DESIGNATOR
+R13
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R13
+Value
+ILIM TBD 1.5A
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge32
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C10
+Value
+10nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge33
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C11
+Value
+22uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge34
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR
+PARTTYPE
+TPS259540DSGR
+DESCRIPTION
+通道数:1;工作电压:2.7V~18V;工作电压:2.7V~18V;安装方式:表面安装;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPS259540DSGR
+PCB Layer
+Default
+Symbol
+TPS259540DSGR
+Designator
+U4
+Value
+TPS259540 2.5A
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+通道数:1;工作电压:2.7V~18V;工作电压:2.7V~18V;安装方式:表面安装;
+Name
+TPS259540DSGR
+Features
+热保护；过流保护；过压钳位保护；欠压锁定；短路保护
+Height
+0.75mm
+Width
+2mm
+Length
+2mm
+Operating temperature
+-40℃~+125℃
+RDS(on)
+34mΩ
+Mounting Type
+表面安装
+Voltage Rating
+2.7V~18V
+Trigger Current
+500mA~4A
+Number of Lines
+1
+FET Type
+内置FET
+3D Model Title
+WSON-8_L2.0-W2.0-H0.8-P0.50
+Supplier
+LCSC
+Datasheet
+https://www.ti.com/lit/ds/symlink/tps2595.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+WSON-8-EP(2x2)
+Manufacturer Part
+TPS259540DSGR
+Manufacturer
+TI(德州仪器)
+Supplier Part
+C2155771
+LCSC Part Name
+2.7V至18V、4A、34mΩ电子保险丝，具有快速过压保护
+Unique ID
+gge35
+
+*
+]
+[
+DESIGNATOR
+R14
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R14
+Value
+ILIM TBD 2.5A
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge36
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C12
+Value
+10nF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge37
+
+*
+]
+[
+DESIGNATOR
+C13
+FOOTPRINT
+C0603
+PARTTYPE
+C0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+C0603
+PCB Layer
+Default
+Symbol
+C0603
+Designator
+C13
+Value
+22uF
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+C0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+C0603
+Manufacturer Part
+C0603
+Manufacturer
+
+Supplier Part
+C9900029884
+LCSC Part Name
+C0603
+Unique ID
+gge38
+
+*
+]
+[
+DESIGNATOR
+R15
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R15
+Value
+100k
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge39
+
+*
+]
+[
+DESIGNATOR
+J2
+FOOTPRINT
+CONN-SMD_HX-1.25-8AWB
+PARTTYPE
+HX-1.25-8AWB
+DESCRIPTION
+插针结构:1x8P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:8P;排数:1;每排PIN数:8;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-8AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-8AWB
+Designator
+J2
+Value
+PDB→FC 8P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x8P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:8P;排数:1;每排PIN数:8;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-8AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+15mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+8
+Number of Rows
+1
+Number of Pins
+8P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x8P
+3D Model Title
+CONN-SMD_HX-1.25-8AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-8AWB/54760457.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-8AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016412
+LCSC Part Name
+1x8P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge40
+
+*
+]
+[
+DESIGNATOR
+J3
+FOOTPRINT
+CONN-TH_2P-P5.00_XT30PW-M36
+PARTTYPE
+XT30PW-M36
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+XT30PW-M36
+PCB Layer
+Default
+Symbol
+XT30PW-M36
+Designator
+J3
+Value
+伴飞 5V 2P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+3D Model Title
+CONN-TH_2P-P5.00_XT30PW-M36
+Name
+XT30PW-M36
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+
+Supplier Footprint
+XT30
+Manufacturer Part
+XT30PW-M36
+Manufacturer
+
+Supplier Part
+C9900222726
+LCSC Part Name
+XT30PW-M36
+Unique ID
+gge41
+
+*
+]
+[
+DESIGNATOR
+J4
+FOOTPRINT
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+PARTTYPE
+HX-1.25-2AWB
+DESCRIPTION
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-2AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-2AWB
+Designator
+J4
+Value
+FC 5V 2P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-2AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+7.5mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x2P
+3D Model Title
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-2AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016406
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge42
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R5
+Value
+22R
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge43
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R6
+Value
+22R
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge44
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+USON-10_L2.5-W1.0-P0.50-BL
+PARTTYPE
+TPD4E05U06DQAR_C125795
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TPD4E05U06DQAR_C125795
+PCB Layer
+Default
+Symbol
+TPD4E05U06DQAR
+Designator
+D2
+Value
+TPD4E05U06
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TPD4E05U06DQAR
+3D Model Title
+USON-10_L2.5-W1.0-H0.6-P0.50
+Supplier
+LCSC
+Datasheet
+https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+USON-10
+Manufacturer Part
+TPD4E05U06DQAR
+Manufacturer
+
+Supplier Part
+C125795
+LCSC Part Name
+TPD4E05U06DQAR
+Unique ID
+gge45
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R7
+Value
+2.2k DNP
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge46
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+SOD-523_L1.2-W0.8-LS1.6-BI
+PARTTYPE
+R0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R0603
+PCB Layer
+Default
+Symbol
+R0603
+Designator
+R8
+Value
+2.2k DNP
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+R0603
+3D Model Title
+SOD-523_L1.2-W0.8-LS1.6-BI
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD
+Manufacturer Part
+R0603
+Manufacturer
+
+Supplier Part
+C9900026936
+LCSC Part Name
+R0603
+Unique ID
+gge47
+
+*
+]
+[
+DESIGNATOR
+TP4
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP4
+Value
+SDA
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge48
+
+*
+]
+[
+DESIGNATOR
+TP5
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP5
+Value
+SCL
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge49
+
+*
+]
+[
+DESIGNATOR
+TP6
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP6
+Value
+ALERT
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge50
+
+*
+]
+[
+DESIGNATOR
+TP9
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP9
+Value
+FC_5V
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge51
+
+*
+]
+[
+DESIGNATOR
+TP10
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP10
+Value
+CP_5V
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge52
+
+*
+]
+[
+DESIGNATOR
+TP12
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP12
+Value
+COMP_EN
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge53
+
+*
+]
+[
+DESIGNATOR
+J5
+FOOTPRINT
+CONN-TH_PZ2.54-1X7P-ZW
+PARTTYPE
+PZ2.54-1X7P-ZW
+DESCRIPTION
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ2.54-1X7P-ZW
+PCB Layer
+Default
+Symbol
+PZ2.54-1X7P-ZW
+Designator
+J5
+Value
+ESC1 7P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Name
+PZ2.54-1X7P-ZW
+Contact Material
+-
+Insulation Height
+-
+Length of Mating Pin
+-
+Voltage Rating (Max)
+-
+Current Rating (Max)
+-
+Circluar Pins/Square Pins
+-
+3D Model Title
+CONN-TH_PZ2.54-1X7P-ZW
+Supplier
+LCSC
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件
+Manufacturer Part
+PZ2.54-1X7P-ZW
+Manufacturer
+
+Supplier Part
+C2838018
+LCSC Part Name
+1x7P 2.54mm
+Unique ID
+gge54
+
+*
+]
+[
+DESIGNATOR
+J6
+FOOTPRINT
+CONN-TH_PZ2.54-1X7P-ZW
+PARTTYPE
+PZ2.54-1X7P-ZW
+DESCRIPTION
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ2.54-1X7P-ZW
+PCB Layer
+Default
+Symbol
+PZ2.54-1X7P-ZW
+Designator
+J6
+Value
+ESC2 7P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Name
+PZ2.54-1X7P-ZW
+Contact Material
+-
+Insulation Height
+-
+Length of Mating Pin
+-
+Voltage Rating (Max)
+-
+Current Rating (Max)
+-
+Circluar Pins/Square Pins
+-
+3D Model Title
+CONN-TH_PZ2.54-1X7P-ZW
+Supplier
+LCSC
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件
+Manufacturer Part
+PZ2.54-1X7P-ZW
+Manufacturer
+
+Supplier Part
+C2838018
+LCSC Part Name
+1x7P 2.54mm
+Unique ID
+gge55
+
+*
+]
+[
+DESIGNATOR
+J9
+FOOTPRINT
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+PARTTYPE
+HX-1.25-2AWB
+DESCRIPTION
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-2AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-2AWB
+Designator
+J9
+Value
+PWM1 IN
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-2AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+7.5mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x2P
+3D Model Title
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-2AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016406
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge56
+
+*
+]
+[
+DESIGNATOR
+J10
+FOOTPRINT
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+PARTTYPE
+HX-1.25-2AWB
+DESCRIPTION
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-2AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-2AWB
+Designator
+J10
+Value
+PWM2 IN
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-2AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+7.5mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x2P
+3D Model Title
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-2AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016406
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge57
+
+*
+]
+[
+DESIGNATOR
+TP13
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP13
+Value
+ESC_LED1
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge58
+
+*
+]
+[
+DESIGNATOR
+TP14
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP14
+Value
+ESC_LED2
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge59
+
+*
+]
+[
+DESIGNATOR
+J7
+FOOTPRINT
+CONN-TH_PZ2.54-1X7P-ZW
+PARTTYPE
+PZ2.54-1X7P-ZW
+DESCRIPTION
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ2.54-1X7P-ZW
+PCB Layer
+Default
+Symbol
+PZ2.54-1X7P-ZW
+Designator
+J7
+Value
+ESC3 7P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Name
+PZ2.54-1X7P-ZW
+Contact Material
+-
+Insulation Height
+-
+Length of Mating Pin
+-
+Voltage Rating (Max)
+-
+Current Rating (Max)
+-
+Circluar Pins/Square Pins
+-
+3D Model Title
+CONN-TH_PZ2.54-1X7P-ZW
+Supplier
+LCSC
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件
+Manufacturer Part
+PZ2.54-1X7P-ZW
+Manufacturer
+
+Supplier Part
+C2838018
+LCSC Part Name
+1x7P 2.54mm
+Unique ID
+gge60
+
+*
+]
+[
+DESIGNATOR
+J8
+FOOTPRINT
+CONN-TH_PZ2.54-1X7P-ZW
+PARTTYPE
+PZ2.54-1X7P-ZW
+DESCRIPTION
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+PZ2.54-1X7P-ZW
+PCB Layer
+Default
+Symbol
+PZ2.54-1X7P-ZW
+Designator
+J8
+Value
+ESC4 7P TBD
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-;
+Name
+PZ2.54-1X7P-ZW
+Contact Material
+-
+Insulation Height
+-
+Length of Mating Pin
+-
+Voltage Rating (Max)
+-
+Current Rating (Max)
+-
+Circluar Pins/Square Pins
+-
+3D Model Title
+CONN-TH_PZ2.54-1X7P-ZW
+Supplier
+LCSC
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件
+Manufacturer Part
+PZ2.54-1X7P-ZW
+Manufacturer
+
+Supplier Part
+C2838018
+LCSC Part Name
+1x7P 2.54mm
+Unique ID
+gge61
+
+*
+]
+[
+DESIGNATOR
+J11
+FOOTPRINT
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+PARTTYPE
+HX-1.25-2AWB
+DESCRIPTION
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-2AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-2AWB
+Designator
+J11
+Value
+PWM3 IN
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-2AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+7.5mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x2P
+3D Model Title
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-2AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016406
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge62
+
+*
+]
+[
+DESIGNATOR
+J12
+FOOTPRINT
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+PARTTYPE
+HX-1.25-2AWB
+DESCRIPTION
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HX-1.25-2AWB
+PCB Layer
+Default
+Symbol
+HX-1.25-2AWB
+Designator
+J12
+Value
+PWM4 IN
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+70℃;
+Name
+HX-1.25-2AWB
+Y-Width of Bottom Edge on Board
+5.2mm
+X-Length of Bottom Edge on Board (Spacing Line)
+7.5mm
+Z-Height of the Board
+3.55mm
+Color
+米色
+Flame Retardant Rating
+UL94V-0
+Plastic Material
+LCP
+Voltage Rating
+125V
+Operating Temperature
+-25℃~+70℃
+Contact Plating
+锡
+Contact Material
+黄铜
+Current Rating
+1A
+Row Spacing
+-
+Number of PINs Per Row
+2
+Number of Rows
+1
+Number of Pins
+2P
+Reference Series
+PicoBlade(MX 1.25)
+Mounting Type
+卧贴
+Pitch
+1.25mm
+Pins Structure
+1x2P
+3D Model Title
+CONN-SMD_2P-P1.25_HX-1.25-2AWB
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+Manufacturer Part
+HX-1.25-2AWB
+Manufacturer
+hanxia(韩下)
+Supplier Part
+C52016406
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Unique ID
+gge63
+
+*
+]
+[
+DESIGNATOR
+TP15
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP15
+Value
+ESC_LED3
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge64
+
+*
+]
+[
+DESIGNATOR
+TP16
+FOOTPRINT
+TESTPOINT-TH_BD3.2
+PARTTYPE
+TP-红色测试点
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TP-红色测试点
+PCB Layer
+Default
+Symbol
+TP-红色测试点
+Designator
+TP16
+Value
+ESC_LED4
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Description
+
+Name
+TP-红色测试点
+3D Model Title
+TESTPOINT-TH_BD3.2
+Supplier
+LCSC
+Datasheet
+
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+TESTPOINT-TH_BD-2P-P2.00
+Manufacturer Part
+TP-红色测试点
+Manufacturer
+
+Supplier Part
+C9900007423
+LCSC Part Name
+TP-红色测试点
+Unique ID
+gge65
+
+*
+]
+(
+VBAT_RAW 
+J1-1 XT30PW-M36-+ Passive 
+F1-1 FUSE-1 Passive 
+)
+(
+GND 
+J1-2 XT30PW-M36-- Passive 
+R1-2 R0603-2 Passive 
+D1-2 SMBJ12A-A Passive 
+U1-1 INA226AIDGSR-A1 Passive 
+U1-2 INA226AIDGSR-A0 Passive 
+U1-7 INA226AIDGSR-GND Passive 
+R4-2 R0603-2 Passive 
+C1-2 C0603-2 Passive 
+TP3-1 TP-红色测试点-1 Passive 
+U2-2 TPS54620RHLR-GND Passive 
+U2-3 TPS54620RHLR-GND Passive 
+U2-15 TPS54620RHLR-EP Passive 
+C3-2 C0603-2 Passive 
+C4-2 C0603-2 Passive 
+C7-2 C0603-2 Passive 
+C5-2 C0603-2 Passive 
+C6-2 C0603-2 Passive 
+R9-2 R0603-2 Passive 
+R11-2 R0603-2 Passive 
+C8-2 C0603-2 Passive 
+C9-2 C0603-2 Passive 
+U3-8 TPS259540DSGR-GND Passive 
+U3-9 TPS259540DSGR-GND Passive 
+R13-2 R0603-2 Passive 
+C10-2 C0603-2 Passive 
+C11-2 C0603-2 Passive 
+U4-8 TPS259540DSGR-GND Passive 
+U4-9 TPS259540DSGR-GND Passive 
+R14-2 R0603-2 Passive 
+C12-2 C0603-2 Passive 
+C13-2 C0603-2 Passive 
+R15-2 R0603-2 Passive 
+J2-1 HX-1.25-8AWB-1 Passive 
+J2-2 HX-1.25-8AWB-2 Passive 
+J3-2 XT30PW-M36-- Passive 
+J4-2 HX-1.25-2AWB-2 Passive 
+D2-2 TPD4E05U06DQAR_C125795-D1- Passive 
+D2-3 TPD4E05U06DQAR_C125795-GND Passive 
+D2-5 TPD4E05U06DQAR_C125795-D2- Passive 
+D2-8 TPD4E05U06DQAR_C125795-GND Passive 
+J5-2 PZ2.54-1X7P-ZW-2 Passive 
+J6-2 PZ2.54-1X7P-ZW-2 Passive 
+J9-2 HX-1.25-2AWB-2 Passive 
+J10-2 HX-1.25-2AWB-2 Passive 
+J7-2 PZ2.54-1X7P-ZW-2 Passive 
+J8-2 PZ2.54-1X7P-ZW-2 Passive 
+J11-2 HX-1.25-2AWB-2 Passive 
+J12-2 HX-1.25-2AWB-2 Passive 
+)
+(
+VIN_F 
+F1-2 FUSE-2 Passive 
+Q1-3 AO4407-S Passive 
+Q1-2 AO4407-S Passive 
+Q1-1 AO4407-S Passive 
+)
+(
+PROT 
+Q1-8 AO4407-D Passive 
+Q1-7 AO4407-D Passive 
+Q1-6 AO4407-D Passive 
+Q1-5 AO4407-D Passive 
+D1-1 SMBJ12A-K Passive 
+R2-1 HoLRS2512-3W-0.25mR-1%-1 Passive 
+U1-10 INA226AIDGSR-VIN+ Passive 
+TP2-1 TP-红色测试点-1 Passive 
+)
+(
+FET_GATE 
+Q1-4 AO4407-G Passive 
+R1-1 R0603-1 Passive 
+)
+(
+VBAT 
+R2-2 HoLRS2512-3W-0.25mR-1%-2 Passive 
+U1-8 INA226AIDGSR-VBUS Passive 
+U1-9 INA226AIDGSR-VIN- Passive 
+R3-1 R0603-1 Passive 
+TP1-1 TP-红色测试点-1 Passive 
+U2-4 TPS54620RHLR-PVIN Passive 
+U2-5 TPS54620RHLR-PVIN Passive 
+U2-6 TPS54620RHLR-VIN Passive 
+U2-10 TPS54620RHLR-EN Passive 
+C3-1 C0603-1 Passive 
+C4-1 C0603-1 Passive 
+C7-1 C0603-1 Passive 
+J5-1 PZ2.54-1X7P-ZW-1 Passive 
+J6-1 PZ2.54-1X7P-ZW-1 Passive 
+J7-1 PZ2.54-1X7P-ZW-1 Passive 
+J8-1 PZ2.54-1X7P-ZW-1 Passive 
+)
+(
+INA226_ALERT 
+U1-3 INA226AIDGSR-Alert Passive 
+J2-5 HX-1.25-8AWB-5 Passive 
+TP6-1 TP-红色测试点-1 Passive 
+)
+(
+I2C_SDA_IC 
+U1-4 INA226AIDGSR-SDA Passive 
+R5-2 R0603-2 Passive 
+)
+(
+I2C_SCL_IC 
+U1-5 INA226AIDGSR-SCL Passive 
+R6-2 R0603-2 Passive 
+)
+(
+5V 
+U1-6 INA226AIDGSR-VS+ Passive 
+L1-2 2.2uH-2 Passive 
+C5-1 C0603-1 Passive 
+C6-1 C0603-1 Passive 
+R10-1 R0603-1 Passive 
+TP8-1 TP-红色测试点-1 Passive 
+U3-2 TPS259540DSGR-EN/UVLO Passive 
+U3-3 TPS259540DSGR-IN Passive 
+U3-4 TPS259540DSGR-IN Passive 
+U4-3 TPS259540DSGR-IN Passive 
+U4-4 TPS259540DSGR-IN Passive 
+R7-2 R0603-2 Passive 
+R8-2 R0603-2 Passive 
+)
+(
+VBAT_SENSE 
+R3-2 R0603-2 Passive 
+R4-1 R0603-1 Passive 
+C1-1 C0603-1 Passive 
+TP7-1 TP-红色测试点-1 Passive 
+J2-6 HX-1.25-8AWB-6 Passive 
+)
+(
+BUCK_RT 
+U2-1 TPS54620RHLR-RT/CLK Passive 
+R9-1 R0603-1 Passive 
+)
+(
+BUCK_FB 
+U2-7 TPS54620RHLR-VSENSE Passive 
+R10-2 R0603-2 Passive 
+R11-1 R0603-1 Passive 
+)
+(
+BUCK_COMP 
+U2-8 TPS54620RHLR-COMP Passive 
+R12-1 R0603-1 Passive 
+)
+(
+BUCK_SS 
+U2-9 TPS54620RHLR-SS/TR Passive 
+C9-1 C0603-1 Passive 
+)
+(
+BUCK_SW 
+U2-11 TPS54620RHLR-PH Passive 
+U2-12 TPS54620RHLR-PH Passive 
+L1-1 2.2uH-1 Passive 
+C2-2 C0603-2 Passive 
+)
+(
+BUCK_BOOT 
+U2-13 TPS54620RHLR-BOOT Passive 
+C2-1 C0603-1 Passive 
+)
+(
+PDB_PG 
+U2-14 TPS54620RHLR-PWRGD Passive 
+TP11-1 TP-红色测试点-1 Passive 
+J2-7 HX-1.25-8AWB-7 Passive 
+)
+(
+BUCK_COMP_C 
+R12-2 R0603-2 Passive 
+C8-1 C0603-1 Passive 
+)
+(
+EF1_DVDT 
+U3-1 TPS259540DSGR-dVdt Passive 
+C10-1 C0603-1 Passive 
+)
+(
+EF1_ILIM 
+U3-7 TPS259540DSGR-ILM Passive 
+R13-1 R0603-1 Passive 
+)
+(
+FC_5V 
+U3-5 TPS259540DSGR-OUT Passive 
+C11-1 C0603-1 Passive 
+J4-1 HX-1.25-2AWB-1 Passive 
+TP9-1 TP-红色测试点-1 Passive 
+)
+(
+EF2_DVDT 
+U4-1 TPS259540DSGR-dVdt Passive 
+C12-1 C0603-1 Passive 
+)
+(
+COMP_EN 
+U4-2 TPS259540DSGR-EN/UVLO Passive 
+R15-1 R0603-1 Passive 
+J2-8 HX-1.25-8AWB-8 Passive 
+TP12-1 TP-红色测试点-1 Passive 
+)
+(
+EF2_ILIM 
+U4-7 TPS259540DSGR-ILM Passive 
+R14-1 R0603-1 Passive 
+)
+(
+CP_5V 
+U4-5 TPS259540DSGR-OUT Passive 
+C13-1 C0603-1 Passive 
+J3-1 XT30PW-M36-+ Passive 
+TP10-1 TP-红色测试点-1 Passive 
+)
+(
+I2C_SDA 
+J2-3 HX-1.25-8AWB-3 Passive 
+R5-1 R0603-1 Passive 
+D2-1 TPD4E05U06DQAR_C125795-D1+ Passive 
+R7-1 R0603-1 Passive 
+TP4-1 TP-红色测试点-1 Passive 
+)
+(
+I2C_SCL 
+J2-4 HX-1.25-8AWB-4 Passive 
+R6-1 R0603-1 Passive 
+D2-4 TPD4E05U06DQAR_C125795-D2+ Passive 
+R8-1 R0603-1 Passive 
+TP5-1 TP-红色测试点-1 Passive 
+)
+(
+ESC_PWM1 
+J5-3 PZ2.54-1X7P-ZW-3 Passive 
+J9-1 HX-1.25-2AWB-1 Passive 
+)
+(
+ESC_LED1 
+J5-4 PZ2.54-1X7P-ZW-4 Passive 
+TP13-1 TP-红色测试点-1 Passive 
+)
+(
+MOT1_U 
+J5-5 PZ2.54-1X7P-ZW-5 Passive 
+)
+(
+MOT1_V 
+J5-6 PZ2.54-1X7P-ZW-6 Passive 
+)
+(
+MOT1_W 
+J5-7 PZ2.54-1X7P-ZW-7 Passive 
+)
+(
+ESC_PWM2 
+J6-3 PZ2.54-1X7P-ZW-3 Passive 
+J10-1 HX-1.25-2AWB-1 Passive 
+)
+(
+ESC_LED2 
+J6-4 PZ2.54-1X7P-ZW-4 Passive 
+TP14-1 TP-红色测试点-1 Passive 
+)
+(
+MOT2_U 
+J6-5 PZ2.54-1X7P-ZW-5 Passive 
+)
+(
+MOT2_V 
+J6-6 PZ2.54-1X7P-ZW-6 Passive 
+)
+(
+MOT2_W 
+J6-7 PZ2.54-1X7P-ZW-7 Passive 
+)
+(
+ESC_PWM3 
+J7-3 PZ2.54-1X7P-ZW-3 Passive 
+J11-1 HX-1.25-2AWB-1 Passive 
+)
+(
+ESC_LED3 
+J7-4 PZ2.54-1X7P-ZW-4 Passive 
+TP15-1 TP-红色测试点-1 Passive 
+)
+(
+MOT3_U 
+J7-5 PZ2.54-1X7P-ZW-5 Passive 
+)
+(
+MOT3_V 
+J7-6 PZ2.54-1X7P-ZW-6 Passive 
+)
+(
+MOT3_W 
+J7-7 PZ2.54-1X7P-ZW-7 Passive 
+)
+(
+ESC_PWM4 
+J8-3 PZ2.54-1X7P-ZW-3 Passive 
+J12-1 HX-1.25-2AWB-1 Passive 
+)
+(
+ESC_LED4 
+J8-4 PZ2.54-1X7P-ZW-4 Passive 
+TP16-1 TP-红色测试点-1 Passive 
+)
+(
+MOT4_U 
+J8-5 PZ2.54-1X7P-ZW-5 Passive 
+)
+(
+MOT4_V 
+J8-6 PZ2.54-1X7P-ZW-6 Passive 
+)
+(
+MOT4_W 
+J8-7 PZ2.54-1X7P-ZW-7 Passive 
+)

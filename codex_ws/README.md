@@ -1,10 +1,10 @@
 # codex_ws 工作说明
 
 > 文档编号：WS-CODEX-001  
-> 版本：v2.2
+> 版本：v2.4
 > 状态：生效  
 > 负责人：Codex  
-> 更新日期：2026-12-12
+> 更新日期：2026-12-13
 
 Codex 在本项目中担任任务发布者和技术负责人。所有正式任务先在本目录形成计划，再评审、批准并发布给 DSH。
 
@@ -51,5 +51,8 @@ Codex 可以修订计划，但必须递增版本，记录变更原因，并在�
 - 上一版原理图任务：`00_management/tasks/TASK-20261212-014_JLC_REFERENCE_SCHEMATICS/plan.md`
 - 当前已评审核对：`00_management/reviews/TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX_review.md`
 - 原理图 v1.1 结论：`PASS_WITH_ACTIONS`，layout 前必须修正 MCU 单部件符号、剩余文字叠压和 DRC 告警
-- 下一次任务入口：MCU 单部件符号与 DRC 清零，尚未发布
+- v1.2 任务计划：`00_management/tasks/TASK-20261213-016_SCHEMATIC_CONNECTIVITY_DATASHEET_AUDIT/plan.md`
+- v1.2 最终评审：`00_management/reviews/TASK-20261213-016_SCHEMATIC_CONNECTIVITY_DATASHEET_AUDIT_review.md`
+- 当前状态：`PASS_WITH_ACTIONS`；28 页连接审计 0 error，v1.2 可作为参考原理图基线
+- layout 前置动作：GUI 标准化 PDB `R2` / FC `J10`、确定 `3V3_PG` 去向、确定标题栏叠压处理方式
 

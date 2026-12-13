@@ -1,0 +1,701 @@
+{
+ "files": [
+  {
+   "file": "P1.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 16,
+   "items": [
+    {
+     "text": "I2C_SDA_IC",
+     "kind": "ATTR:NET",
+     "box": [
+      450,
+      360,
+      505,
+      370
+     ]
+    },
+    {
+     "text": "I2C_SCL_IC",
+     "kind": "ATTR:NET",
+     "box": [
+      450,
+      350,
+      505,
+      360
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      660,
+      360,
+      676.5,
+      370
+     ]
+    },
+    {
+     "text": "5V",
+     "kind": "ATTR:NET",
+     "box": [
+      660,
+      350,
+      671,
+      360
+     ]
+    },
+    {
+     "text": "R4",
+     "kind": "ATTR:Designator",
+     "box": [
+      560,
+      300,
+      571,
+      310
+     ]
+    },
+    {
+     "text": "10k",
+     "kind": "ATTR:Value",
+     "box": [
+      560,
+      286,
+      576.5,
+      296
+     ]
+    },
+    {
+     "text": "VBAT_SENSE",
+     "kind": "ATTR:NET",
+     "box": [
+      480,
+      270,
+      535,
+      280
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      270,
+      646.5,
+      280
+     ]
+    },
+    {
+     "text": "C1",
+     "kind": "ATTR:Designator",
+     "box": [
+      920,
+      300,
+      931,
+      310
+     ]
+    },
+    {
+     "text": "100nF",
+     "kind": "ATTR:Value",
+     "box": [
+      920,
+      286,
+      947.5,
+      296
+     ]
+    },
+    {
+     "text": "VBAT_SENSE",
+     "kind": "ATTR:NET",
+     "box": [
+      840,
+      270,
+      895,
+      280
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      990,
+      270,
+      1006.5,
+      280
+     ]
+    }
+   ]
+  },
+  {
+   "file": "P10.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 9,
+   "items": [
+    {
+     "text": "MOT4_V",
+     "kind": "ATTR:NET",
+     "box": [
+      500,
+      360,
+      533,
+      370
+     ]
+    },
+    {
+     "text": "MOT4_W",
+     "kind": "ATTR:NET",
+     "box": [
+      500,
+      350,
+      533,
+      360
+     ]
+    },
+    {
+     "text": "J12",
+     "kind": "ATTR:Designator",
+     "box": [
+      565,
+      340,
+      581.5,
+      350
+     ]
+    },
+    {
+     "text": "PWM4 IN",
+     "kind": "ATTR:Value",
+     "box": [
+      565,
+      326,
+      603.5,
+      336
+     ]
+    },
+    {
+     "text": "ESC_PWM4",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      285,
+      674,
+      295
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      275,
+      646.5,
+      285
+     ]
+    },
+    {
+     "text": "TP15",
+     "kind": "ATTR:Designator",
+     "box": [
+      920,
+      310,
+      942,
+      320
+     ]
+    },
+    {
+     "text": "ESC_LED3",
+     "kind": "ATTR:Value",
+     "box": [
+      920,
+      296,
+      964,
+      306
+     ]
+    },
+    {
+     "text": "ESC_LED3",
+     "kind": "ATTR:NET",
+     "box": [
+      850,
+      280,
+      894,
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "file": "P2.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 0,
+   "items": []
+  },
+  {
+   "file": "P3.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 12,
+   "items": [
+    {
+     "text": "R9",
+     "kind": "ATTR:Designator",
+     "box": [
+      560,
+      300,
+      571,
+      310
+     ]
+    },
+    {
+     "text": "100k",
+     "kind": "ATTR:Value",
+     "box": [
+      560,
+      286,
+      582,
+      296
+     ]
+    },
+    {
+     "text": "BUCK_RT",
+     "kind": "ATTR:NET",
+     "box": [
+      490,
+      270,
+      528.5,
+      280
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      270,
+      646.5,
+      280
+     ]
+    },
+    {
+     "text": "R10",
+     "kind": "ATTR:Designator",
+     "box": [
+      920,
+      300,
+      936.5,
+      310
+     ]
+    },
+    {
+     "text": "52.3k",
+     "kind": "ATTR:Value",
+     "box": [
+      920,
+      286,
+      947.5,
+      296
+     ]
+    },
+    {
+     "text": "5V",
+     "kind": "ATTR:NET",
+     "box": [
+      880,
+      270,
+      891,
+      280
+     ]
+    },
+    {
+     "text": "BUCK_FB",
+     "kind": "ATTR:NET",
+     "box": [
+      990,
+      270,
+      1028.5,
+      280
+     ]
+    },
+    {
+     "text": "R12",
+     "kind": "ATTR:Designator",
+     "box": [
+      560,
+      200,
+      576.5,
+      210
+     ]
+    },
+    {
+     "text": "10k",
+     "kind": "ATTR:Value",
+     "box": [
+      560,
+      186,
+      576.5,
+      196
+     ]
+    },
+    {
+     "text": "C8",
+     "kind": "ATTR:Designator",
+     "box": [
+      920,
+      200,
+      931,
+      210
+     ]
+    },
+    {
+     "text": "10nF",
+     "kind": "ATTR:Value",
+     "box": [
+      920,
+      186,
+      942,
+      196
+     ]
+    }
+   ]
+  },
+  {
+   "file": "P4.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 0,
+   "items": []
+  },
+  {
+   "file": "P5.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 14,
+   "items": [
+    {
+     "text": "U4",
+     "kind": "ATTR:Designator",
+     "box": [
+      525,
+      330,
+      536,
+      340
+     ]
+    },
+    {
+     "text": "TPS259540 2.5A",
+     "kind": "ATTR:Value",
+     "box": [
+      525,
+      316,
+      602,
+      326
+     ]
+    },
+    {
+     "text": "EF2_DVDT",
+     "kind": "ATTR:NET",
+     "box": [
+      450,
+      290,
+      494,
+      300
+     ]
+    },
+    {
+     "text": "COMP_EN",
+     "kind": "ATTR:NET",
+     "box": [
+      460,
+      280,
+      498.5,
+      290
+     ]
+    },
+    {
+     "text": "5V",
+     "kind": "ATTR:NET",
+     "box": [
+      480,
+      270,
+      491,
+      280
+     ]
+    },
+    {
+     "text": "5V",
+     "kind": "ATTR:NET",
+     "box": [
+      480,
+      260,
+      491,
+      270
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      670,
+      300,
+      686.5,
+      310
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      670,
+      290,
+      686.5,
+      300
+     ]
+    },
+    {
+     "text": "EF2_ILIM",
+     "kind": "ATTR:NET",
+     "box": [
+      670,
+      280,
+      714,
+      290
+     ]
+    },
+    {
+     "text": "CP_5V",
+     "kind": "ATTR:NET",
+     "box": [
+      670,
+      260,
+      697.5,
+      270
+     ]
+    },
+    {
+     "text": "C12",
+     "kind": "ATTR:Designator",
+     "box": [
+      560,
+      210,
+      576.5,
+      220
+     ]
+    },
+    {
+     "text": "10nF",
+     "kind": "ATTR:Value",
+     "box": [
+      560,
+      196,
+      582,
+      206
+     ]
+    }
+   ]
+  },
+  {
+   "file": "P6.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 0,
+   "items": []
+  },
+  {
+   "file": "P7.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 4,
+   "items": [
+    {
+     "text": "D2",
+     "kind": "ATTR:Designator",
+     "box": [
+      540,
+      230,
+      551,
+      240
+     ]
+    },
+    {
+     "text": "TPD4E05U06",
+     "kind": "ATTR:Value",
+     "box": [
+      540,
+      216,
+      595,
+      226
+     ]
+    },
+    {
+     "text": "I2C_SDA",
+     "kind": "ATTR:NET",
+     "box": [
+      470,
+      200,
+      508.5,
+      210
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      490,
+      190,
+      506.5,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "file": "P8.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 0,
+   "items": []
+  },
+  {
+   "file": "P9.esch2",
+   "titleBlock": {
+    "x0": 459.99999999999955,
+    "x1": 1160,
+    "y0": 190,
+    "y1": 370
+   },
+   "hits": 9,
+   "items": [
+    {
+     "text": "MOT2_V",
+     "kind": "ATTR:NET",
+     "box": [
+      500,
+      360,
+      533,
+      370
+     ]
+    },
+    {
+     "text": "MOT2_W",
+     "kind": "ATTR:NET",
+     "box": [
+      500,
+      350,
+      533,
+      360
+     ]
+    },
+    {
+     "text": "J10",
+     "kind": "ATTR:Designator",
+     "box": [
+      565,
+      340,
+      581.5,
+      350
+     ]
+    },
+    {
+     "text": "PWM2 IN",
+     "kind": "ATTR:Value",
+     "box": [
+      565,
+      326,
+      603.5,
+      336
+     ]
+    },
+    {
+     "text": "ESC_PWM2",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      285,
+      674,
+      295
+     ]
+    },
+    {
+     "text": "GND",
+     "kind": "ATTR:NET",
+     "box": [
+      630,
+      275,
+      646.5,
+      285
+     ]
+    },
+    {
+     "text": "TP13",
+     "kind": "ATTR:Designator",
+     "box": [
+      920,
+      310,
+      942,
+      320
+     ]
+    },
+    {
+     "text": "ESC_LED1",
+     "kind": "ATTR:Value",
+     "box": [
+      920,
+      296,
+      964,
+      306
+     ]
+    },
+    {
+     "text": "ESC_LED1",
+     "kind": "ATTR:NET",
+     "box": [
+      850,
+      280,
+      894,
+      290
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 64
+}

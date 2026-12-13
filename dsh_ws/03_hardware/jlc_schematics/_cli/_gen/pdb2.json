@@ -1,7 +1,7 @@
 {
  "pages": [
   {
-   "title": "100mm 一体分电板 v1.1 P1  2S 输入保护 / 反接保护 / 电流检测",
+   "title": "100mm 一体分电板 v1.2 P1  2S 输入保护 / 反接保护 / 电流检测",
    "notes": [
     "本页: XT30 / F1 / Q1 反接保护 / D1 TVS / R2 分流 / INA226 / VBAT_SENSE 分压 / VBAT 测试点。",
     "PDB 侧 I2C 上拉 R7/R8 为 DNP（禁止装配）；上拉在 FC 侧 3.3 V。",
@@ -11,7 +11,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -25,9 +25,10 @@
         "-": "GND"
        },
        "x": 220,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "F1",
@@ -40,9 +41,10 @@
         "2": "VIN_F"
        },
        "x": 580,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "Q1",
@@ -56,9 +58,11 @@
         "G": "FET_GATE"
        },
        "x": 940,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/AO4407/355266.html"
       },
       {
        "ref": "R1",
@@ -71,9 +75,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "D1",
@@ -86,9 +91,11 @@
         "A": "GND"
        },
        "x": 580,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/SMBJ12A/331852.html"
       },
       {
        "ref": "R2",
@@ -101,9 +108,11 @@
         "2": "VBAT"
        },
        "x": 940,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HoLRS2512-3W-0.25mR-1%2525/5730000.html"
       },
       {
        "ref": "U1",
@@ -123,10 +132,12 @@
         "VIN-": "VBAT",
         "VIN+": "PROT"
        },
-       "x": 585,
-       "y": 418,
+       "x": 580,
+       "y": 370,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://www.ti.com/lit/ds/symlink/ina226.pdf"
       },
       {
        "ref": "R3",
@@ -139,9 +150,10 @@
         "2": "VBAT_SENSE"
        },
        "x": 220,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R4",
@@ -154,9 +166,10 @@
         "2": "GND"
        },
        "x": 580,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C1",
@@ -169,9 +182,10 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "TP1",
@@ -183,9 +197,10 @@
         "1": "VBAT"
        },
        "x": 220,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP2",
@@ -197,9 +212,10 @@
         "1": "PROT"
        },
        "x": 580,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP3",
@@ -211,38 +227,20 @@
         "1": "GND"
        },
        "x": 940,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 604
+     "h": 620
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P1"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P2  2S 输入保护 / 反接保护 / 电流检测",
+   "title": "100mm 一体分电板 v1.2 P2  2S 输入保护 / 反接保护 / 电流检测",
    "notes": [
     "本页: XT30 / F1 / Q1 反接保护 / D1 TVS / R2 分流 / INA226 / VBAT_SENSE 分压 / VBAT 测试点。",
     "PDB 侧 I2C 上拉 R7/R8 为 DNP（禁止装配）；上拉在 FC 侧 3.3 V。",
@@ -252,7 +250,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -265,38 +263,20 @@
         "1": "VBAT_SENSE"
        },
        "x": 220,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 126
+     "h": 130
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P2"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P3  TPS54620 6A 同步 BUCK（VBAT → 5V）",
+   "title": "100mm 一体分电板 v1.2 P3  TPS54620 6A 同步 BUCK（VBAT → 5V）",
    "notes": [
     "本页: U2 功率级 / L1 / 输入输出电容 / 设定与补偿 / PWRGD → PDB_PG。",
     "TBD: L1/C5/C6 的电流与封装等级须按 6A 输出复核后冻结。"
@@ -305,7 +285,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -328,10 +308,12 @@
         "GND": "GND",
         "EP": "GND"
        },
-       "x": 585,
-       "y": 610,
+       "x": 580,
+       "y": 570,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://www.ti.com/lit/ds/symlink/tps54620.pdf"
       },
       {
        "ref": "L1",
@@ -344,9 +326,10 @@
         "2": "5V"
        },
        "x": 220,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C2",
@@ -359,9 +342,10 @@
         "2": "BUCK_SW"
        },
        "x": 580,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C3",
@@ -374,9 +358,10 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C4",
@@ -389,9 +374,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 414,
+       "y": 370,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C7",
@@ -404,9 +390,10 @@
         "2": "GND"
        },
        "x": 580,
-       "y": 414,
+       "y": 370,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C5",
@@ -419,9 +406,10 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 414,
+       "y": 370,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C6",
@@ -434,9 +422,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R9",
@@ -449,9 +438,10 @@
         "2": "GND"
        },
        "x": 580,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R10",
@@ -464,9 +454,10 @@
         "2": "BUCK_FB"
        },
        "x": 940,
-       "y": 318,
+       "y": 270,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R11",
@@ -479,9 +470,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R12",
@@ -494,9 +486,10 @@
         "2": "BUCK_COMP_C"
        },
        "x": 580,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C8",
@@ -509,38 +502,20 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 222,
+       "y": 170,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       }
      ],
-     "h": 604
+     "h": 620
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P3"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P4  TPS54620 6A 同步 BUCK（VBAT → 5V）",
+   "title": "100mm 一体分电板 v1.2 P4  TPS54620 6A 同步 BUCK（VBAT → 5V）",
    "notes": [
     "本页: U2 功率级 / L1 / 输入输出电容 / 设定与补偿 / PWRGD → PDB_PG。",
     "TBD: L1/C5/C6 的电流与封装等级须按 6A 输出复核后冻结。"
@@ -549,7 +524,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -563,9 +538,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "TP8",
@@ -577,9 +553,10 @@
         "1": "5V"
        },
        "x": 580,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP11",
@@ -591,38 +568,20 @@
         "1": "PDB_PG"
        },
        "x": 940,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 126
+     "h": 130
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P4"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P5  FC 5V 1.5A / 伴飞 5V 2.5A eFuse",
+   "title": "100mm 一体分电板 v1.2 P5  FC 5V 1.5A / 伴飞 5V 2.5A eFuse",
    "notes": [
     "本页: U3 FC_5V 1.5A eFuse / U4 CP_5V 2.5A eFuse（EN = COMP_EN, R15 默认下拉）。",
     "TBD: R13/R14 为 eFuse 限流设定电阻, 数值须按 TPS2595xx 数据手册 ILIM 表校核后填入。"
@@ -631,7 +590,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -649,10 +608,12 @@
         "FLT#": "NC",
         "GND": "GND"
        },
-       "x": 585,
-       "y": 610,
+       "x": 580,
+       "y": 570,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://www.ti.com/lit/ds/symlink/tps2595.pdf"
       },
       {
        "ref": "R13",
@@ -665,9 +626,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C10",
@@ -680,9 +642,10 @@
         "2": "GND"
        },
        "x": 580,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C11",
@@ -695,9 +658,10 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "U4",
@@ -714,10 +678,12 @@
         "FLT#": "NC",
         "GND": "GND"
        },
-       "x": 585,
-       "y": 324,
+       "x": 580,
+       "y": 280,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://www.ti.com/lit/ds/symlink/tps2595.pdf"
       },
       {
        "ref": "R14",
@@ -730,9 +696,10 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 224,
+       "y": 180,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C12",
@@ -745,9 +712,10 @@
         "2": "GND"
        },
        "x": 580,
-       "y": 224,
+       "y": 180,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "C13",
@@ -760,38 +728,20 @@
         "2": "GND"
        },
        "x": 940,
-       "y": 224,
+       "y": 180,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       }
      ],
-     "h": 602
+     "h": 610
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P5"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P6  FC 5V 1.5A / 伴飞 5V 2.5A eFuse",
+   "title": "100mm 一体分电板 v1.2 P6  FC 5V 1.5A / 伴飞 5V 2.5A eFuse",
    "notes": [
     "本页: U3 FC_5V 1.5A eFuse / U4 CP_5V 2.5A eFuse（EN = COMP_EN, R15 默认下拉）。",
     "TBD: R13/R14 为 eFuse 限流设定电阻, 数值须按 TPS2595xx 数据手册 ILIM 表校核后填入。"
@@ -800,7 +750,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -814,38 +764,20 @@
         "2": "GND"
        },
        "x": 220,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       }
      ],
-     "h": 126
+     "h": 130
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P6"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P7  板间接口 / I2C 串阻与 ESD / 测试点",
+   "title": "100mm 一体分电板 v1.2 P7  板间接口 / I2C 串阻与 ESD / 测试点",
    "notes": [
     "PDB→FC 8-pin: 1 GND / 2 GND / 3 SDA / 4 SCL / 5 INA226_ALERT / 6 VBAT_SENSE / 7 PDB_PG / 8 COMP_EN。",
     "J3 = 伴飞 5V 2P, J4 = FC 5V 2P；I2C 串阻 22 Ω 在 PDB 侧, 上拉 DNP。"
@@ -854,7 +786,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -875,10 +807,12 @@
         "9": "NC",
         "10": "NC"
        },
-       "x": 585,
-       "y": 610,
+       "x": 580,
+       "y": 570,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-8AWB/54760457.html"
       },
       {
        "ref": "J3",
@@ -891,9 +825,10 @@
         "-": "GND"
        },
        "x": 220,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "J4",
@@ -908,9 +843,11 @@
         "4": "NC"
        },
        "x": 580,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html"
       },
       {
        "ref": "R5",
@@ -923,9 +860,10 @@
         "2": "I2C_SDA_IC"
        },
        "x": 940,
-       "y": 510,
+       "y": 470,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R6",
@@ -938,9 +876,10 @@
         "2": "I2C_SCL_IC"
        },
        "x": 220,
-       "y": 414,
+       "y": 370,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "D2",
@@ -956,10 +895,12 @@
         "GND": "GND",
         "NC": "NC"
        },
-       "x": 585,
-       "y": 228,
+       "x": 580,
+       "y": 180,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
       },
       {
        "ref": "R7",
@@ -972,9 +913,10 @@
         "2": "5V"
        },
        "x": 220,
-       "y": 128,
+       "y": 80,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       },
       {
        "ref": "R8",
@@ -987,38 +929,20 @@
         "2": "5V"
        },
        "x": 580,
-       "y": 128,
+       "y": 80,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "TBD_BOM_FREEZE"
       }
      ],
-     "h": 698
+     "h": 710
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P7"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P8  板间接口 / I2C 串阻与 ESD / 测试点",
+   "title": "100mm 一体分电板 v1.2 P8  板间接口 / I2C 串阻与 ESD / 测试点",
    "notes": [
     "PDB→FC 8-pin: 1 GND / 2 GND / 3 SDA / 4 SCL / 5 INA226_ALERT / 6 VBAT_SENSE / 7 PDB_PG / 8 COMP_EN。",
     "J3 = 伴飞 5V 2P, J4 = FC 5V 2P；I2C 串阻 22 Ω 在 PDB 侧, 上拉 DNP。"
@@ -1027,7 +951,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -1040,9 +964,10 @@
         "1": "I2C_SDA"
        },
        "x": 220,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP5",
@@ -1054,9 +979,10 @@
         "1": "I2C_SCL"
        },
        "x": 580,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP6",
@@ -1068,9 +994,10 @@
         "1": "INA226_ALERT"
        },
        "x": 940,
-       "y": 700,
+       "y": 660,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP9",
@@ -1082,9 +1009,10 @@
         "1": "FC_5V"
        },
        "x": 220,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP10",
@@ -1096,9 +1024,10 @@
         "1": "CP_5V"
        },
        "x": 580,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP12",
@@ -1110,38 +1039,20 @@
         "1": "COMP_EN"
        },
        "x": 940,
-       "y": 604,
+       "y": 560,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 222
+     "h": 230
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P8"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P9  ESC1–ESC2 电源与 PWM 输入",
+   "title": "100mm 一体分电板 v1.2 P9  ESC1–ESC2 电源与 PWM 输入",
    "notes": [
     "每路 ESC 以 7 个功能点表示: B+ / B- / S / LED / U / V / W；电调本体为外部 0.6 g 模块 (TBD)。",
     "ESC_PWMx 由 FC 经独立 2-pin 线束送入本板, 再扇出至对应 ESC 的 S 焊盘。"
@@ -1150,7 +1061,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -1168,10 +1079,12 @@
         "6": "MOT1_V",
         "7": "MOT1_W"
        },
-       "x": 585,
-       "y": 610,
+       "x": 580,
+       "y": 570,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf"
       },
       {
        "ref": "J6",
@@ -1188,10 +1101,12 @@
         "6": "MOT2_V",
         "7": "MOT2_W"
        },
-       "x": 585,
-       "y": 420,
+       "x": 580,
+       "y": 380,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf"
       },
       {
        "ref": "J9",
@@ -1206,9 +1121,11 @@
         "4": "NC"
        },
        "x": 220,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html"
       },
       {
        "ref": "J10",
@@ -1223,9 +1140,11 @@
         "4": "NC"
        },
        "x": 580,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html"
       },
       {
        "ref": "TP13",
@@ -1237,9 +1156,10 @@
         "1": "ESC_LED1"
        },
        "x": 940,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP14",
@@ -1251,38 +1171,20 @@
         "1": "ESC_LED2"
        },
        "x": 220,
-       "y": 224,
+       "y": 180,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 602
+     "h": 610
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P9"
   },
   {
-   "title": "100mm 一体分电板 v1.1 P10  ESC3–ESC4 电源与 PWM 输入",
+   "title": "100mm 一体分电板 v1.2 P10  ESC3–ESC4 电源与 PWM 输入",
    "notes": [
     "每路 ESC 以 7 个功能点表示: B+ / B- / S / LED / U / V / W；电调本体为外部 0.6 g 模块 (TBD)。"
    ],
@@ -1290,7 +1192,7 @@
     {
      "title": "",
      "x": 40,
-     "y": 700,
+     "y": 660,
      "w": 1090,
      "items": [
       {
@@ -1308,10 +1210,12 @@
         "6": "MOT3_V",
         "7": "MOT3_W"
        },
-       "x": 585,
-       "y": 610,
+       "x": 580,
+       "y": 570,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf"
       },
       {
        "ref": "J8",
@@ -1328,10 +1232,12 @@
         "6": "MOT4_V",
         "7": "MOT4_W"
        },
-       "x": 585,
-       "y": 420,
+       "x": 580,
+       "y": 380,
        "cellW": 1090,
-       "cellH": 190
+       "cellH": 190,
+       "dsStatus": "EXACT",
+       "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf"
       },
       {
        "ref": "J11",
@@ -1346,9 +1252,11 @@
         "4": "NC"
        },
        "x": 220,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html"
       },
       {
        "ref": "J12",
@@ -1363,9 +1271,11 @@
         "4": "NC"
        },
        "x": 580,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "EXACT",
+       "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html"
       },
       {
        "ref": "TP15",
@@ -1377,9 +1287,10 @@
         "1": "ESC_LED3"
        },
        "x": 940,
-       "y": 320,
+       "y": 280,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       },
       {
        "ref": "TP16",
@@ -1391,34 +1302,16 @@
         "1": "ESC_LED4"
        },
        "x": 220,
-       "y": 224,
+       "y": 180,
        "cellW": 360,
-       "cellH": 96
+       "cellH": 100,
+       "dsStatus": "FAMILY_REFERENCE"
       }
      ],
-     "h": 602
+     "h": 610
     }
    ],
-   "flags": [
-    {
-     "type": "Power",
-     "net": "VBAT",
-     "x": 1120,
-     "y": 720
-    },
-    {
-     "type": "Power",
-     "net": "5V",
-     "x": 1120,
-     "y": 665
-    },
-    {
-     "type": "Ground",
-     "net": "GND",
-     "x": 1120,
-     "y": 610
-    }
-   ],
+   "flags": [],
    "name": "P10"
   }
  ]

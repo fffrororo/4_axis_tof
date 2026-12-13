@@ -1,0 +1,243 @@
+{
+ "version": "v1.2",
+ "dir": "dsh_ws/03_hardware/jlc_schematics",
+ "pngs": [
+  {
+   "file": "FC_SCHEMATIC_v1.2_P1.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 953675
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P10.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 751036
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P11.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 754724
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P12.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 756231
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P13.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 785769
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P14.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 820863
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P15.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 654636
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P16.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 742431
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P17.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 825212
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P18.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 725280
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P2.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 739379
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P3.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 734297
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P4.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 665156
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P5.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 752357
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P6.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 730627
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P7.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 735529
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P8.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 836251
+  },
+  {
+   "file": "FC_SCHEMATIC_v1.2_P9.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 660007
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P1.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 760502
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P10.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 722108
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P2.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 659815
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P3.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 782408
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P4.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 646924
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P5.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 749593
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P6.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 641468
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P7.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 761037
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P8.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 667649
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2_P9.png",
+   "isPng": true,
+   "width": 3200,
+   "height": 2279,
+   "bytes": 739156
+  }
+ ],
+ "pdfs": [
+  {
+   "file": "FC_SCHEMATIC_v1.2.pdf",
+   "isPdf": true,
+   "hasEof": true,
+   "bytes": 625304
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2.pdf",
+   "isPdf": true,
+   "hasEof": true,
+   "bytes": 393513
+  }
+ ],
+ "nets": [
+  {
+   "file": "FC_SCHEMATIC_v1.2.net",
+   "header": "PROTEL NETLIST 2.0",
+   "bytes": 111457,
+   "netBlocks": 94
+  },
+  {
+   "file": "PDB_SCHEMATIC_v1.2.net",
+   "header": "PROTEL NETLIST 2.0",
+   "bytes": 57108,
+   "netBlocks": 48
+  }
+ ],
+ "others": [
+  {
+   "file": "FC_PNG_export_v1.2.bin",
+   "kind": "zip",
+   "bytes": 13626110
+  },
+  {
+   "file": "PDB_PNG_export_v1.2.bin",
+   "kind": "zip",
+   "bytes": 7132126
+  }
+ ],
+ "problems": []
+}

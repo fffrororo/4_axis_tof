@@ -1,10 +1,10 @@
 # 任务索引
 
 > 文档编号：WS-TASKS-001  
-> 版本：v2.2
+> 版本：v2.4
 > 状态：生效  
 > 负责人：Codex  
-> 更新日期：2026-12-12
+> 更新日期：2026-12-13
 
 | 任务编号 | 名称 | 状态 | 计划 | 执行方 | 评审 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW` | F405 + 六向 VL53 I2C 引脚与接口评审 | `DONE` | `TASK-20261212-013_F4_I2C_TOF_PINMAP_REVIEW/plan.md` | DSH | `PASS_WITH_ACTIONS`；已采纳 R1 引脚、8-pin PDB 和伴飞独立电源 |
 | `TASK-20261212-014_JLC_REFERENCE_SCHEMATICS` | 嘉立创 CLI 两块 PCB 参考原理图 | `DONE` | `TASK-20261212-014_JLC_REFERENCE_SCHEMATICS/plan.md` | DSH | v1.0 已完成并归档；缺陷由任务 015 继承 |
 | `TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX` | 两块原理图 MCU 全引脚与可读性修订 | `PASS_WITH_ACTIONS` | `TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX/plan.md` | DSH | `reviews/TASK-20261212-015_SCHEMATIC_MANUFACTURABILITY_FIX_review.md`；layout 前需处理 MCU 符号与剩余 DRC |
+| `TASK-20261213-016_SCHEMATIC_CONNECTIVITY_DATASHEET_AUDIT` | 全页接线与 Datasheet 可追溯性修订 | `PASS_WITH_ACTIONS` | `TASK-20261213-016_SCHEMATIC_CONNECTIVITY_DATASHEET_AUDIT/plan.md` | DSH | `reviews/TASK-20261213-016_SCHEMATIC_CONNECTIVITY_DATASHEET_AUDIT_review.md`；28 页连接审计 0 error；layout 前仍需关闭 3 类动作 |
 
 后续任务发布时，必须先在本表登记，再写入独立任务目录。技术任务未批准前不得出现在 DSH 收件箱。
 

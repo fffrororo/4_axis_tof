@@ -1,0 +1,326 @@
+{
+ "XT30PW-M36": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "XT30PW-M36",
+  "lcsc": "C9900222726",
+  "note": "Amass XT30 系列；供应商仅提供产品页无 PDF -> 动作项 A-4"
+ },
+ "FUSE": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "FUSE",
+  "lcsc": "C9900021114",
+  "note": "25A 保险未冻结（PDB P1 注记）；不得据此下单"
+ },
+ "AO4407": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/AO4407/355266.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "KEXIN(科信)",
+  "mpn": "AO4407",
+  "lcsc": "C382328",
+  "note": "系统库 LCSC 数据手册链接；Q1 为 TBD 占位符号，不代表已冻结"
+ },
+ "R0603": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "R0603",
+  "lcsc": "C9900026936",
+  "note": "通用 0603 电阻占位（LCSC C9900026936）；BOM 冻结时按阻值/精度/温漂逐项替换"
+ },
+ "SMBJ12A": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/SMBJ12A/331852.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "JJW(捷捷微)",
+  "mpn": "SMBJ12A",
+  "lcsc": "C356757",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "HoLRS2512-3W-0.25mR-1%": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/HoLRS2512-3W-0.25mR-1%2525/5730000.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "Milliohm(毫欧)",
+  "mpn": "HoLRS2512-3W-0.25mR-1%",
+  "lcsc": "C5127850",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "INA226AIDGSR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "INA226AIDGSR",
+  "lcsc": "C49851",
+  "note": "TI 原厂 datasheet"
+ },
+ "C0603": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "C0603",
+  "lcsc": "C9900029884",
+  "note": "通用 0603 电容占位（LCSC C9900029884）；按容值/耐压/介质逐项替换"
+ },
+ "TP-红色测试点": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "TP-红色测试点",
+  "lcsc": "C9900007423",
+  "note": "机械测试点系列（无电气参数）"
+ },
+ "HX-1.25-2AWB": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-2AWB/54760451.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "hanxia(韩下)",
+  "mpn": "HX-1.25-2AWB",
+  "lcsc": "C52016406",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "PZ2.54-1X7P-ZW": {
+  "status": "EXACT",
+  "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181121/C2334_B051029C4931EB562F9DCCAAD18AC88A.pdf",
+  "datasheetSource": "supplier_library",
+  "vendor": "",
+  "mpn": "PZ2.54-1X7P-ZW",
+  "lcsc": "C2838018",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "TPS54620RHLR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps54620.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "TPS54620RHLR",
+  "lcsc": "C263274",
+  "note": "TI 原厂 datasheet"
+ },
+ "2.2uH": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "2.2uH",
+  "lcsc": "C9900023765",
+  "note": "BUCK 电感占位；按 6A 饱和电流与封装复核后替换"
+ },
+ "TPS259540DSGR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps2595.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "TPS259540DSGR",
+  "lcsc": "C2155771",
+  "note": "TI TPS2595xx 家族 datasheet 覆盖 TPS259540"
+ },
+ "TPD4E05U06DQAR_C125795": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "",
+  "mpn": "TPD4E05U06DQAR",
+  "lcsc": "C125795",
+  "note": "TI 原厂 datasheet"
+ },
+ "HX-1.25-8AWB": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-8AWB/54760457.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "hanxia(韩下)",
+  "mpn": "HX-1.25-8AWB",
+  "lcsc": "C52016412",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "STM32F405RGT6": {
+  "status": "EXACT",
+  "datasheet": "https://www.st.com/resource/en/datasheet/stm32f405rg.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "ST(意法半导体)",
+  "mpn": "STM32F405RGT6",
+  "lcsc": "C15742",
+  "note": "ST 原厂 DS8626（替代系统库的 LCSC 跳转链接）"
+ },
+ "HX-1.25-6AWB": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-6AWB/54760455.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "hanxia(韩下)",
+  "mpn": "HX-1.25-6AWB",
+  "lcsc": "C52016410",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "ICM-42688-P": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/ICM-42688-P/1941231.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "TDK InvenSense(应美盛)",
+  "mpn": "ICM-42688-P",
+  "lcsc": "C1850418",
+  "note": "系统库 LCSC 数据手册链接（见索引）"
+ },
+ "BMP390": {
+  "status": "EXACT",
+  "datasheet": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp390-ds002.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "",
+  "mpn": "BMP390",
+  "lcsc": "C9900016584",
+  "note": "Bosch Sensortec 原厂 BST-BMP390-DS002"
+ },
+ "W25Q128JVSIQ": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/W25Q128JVSIQ/98729.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "Winbond(华邦)",
+  "mpn": "W25Q128JVSIQ",
+  "lcsc": "C97521",
+  "note": "系统库 LCSC 数据手册链接（见索引）"
+ },
+ "TypeC-16PIN": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "TypeC-16PIN",
+  "lcsc": "C9900016187",
+  "note": "USB Type-C 16-pin 母座系列 -> 动作项 A-6"
+ },
+ "USBLC6-2SC6": {
+  "status": "EXACT",
+  "datasheet": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "UMW(友台半导体)",
+  "mpn": "USBLC6-2SC6",
+  "lcsc": "C2687116",
+  "note": "ST 原厂 USBLC6-2 datasheet；器件厂商为 UMW 兼容料，电气等效系列"
+ },
+ "HX-1.25-4ALB": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/HX-1.25-4ALB/54760446.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "hanxia(韩下)",
+  "mpn": "HX-1.25-4ALB",
+  "lcsc": "C52016401",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "buzzer": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "buzzer",
+  "lcsc": "C9900014030",
+  "note": "蜂鸣器型号未冻结"
+ },
+ "2N7002": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/2N7002/774254.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "TWGMC(迪嘉)",
+  "mpn": "2N7002",
+  "lcsc": "C727149",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "WS2812B": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "WS2812B",
+  "lcsc": "C9900011976",
+  "note": "Worldsemi WS2812B 系列；未取得可复核的厂商直链 -> 动作项 A-3"
+ },
+ "8MHz5032(2p)18pF±20ppm": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "8MHz5032(2p)18pF±20ppm",
+  "lcsc": "C9900016364",
+  "note": "无 MPN，仅外形/参数描述；按 5032 两脚晶振系列参考 -> 动作项 A-5"
+ },
+ "BUTTON6*6*4.3": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "BUTTON6*6*4.3",
+  "lcsc": "C9900014829",
+  "note": "6×6×4.3 轻触开关系列"
+ },
+ "SS54": {
+  "status": "FAMILY_REFERENCE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "SS54",
+  "lcsc": "C9900023219",
+  "note": "SS54 肖特基系列（5A/40V）"
+ },
+ "TPS6282533DMQR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps62825.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "TPS6282533DMQR",
+  "lcsc": "C3189971",
+  "note": "TI TPS62825x 家族 datasheet 覆盖 TPS6282533"
+ },
+ "1uH": {
+  "status": "TBD_BOM_FREEZE",
+  "datasheet": "",
+  "datasheetSource": "none",
+  "vendor": "",
+  "mpn": "1uH",
+  "lcsc": "C9900002839",
+  "note": "3V3 BUCK 电感占位；按峰值电流与封装复核后替换"
+ },
+ "TPS7A2033PDBV": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "",
+  "mpn": "TPS7A2033PDBV",
+  "lcsc": "C2802576",
+  "note": "TI TPS7A20 家族 datasheet 覆盖 TPS7A2033"
+ },
+ "TPS22918DBVR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "TPS22918DBVR",
+  "lcsc": "C131941",
+  "note": "TI 原厂 datasheet"
+ },
+ "0603L010/33V": {
+  "status": "EXACT",
+  "datasheet": "https://item.szlcsc.com/datasheet/0603L010%252F33V/51790157.html",
+  "datasheetSource": "supplier_library",
+  "vendor": "YTL(亚特联)",
+  "mpn": "0603L010/33V",
+  "lcsc": "C49317884",
+  "note": "系统库 LCSC 数据手册链接"
+ },
+ "TCA9548APWR": {
+  "status": "EXACT",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tca9548a.pdf",
+  "datasheetSource": "vendor",
+  "vendor": "TI(德州仪器)",
+  "mpn": "TCA9548APWR",
+  "lcsc": "C130026",
+  "note": "TI 原厂 datasheet"
+ }
+}

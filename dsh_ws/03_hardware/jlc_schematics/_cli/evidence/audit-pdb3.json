@@ -1,0 +1,377 @@
+{
+ "board": "pdb",
+ "pages": [
+  {
+   "page": "P1",
+   "components": 13,
+   "wires": 37,
+   "labels": 37,
+   "flags": 0,
+   "texts": 4,
+   "pins": 37,
+   "findings": []
+  },
+  {
+   "page": "P2",
+   "components": 1,
+   "wires": 1,
+   "labels": 1,
+   "flags": 0,
+   "texts": 4,
+   "pins": 1,
+   "findings": []
+  },
+  {
+   "page": "P3",
+   "components": 13,
+   "wires": 39,
+   "labels": 39,
+   "flags": 0,
+   "texts": 3,
+   "pins": 39,
+   "findings": []
+  },
+  {
+   "page": "P4",
+   "components": 3,
+   "wires": 4,
+   "labels": 4,
+   "flags": 0,
+   "texts": 3,
+   "pins": 4,
+   "findings": []
+  },
+  {
+   "page": "P5",
+   "components": 8,
+   "wires": 28,
+   "labels": 28,
+   "flags": 0,
+   "texts": 3,
+   "pins": 30,
+   "findings": []
+  },
+  {
+   "page": "P6",
+   "components": 1,
+   "wires": 2,
+   "labels": 2,
+   "flags": 0,
+   "texts": 3,
+   "pins": 2,
+   "findings": []
+  },
+  {
+   "page": "P7",
+   "components": 8,
+   "wires": 26,
+   "labels": 26,
+   "flags": 0,
+   "texts": 3,
+   "pins": 34,
+   "findings": []
+  },
+  {
+   "page": "P8",
+   "components": 6,
+   "wires": 6,
+   "labels": 6,
+   "flags": 0,
+   "texts": 3,
+   "pins": 6,
+   "findings": []
+  },
+  {
+   "page": "P9",
+   "components": 6,
+   "wires": 20,
+   "labels": 20,
+   "flags": 0,
+   "texts": 3,
+   "pins": 24,
+   "findings": []
+  },
+  {
+   "page": "P10",
+   "components": 6,
+   "wires": 20,
+   "labels": 20,
+   "flags": 0,
+   "texts": 2,
+   "pins": 24,
+   "findings": []
+  }
+ ],
+ "errors": [],
+ "drc": {
+  "total": 13,
+  "byRule": {
+   "SHOWDANDLING": 12,
+   "ATTRMATCHCODE": 1
+  },
+  "items": [
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "ec9809e87616f63d",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N5",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT1_U"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"ec9809e87616f63d\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N5\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "9cbdf3878ed09201",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N6",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT1_V"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"9cbdf3878ed09201\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N6\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "f62c008ea535553c",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N7",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT1_W"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"f62c008ea535553c\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N7\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "afc62c2af4c778e3",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N12",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT2_U"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"afc62c2af4c778e3\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N12\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "3a1d3aa977b6f337",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N13",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT2_V"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"3a1d3aa977b6f337\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N13\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "d9a12276ce57d994",
+      "sheet": "a56e37a327a9945b",
+      "name": "$9N14",
+      "resolved": {
+       "page": "P9",
+       "type": "Wire",
+       "net": "MOT2_W"
+      }
+     }
+    ],
+    "pages": [
+     "P9"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"d9a12276ce57d994\",\"sheet\":\"a56e37a327a9945b\",\"name\":\"$9N14\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "1b2f1bc66a3a0d83",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N5",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT3_U"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"1b2f1bc66a3a0d83\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N5\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "0e754eeaa8fc7532",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N6",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT3_V"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"0e754eeaa8fc7532\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N6\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "14ef63cdbb977270",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N7",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT3_W"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"14ef63cdbb977270\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N7\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "09df8eae4cfd0dc6",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N12",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT4_U"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"09df8eae4cfd0dc6\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N12\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "ef543a3f7b89e6e2",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N13",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT4_V"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"ef543a3f7b89e6e2\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N13\"}]}"
+   },
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "9b2ccd5e874bab1f",
+      "sheet": "12b09ee55471d363",
+      "name": "$10N14",
+      "resolved": {
+       "page": "P10",
+       "type": "Wire",
+       "net": "MOT4_W"
+      }
+     }
+    ],
+    "pages": [
+     "P10"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"9b2ccd5e874bab1f\",\"sheet\":\"12b09ee55471d363\",\"name\":\"$10N14\"}]}"
+   },
+   {
+    "rule": "ATTRMATCHCODE",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "8cf6ddc966813e57",
+      "sheet": "11346b8de5591ef5",
+      "name": "R2($1I7)",
+      "resolved": {
+       "page": "P1",
+       "type": "Component",
+       "designator": "R2"
+      }
+     }
+    ],
+    "pages": [
+     "P1"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"ATTRMATCHCODE\",\"primitives\":[{\"primitiveId\":\"8cf6ddc966813e57\",\"sheet\":\"11346b8de5591ef5\",\"name\":\"R2($1I7)\"}]}"
+   }
+  ]
+ },
+ "projectId": "fea104ff8182038e3782c031fd830b95f5cca722f04e04aede23505b4aacbac1",
+ "schematic": "Schematic1"
+}

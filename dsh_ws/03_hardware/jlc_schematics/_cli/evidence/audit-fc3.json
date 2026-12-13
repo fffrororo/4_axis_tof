@@ -1,0 +1,237 @@
+{
+ "board": "fc",
+ "pages": [
+  {
+   "page": "P1",
+   "components": 1,
+   "wires": 49,
+   "labels": 49,
+   "flags": 0,
+   "texts": 5,
+   "pins": 64,
+   "findings": []
+  },
+  {
+   "page": "P2",
+   "components": 9,
+   "wires": 25,
+   "labels": 25,
+   "flags": 0,
+   "texts": 5,
+   "pins": 80,
+   "findings": []
+  },
+  {
+   "page": "P3",
+   "components": 10,
+   "wires": 24,
+   "labels": 24,
+   "flags": 0,
+   "texts": 3,
+   "pins": 26,
+   "findings": []
+  },
+  {
+   "page": "P4",
+   "components": 1,
+   "wires": 4,
+   "labels": 4,
+   "flags": 0,
+   "texts": 3,
+   "pins": 6,
+   "findings": []
+  },
+  {
+   "page": "P5",
+   "components": 11,
+   "wires": 25,
+   "labels": 25,
+   "flags": 0,
+   "texts": 3,
+   "pins": 27,
+   "findings": []
+  },
+  {
+   "page": "P6",
+   "components": 8,
+   "wires": 21,
+   "labels": 21,
+   "flags": 0,
+   "texts": 3,
+   "pins": 22,
+   "findings": []
+  },
+  {
+   "page": "P7",
+   "components": 13,
+   "wires": 25,
+   "labels": 25,
+   "flags": 0,
+   "texts": 3,
+   "pins": 25,
+   "findings": []
+  },
+  {
+   "page": "P8",
+   "components": 8,
+   "wires": 38,
+   "labels": 38,
+   "flags": 0,
+   "texts": 3,
+   "pins": 46,
+   "findings": []
+  },
+  {
+   "page": "P9",
+   "components": 3,
+   "wires": 3,
+   "labels": 3,
+   "flags": 0,
+   "texts": 3,
+   "pins": 3,
+   "findings": []
+  },
+  {
+   "page": "P10",
+   "components": 7,
+   "wires": 21,
+   "labels": 21,
+   "flags": 0,
+   "texts": 3,
+   "pins": 25,
+   "findings": []
+  },
+  {
+   "page": "P11",
+   "components": 8,
+   "wires": 22,
+   "labels": 22,
+   "flags": 0,
+   "texts": 3,
+   "pins": 26,
+   "findings": []
+  },
+  {
+   "page": "P12",
+   "components": 8,
+   "wires": 22,
+   "labels": 22,
+   "flags": 0,
+   "texts": 3,
+   "pins": 26,
+   "findings": []
+  },
+  {
+   "page": "P13",
+   "components": 6,
+   "wires": 25,
+   "labels": 25,
+   "flags": 0,
+   "texts": 3,
+   "pins": 32,
+   "findings": []
+  },
+  {
+   "page": "P14",
+   "components": 8,
+   "wires": 36,
+   "labels": 36,
+   "flags": 0,
+   "texts": 3,
+   "pins": 38,
+   "findings": []
+  },
+  {
+   "page": "P15",
+   "components": 1,
+   "wires": 2,
+   "labels": 2,
+   "flags": 0,
+   "texts": 3,
+   "pins": 2,
+   "findings": []
+  },
+  {
+   "page": "P16",
+   "components": 3,
+   "wires": 15,
+   "labels": 15,
+   "flags": 0,
+   "texts": 3,
+   "pins": 22,
+   "findings": []
+  },
+  {
+   "page": "P17",
+   "components": 13,
+   "wires": 28,
+   "labels": 28,
+   "flags": 0,
+   "texts": 3,
+   "pins": 38,
+   "findings": []
+  },
+  {
+   "page": "P18",
+   "components": 7,
+   "wires": 16,
+   "labels": 16,
+   "flags": 0,
+   "texts": 3,
+   "pins": 17,
+   "findings": []
+  }
+ ],
+ "errors": [],
+ "drc": {
+  "total": 2,
+  "byRule": {
+   "SHOWDANDLING": 1,
+   "ATTRMATCHCODE": 1
+  },
+  "items": [
+   {
+    "rule": "SHOWDANDLING",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "17e2faa9f2c1e492",
+      "sheet": "0af6dd5f5d213839",
+      "name": "$5N10",
+      "resolved": {
+       "page": "P5",
+       "type": "Wire",
+       "net": "3V3_PG"
+      }
+     }
+    ],
+    "pages": [
+     "P5"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"SHOWDANDLING\",\"primitives\":[{\"primitiveId\":\"17e2faa9f2c1e492\",\"sheet\":\"0af6dd5f5d213839\",\"name\":\"$5N10\"}]}"
+   },
+   {
+    "rule": "ATTRMATCHCODE",
+    "type": "warn",
+    "primitives": [
+     {
+      "primitiveId": "6fe0a7a21d66a5e7",
+      "sheet": "c0d7537ffbf6a4b7",
+      "name": "J10($14I4)",
+      "resolved": {
+       "page": "P14",
+       "type": "Component",
+       "designator": "J10"
+      }
+     }
+    ],
+    "pages": [
+     "P14"
+    ],
+    "json": "{\"type\":\"warn\",\"rule\":\"ATTRMATCHCODE\",\"primitives\":[{\"primitiveId\":\"6fe0a7a21d66a5e7\",\"sheet\":\"c0d7537ffbf6a4b7\",\"name\":\"J10($14I4)\"}]}"
+   }
+  ]
+ },
+ "projectId": "204b4ca4a0220958e5c47d627d00d6366cefd968542e399eca95add774ca98ca",
+ "schematic": "Schematic1"
+}

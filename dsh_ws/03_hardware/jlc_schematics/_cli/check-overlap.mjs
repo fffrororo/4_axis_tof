@@ -104,11 +104,32 @@ function overlap(a, b) {
   return ix * iy;
 }
 
-const report = { files: [], total: 0 };
+const report = { files: [], total: 0, titleBlockHits: 0 };
 for (const f of files) {
   const { recs, items } = collect(f);
+  // The drawing frame's title block lives in the page document as a TABLE atom; text that
+  // lands inside it is a cosmetic defect (the frame is drawn on top of / under it).
+  let tb = null;
+  for (const r of recs) {
+    if (r.h.type !== 'TABLE' || !r.b) continue;
+    const w = (r.b.colSizes || []).reduce((a, c) => a + c, 0);
+    const h = (r.b.rowSizes || []).reduce((a, c) => a + c, 0);
+    if (!w || !h) continue;
+    tb = { x0: r.b.startX, x1: r.b.startX + w, y0: r.b.startY, y1: r.b.startY + h };
+    break;
+  }
   const hits = [];
+  const tbHits = [];
   for (let i = 0; i < items.length; i++) {
+    if (tb) {
+      const a = items[i];
+      const ix = Math.min(a.x1, tb.x1) - Math.max(a.x0, tb.x0);
+      const iy = Math.min(a.y1, tb.y1) - Math.max(a.y0, tb.y0);
+      if (ix > 0 && iy > 0) {
+        const area = (a.x1 - a.x0) * (a.y1 - a.y0);
+        if (ix * iy / area >= 0.12) tbHits.push({ text: a.text, src: a.source, box: [a.x0, a.y0, a.x1, a.y1].map(n => Number(n.toFixed(1))) });
+      }
+    }
     for (let j = i + 1; j < items.length; j++) {
       // ignore self-pairs (same owner = same pin's name/number)
       const o = overlap(items[i], items[j]);
@@ -126,13 +147,15 @@ for (const f of files) {
       }
     }
   }
-  const rec = { file: path.basename(f), texts: items.length, overlaps: hits.length, hits: hits.slice(0, 60) };
+  const rec = { file: path.basename(f), texts: items.length, overlaps: hits.length, hits: hits.slice(0, 60), titleBlock: tb, titleBlockHits: tbHits.length, titleBlockItems: tbHits.slice(0, 20) };
   report.files.push(rec);
   report.total += hits.length;
-  console.log(`${path.basename(f)}: texts=${items.length} overlaps=${hits.length}`);
+  report.titleBlockHits += tbHits.length;
+  console.log(`${path.basename(f)}: texts=${items.length} overlaps=${hits.length} titleBlockHits=${tbHits.length}`);
   for (const h of hits.slice(0, 12)) {
     console.log(`   [${h.ratio}] "${h.a.text}" (${h.a.src}) x "${h.b.text}" (${h.b.src})  @${JSON.stringify(h.a.box)} / ${JSON.stringify(h.b.box)}`);
   }
+  for (const h of tbHits.slice(0, 4)) console.log(`   TB "${h.text}" (${h.src}) @${JSON.stringify(h.box)}`);
 }
 if (outJson) fs.writeFileSync(outJson, JSON.stringify(report, null, 1), 'utf8');
-console.log('TOTAL overlaps', report.total);
+console.log('TOTAL overlaps', report.total, 'titleBlockHits', report.titleBlockHits);

@@ -1,7 +1,7 @@
 # 小四轴 ToF 避障项目工作区
 
 > 文档编号：WS-GOV-001  
-> 版本：v2.9
+> 版本：v3.0
 > 状态：生效  
 > 生效日期：2026-12-11  
 > 规则维护者：Codex  
@@ -269,11 +269,15 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 100 mm 一体板是否采用 1.6 mm 或 2.0 mm、开槽外形、法兰衬套和具体孔位仍待验证。
 - 电调控制协议、尺寸、焊盘和数据手册仍缺失。
 - F405 引脚功能已通过评审；VL53 模块电平、L5CX ULD Flash 链接预算、PX4 mux 锁和 0.6 g 电调协议仍未关闭。
-- 当前 DSH 任务为两块板的参考原理图绘制，输出位于嘉立创目录和 `dsh_ws/03_hardware/jlc_schematics/`。
-- 原理图 v1.1 已完成 Codex 复核：`U1` 网表 64 脚、9 个电源脚入网，PDB/FC 网表断言 19/19 和 50/50 通过，两块 PCB 仍为 0 图元。
-- 原理图 v1.1 状态为 `PASS_WITH_ACTIONS`；FC P1 仍受厂商双部件符号的 10 mil 脚距和第二部件脚名渗入影响，layout 前必须通过 GUI 修正符号并重跑 v1.2。
-- 当前 DRC 为 0 error；PDB 124 条、FC 268 条 warning，另有 6 处机器检出文字叠压，均转入 layout 前动作。
-- v1.0/v1.1 产物、网表、PDF、PNG、目检记录和 SHA256 清单已归档到 `dsh_ws/03_hardware/jlc_schematics/` 与 `dsh_ws/99_archive/`。
+- 原理图 v1.2 已完成全页接线与 Datasheet 追溯审计，输出位于嘉立创目录和 `dsh_ws/03_hardware/jlc_schematics/`。
+- v1.2 修复了 FC P1 的多部件不可见电源脚误布线：`PD2` 行只保留 `UART5_RX`，`PH0/PH1` 行只保留 `HSE_IN/HSE_OUT`。
+- 28 页机器连接审计为 `0 error / 0 warning`；PDB 48 个网络、FC 92 个网络与 v1.1 逐引脚差异为 0。
+- `U1` 仍为 58 个已连接脚加 6 个显式 NC，合计 64 脚；9 个电源脚网络正确。
+- 当前 DRC 为 0 error；PDB 13 条、FC 2 条 warning。文本×文本重叠为 0，但器件文字进入标题栏区域的统计仍有 PDB 64、FC 147 条。
+- Datasheet 索引共 192 条，全部位号有追溯记录；其中 `EXACT` 53、`FAMILY_REFERENCE` 39、`TBD_BOM_FREEZE` 100。
+- 计划点名的 13 颗核心芯片均有精确 Datasheet；通用阻容、电感、部分连接器、ToF 模块、电调、保险和蜂鸣器仍需在 BOM 冻结时补齐。
+- v1.2 评审状态为 `PASS_WITH_ACTIONS`。layout 前需在 GUI 标准化 PDB `R2` 与 FC `J10`、确定 `3V3_PG` 去向，并决定标题栏叠压处理方式。
+- v1.0/v1.1 产物、网表、PDF、PNG、目检记录和 SHA256 清单已归档到 `dsh_ws/03_hardware/jlc_schematics/` 与 `dsh_ws/99_archive/`；v1.2 产物和证据已纳入版本管理。
 - DSH 已完成分电板与阶段计算评审，5 个方案级阻塞已吸收到 v0.7；反接保护、BUCK、三路 eFuse、保险、I2C 反灌和实际板框仍未冻结。
 - TOFSense-M 官方数据手册、LicheeRV Nano 实际 UART 数、USB/电池 ORing、20A 输入保护和 5V 新器件的 JLC 封装仍是原理图前阻塞项。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。

@@ -1,0 +1,22 @@
+{
+ "base": "dsh_ws/99_archive/SCHEMATICS_v1.1_2026-12-13/PDB_SCHEMATIC_v1.1.net",
+ "next": "dsh_ws/03_hardware/jlc_schematics/PDB_SCHEMATIC_v1.2.net",
+ "baseNets": 48,
+ "newNets": 48,
+ "baseComps": 65,
+ "newComps": 65,
+ "removedNets": [],
+ "addedNets": [],
+ "changedNets": [],
+ "addedPins": {},
+ "removedPins": {},
+ "summary": {
+  "removedNets": 0,
+  "addedNets": 0,
+  "changedNets": 0,
+  "addedPinCount": 0,
+  "removedPinCount": 0,
+  "addedByNet": {},
+  "removedByNet": {}
+ }
+}
