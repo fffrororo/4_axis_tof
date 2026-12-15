@@ -71,6 +71,11 @@ DSH 自动化入口：
 - 聚焦 DSH：`scripts/dsh/show-workspace.ps1`。
 - headless 会话和桌面 GUI 会话分开保存；需要人工观察时在桌面工作区新建会话。
 - 默认模型：OpenCodeGo `opencode-go/deepseek-v4.1-flash`，显示名 `DeepSeek V4.1 Flash 1017`，推理等级 `high`。
+- DSH 项目专用 home：`dsh_ws/00_management/dsh_home`。
+- DSH 项目专用 TEMP/TMP：`dsh_ws/00_management/runtime_tmp`。
+- 用户级 `DSH_HOME`、`TEMP/TMP`、`OPENCODE_*`、`XDG_*` 和包缓存已重定向到 `D:\4_axis_tof_ws`。
+- `C:\Users\asus\.dsh` 仅为指向工作区 `dsh_home` 的目录联接，不保存独立 C 盘数据。
+- DSH 派发脚本强制 `Push-Location D:\4_axis_tof_ws`，并在目标位于工作区外时拒绝启动。
 
 ## 3. 目录所有权与分类
 
@@ -115,6 +120,20 @@ DSH 自动化入口：
 - 生成文件应保留源文件、生成脚本、工具版本和重建方法；只提交导出结果不算完整交付。
 
 ## 5. 强制工作流
+
+### 5.0 数据落盘位置
+
+本项目所有生成物、临时文件、缓存、会话记录和下载内容必须保存在
+`D:\4_axis_tof_ws` 内。
+
+强制规则：
+
+- 禁止主动向 `C:` 创建、复制或下载任何项目文件。
+- DSH 启动前必须设置项目内 `DSH_HOME`、`TEMP`、`TMP`、`TMPDIR`、`XDG_CACHE_HOME`、
+  `npm_config_cache` 和 `PNPM_STORE_DIR`。
+- 派发脚本必须先验证这些路径位于工作区内，路径检查失败时不得启动 DSH。
+- DSH 凭据不得复制到 Git 工作树；只在启动进程中临时通过环境变量注入。
+- 需要系统安装、驱动或应用运行时产生的不可控缓存时，必须单独说明，不得把项目产物混入其中。
 
 ### 5.1 需求接收
 
@@ -278,6 +297,9 @@ Codex 按验收标准复核证据，给出 `PASS`、`PASS_WITH_ACTIONS` 或 `FAI
 - 计划点名的 13 颗核心芯片均有精确 Datasheet；通用阻容、电感、部分连接器、ToF 模块、电调、保险和蜂鸣器仍需在 BOM 冻结时补齐。
 - v1.2 评审状态为 `PASS_WITH_ACTIONS`。layout 前需在 GUI 标准化 PDB `R2` 与 FC `J10`、确定 `3V3_PG` 去向，并决定标题栏叠压处理方式。
 - v1.0/v1.1 产物、网表、PDF、PNG、目检记录和 SHA256 清单已归档到 `dsh_ws/03_hardware/jlc_schematics/` 与 `dsh_ws/99_archive/`；v1.2 产物和证据已纳入版本管理。
+- `TASK-20261215-001` 已完成 C 盘落盘审计：DSH home 约 1.23 GB 和 opencode-console 插件约 330 MB 已迁至工作区；C 盘系统 TEMP 中已无 DSH/opencode 临时目录。
+- 剩余显示为 C 盘路径的 `C:\Users\asus\.dsh` 是 Junction，物理数据位于 `D:\4_axis_tof_ws\dsh_ws\00_management\dsh_home`。
+- 仍有 3 个 opencode 数据库文件约 8.54 MB 位于 C 盘，由用户当前可见的 OpenCode 桌面窗口占用；该窗口关闭后可继续迁移。
 - DSH 已完成分电板与阶段计算评审，5 个方案级阻塞已吸收到 v0.7；反接保护、BUCK、三路 eFuse、保险、I2C 反灌和实际板框仍未冻结。
 - TOFSense-M 官方数据手册、LicheeRV Nano 实际 UART 数、USB/电池 ORing、20A 输入保护和 5V 新器件的 JLC 封装仍是原理图前阻塞项。
 - 首轮待确认问题见 `codex_ws/01_requirements/OPEN_QUESTIONS.md`。

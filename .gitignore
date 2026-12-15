@@ -51,3 +51,24 @@ fp-info-cache
 .env.*
 !.env.example
 
+# Workspace-local DSH/runtime state. Never commit sessions, caches, temp files or credentials.
+dsh_ws/00_management/dsh_home/.credentials.yaml
+dsh_ws/00_management/dsh_home/sessions/
+dsh_ws/00_management/dsh_home/storages/
+dsh_ws/00_management/dsh_home/attachments/
+dsh_ws/00_management/dsh_home/cache/
+dsh_ws/00_management/dsh_home/config/
+dsh_ws/00_management/dsh_home/data/
+dsh_ws/00_management/dsh_home/npm-cache/
+dsh_ws/00_management/dsh_home/pnpm-store/
+dsh_ws/00_management/dsh_home/.local/
+codex_ws/00_management/runtime_tmp/
+dsh_ws/00_management/opencode-console/
+.tmp/
+
+# DSH home is local runtime state; only its operating rules are tracked.
+dsh_ws/00_management/dsh_home/*
+!dsh_ws/00_management/dsh_home/README.md
+dsh_ws/00_management/runtime_tmp/*
+!dsh_ws/00_management/runtime_tmp/README.md
+
